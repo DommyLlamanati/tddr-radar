@@ -1,8 +1,9 @@
 import type { Narrative } from "../data/schema";
 
 /**
- * Topic for a narrative, computed at build time from its title and summary.
- * Snapshots have no topic field, so this is a fixed keyword list: the first rule that matches wins.
+ * Topic for a narrative, computed at build time: the title first, then the summary if the title
+ * matches nothing. Snapshots have no topic field, so this is a fixed keyword list: the first rule
+ * that matches wins.
  * Edit the list here to re-bucket; nothing is stored in the snapshot files.
  */
 export const TOPIC_RULES: { topic: string; pattern: RegExp }[] = [
@@ -22,6 +23,7 @@ export const TOPIC_RULES: { topic: string; pattern: RegExp }[] = [
 export const OTHER_TOPIC = "Other";
 
 export function topicFor(narrative: Pick<Narrative, "title" | "summary">): string {
-  const text = `${narrative.title} ${narrative.summary.slice(0, 400)}`;
-  return TOPIC_RULES.find((rule) => rule.pattern.test(text))?.topic ?? OTHER_TOPIC;
+  const byTitle = TOPIC_RULES.find((rule) => rule.pattern.test(narrative.title));
+  if (byTitle) return byTitle.topic;
+  return TOPIC_RULES.find((rule) => rule.pattern.test(narrative.summary.slice(0, 400)))?.topic ?? OTHER_TOPIC;
 }
