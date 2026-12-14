@@ -8,6 +8,7 @@ import type { Narrative } from "../data/schema";
 export const TOPIC_RULES: { topic: string; pattern: RegExp }[] = [
   { topic: "Epstein files", pattern: /epstein/i },
   { topic: "Political violence & conspiracy", pattern: /butler|assassinat|staged|shooting|false flag/i },
+  { topic: "Mamdani & New York City", pattern: /mamdani|new york city|\bnyc\b/i },
   { topic: "Immigration", pattern: /somali|immigra|\bice\b|deport|denaturaliz|border|asylum|refugee|migrant/i },
   { topic: "Elections & voting", pattern: /certif|voter|election|ballot|rigged|save america act|filibuster|dominion|midterm|electoral|popular vote/i },
   { topic: "Health care", pattern: /medicare|health|obamacare|trumpcare|\baca\b/i },

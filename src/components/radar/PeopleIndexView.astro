@@ -28,7 +28,11 @@ const rows: PeopleRow[] = active.map((s) => ({
   topTopic: s.topics[0]?.topic ?? null,
 }));
 const tagged = index.taggedSnapshots;
-const tags = active.reduce((sum, s) => sum + s.total, 0);
+const distinct = new Set(active.flatMap((s) => s.narratives.map((n) => n.historySlug))).size;
+const span = tagged.length
+  ? ` across ${tagged.length} snapshot${tagged.length === 1 ? "" : "s"} (${snapshotShortLabel(tagged[0])} → ${snapshotShortLabel(tagged[tagged.length - 1])})`
+  : "";
+const intro = `${active.length} public figures, outlets and large accounts tagged on ${distinct} narrative${distinct === 1 ? "" : "s"}${span}. Sort by reach, by how many narratives they touch, or by how early they show up.`;
 ---
 
 <section class="flex flex-col gap-4" aria-labelledby="page-title">
@@ -36,11 +40,7 @@ const tags = active.reduce((sum, s) => sum + s.total, 0);
   <h1 id="page-title" class="font-display text-5xl font-extrabold uppercase leading-[0.9] tracking-tight sm:text-7xl">
     Who's pushing<br /><span class="text-primary">the narratives</span>
   </h1>
-  <p class="max-w-2xl text-muted-foreground">
-    {active.length} public figures, outlets and large accounts tagged on {tags} narrative{tags === 1 ? "" : "s"}
-    {tagged.length ? `across ${tagged.length} snapshot${tagged.length === 1 ? "" : "s"} (${snapshotShortLabel(tagged[0])} → ${snapshotShortLabel(tagged[tagged.length - 1])})` : ""}.
-    Sort by reach, by how many narratives they touch, or by how early they show up.
-  </p>
+  <p class="max-w-2xl text-muted-foreground">{intro}</p>
 </section>
 
 <section class="mt-10" aria-label="People">
