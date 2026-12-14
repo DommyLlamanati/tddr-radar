@@ -1,0 +1,14 @@
+{
+  "id": "fox-news",
+  "displayName": "Fox News",
+  "type": "outlet",
+  "lean": "Right",
+  "shortBio": "Cable news network. Tagged here for posts from its main X account.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@FoxNews",
+      "url": "https://x.com/FoxNews"
+    }
+  ]
+}

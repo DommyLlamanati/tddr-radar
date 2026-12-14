@@ -1,0 +1,14 @@
+{
+  "id": "chip-roy",
+  "displayName": "Rep. Chip Roy",
+  "type": "politician",
+  "lean": "Right",
+  "shortBio": "U.S. Representative (R-TX).",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@chiproytx",
+      "url": "https://x.com/chiproytx"
+    }
+  ]
+}

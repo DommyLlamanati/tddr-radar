@@ -1,0 +1,14 @@
+{
+  "id": "robert-garcia",
+  "displayName": "Rep. Robert Garcia",
+  "type": "politician",
+  "lean": "Left",
+  "shortBio": "U.S. Representative (D-CA) and leader of the House Oversight Democrats.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@RepRobertGarcia",
+      "url": "https://x.com/RepRobertGarcia"
+    }
+  ]
+}

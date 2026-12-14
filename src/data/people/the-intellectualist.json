@@ -1,0 +1,14 @@
+{
+  "id": "the-intellectualist",
+  "displayName": "The Intellectualist",
+  "type": "influencer",
+  "lean": "Left",
+  "shortBio": "Politics commentary account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@highbrow_nobrow",
+      "url": "https://x.com/highbrow_nobrow"
+    }
+  ]
+}

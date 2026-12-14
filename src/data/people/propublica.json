@@ -1,0 +1,14 @@
+{
+  "id": "propublica",
+  "displayName": "ProPublica",
+  "type": "outlet",
+  "lean": "Nonpartisan",
+  "shortBio": "Nonprofit investigative newsroom.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@propublica",
+      "url": "https://x.com/propublica"
+    }
+  ]
+}

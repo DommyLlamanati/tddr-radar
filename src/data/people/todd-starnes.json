@@ -1,0 +1,14 @@
+{
+  "id": "todd-starnes",
+  "displayName": "Todd Starnes",
+  "type": "pundit",
+  "lean": "Right",
+  "shortBio": "Conservative radio host and author.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@toddstarnes",
+      "url": "https://x.com/toddstarnes"
+    }
+  ]
+}

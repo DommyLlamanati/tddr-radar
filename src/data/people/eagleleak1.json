@@ -1,0 +1,14 @@
+{
+  "id": "eagleleak1",
+  "displayName": "@EAGLELEAK1",
+  "type": "anonymous",
+  "lean": "Unclear",
+  "shortBio": "Pseudonymous 'leaks' account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@EAGLELEAK1",
+      "url": "https://x.com/EAGLELEAK1"
+    }
+  ]
+}

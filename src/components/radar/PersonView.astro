@@ -1,0 +1,175 @@
+---
+import { ArrowLeft, AtSign, ExternalLink, Flag, Network, PieChart, ShieldAlert, Timer, Users } from "lucide-react";
+import { Card, CardContent, CardHeader } from "../ui/card";
+import { Badge } from "../ui/badge";
+import { Progress } from "../ui/progress";
+import { SideBadge } from "./bits";
+import { LeanBadge } from "./PeopleTable";
+import PeopleNote from "./PeopleNote.astro";
+import type { PersonStats } from "../../lib/people";
+import { HIT_RATE_MIN_RATED, ROLE_LABEL, TYPE_LABEL, compactNumber, correctionsHref, personPath, timingLabel } from "../../lib/people";
+import { historyPath, snapshotShortLabel } from "../../lib/history";
+import { stripNewPrefix } from "../../lib/share";
+import { fmt } from "../../lib/format";
+
+interface Props {
+  stats: PersonStats;
+}
+
+const { stats: s } = Astro.props;
+const p = s.person;
+const dt = "font-mono text-[0.68rem] uppercase tracking-widest text-muted-foreground";
+const h2 = "font-display text-2xl font-extrabold uppercase tracking-wide flex items-center gap-2";
+const roleVariant = { originator: "danger", amplifier: "warning", debunker: "accent" } as const;
+const maxTopic = Math.max(1, ...s.topics.map((t) => t.count));
+const platformLabel: Record<string, string> = { x: "X", threads: "Threads", bluesky: "Bluesky", "truth-social": "Truth Social", facebook: "Facebook", instagram: "Instagram", youtube: "YouTube", tiktok: "TikTok", web: "Website" };
+---
+
+<nav class="mb-6 flex flex-wrap items-center gap-2 text-sm" aria-label="Breadcrumb">
+  <a href="/people" class="-ml-2 inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground">
+    <ArrowLeft className="size-4" /> All people
+  </a>
+</nav>
+
+<header class="flex flex-col gap-4">
+  <div class="flex flex-wrap items-center gap-2">
+    <LeanBadge lean={p.lean} />
+    <Badge variant="outline">{TYPE_LABEL[p.type]}</Badge>
+    {s.reach ? <Badge variant="accent">{compactNumber(s.reach)} followers</Badge> : null}
+  </div>
+  <h1 class="max-w-5xl font-display text-5xl font-extrabold uppercase leading-[0.92] tracking-tight text-balance sm:text-7xl">{p.displayName}</h1>
+  <p class="max-w-2xl text-lg leading-relaxed text-foreground/90">{p.shortBio}</p>
+  <ul class="flex flex-wrap gap-2" aria-label="Accounts">
+    {
+      p.accounts.map((a) => (
+        <li>
+          <a href={a.url} target="_blank" rel="noreferrer noopener" class="inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1 font-mono text-xs text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">
+            <AtSign className="size-3.5" /> {a.handle.replace(/^@/, "")} <span class="text-muted-foreground/60">· {platformLabel[a.platform] ?? a.platform}</span> <ExternalLink className="size-3" />
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</header>
+
+<section class="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4" aria-label="Stats">
+  <Card className="gap-2 py-4"><CardContent className="px-4">
+    <span class={dt}>Narratives touched</span>
+    <p class="mt-1 font-display text-5xl font-extrabold leading-none">{s.total}</p>
+    <p class="mt-1 font-mono text-xs text-muted-foreground">{s.originated} originated · {s.amplified} amplified{s.debunked ? ` · ${s.debunked} debunked` : ""}</p>
+  </CardContent></Card>
+  <Card className="gap-2 py-4"><CardContent className="px-4">
+    <span class={dt}>Median timing</span>
+    <p class="mt-1.5 font-display text-2xl font-extrabold uppercase leading-tight">{timingLabel(s.medianHours)}</p>
+    <p class="mt-1 font-mono text-xs text-muted-foreground">vs each narrative's first Radar sighting</p>
+  </CardContent></Card>
+  <Card className="gap-2 py-4"><CardContent className="px-4">
+    <span class={dt}>Hit rate</span>
+    {
+      s.hitRate.enough && s.hitRate.rate !== null ? (
+        <>
+          <p class="mt-1 font-display text-5xl font-extrabold leading-none">{Math.round(s.hitRate.rate * 100)}%</p>
+          <p class="mt-1 font-mono text-xs text-muted-foreground">{s.hitRate.ratedFalse} of {s.hitRate.rated} fact-checked narratives rated false</p>
+        </>
+      ) : (
+        <>
+          <p class="mt-1.5 font-display text-2xl font-extrabold uppercase leading-tight">Not enough data</p>
+          <p class="mt-1 font-mono text-xs text-muted-foreground">{s.hitRate.rated} of their narratives checked by an established fact-checker; needs {HIT_RATE_MIN_RATED}</p>
+        </>
+      )
+    }
+  </CardContent></Card>
+  <Card className="gap-2 py-4"><CardContent className="px-4">
+    <span class={dt}>Last tagged</span>
+    <p class="mt-1.5 font-display text-2xl font-extrabold uppercase leading-tight">{s.lastTaggedId ? snapshotShortLabel(s.lastTaggedId) : "—"}</p>
+    <p class="mt-1 font-mono text-xs text-muted-foreground">{s.reach ? `${fmt(s.reach)} followers when tagged` : "Reach not recorded"}</p>
+  </CardContent></Card>
+</section>
+
+<div class="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+  <section class="flex min-w-0 flex-col gap-4" aria-labelledby="timeline">
+    <h2 id="timeline" class={h2}><Timer className="size-5 text-primary" /> Narrative timeline</h2>
+    {
+      s.narratives.length ? (
+        <ol class="relative flex flex-col gap-3 border-l border-border pl-5">
+          {s.narratives.map((n) => (
+            <li class="relative">
+              <span class={`absolute -left-[1.6rem] top-5 size-2.5 rounded-full ring-4 ring-background ${n.side === "Right" ? "bg-side-right" : "bg-side-left"}`} aria-hidden="true" />
+              <Card className="gap-2 py-4">
+                <CardHeader className="gap-2 px-4">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <SideBadge side={n.side} />
+                    <Badge variant={roleVariant[n.role]}>{ROLE_LABEL[n.role]}</Badge>
+                    <Badge variant="outline">{n.topic}</Badge>
+                    {n.ratedFalse ? <Badge variant="danger"><ShieldAlert /> Rated false</Badge> : null}
+                  </div>
+                  <a href={n.storyPath} class="font-semibold leading-snug hover:text-primary">{stripNewPrefix(n.title)}</a>
+                </CardHeader>
+                <CardContent className="flex flex-col gap-1.5 px-4 font-mono text-xs text-muted-foreground">
+                  <span>
+                    Tagged {n.snapshotIds.length === 1 ? snapshotShortLabel(n.firstTaggedId) : `${snapshotShortLabel(n.firstTaggedId)} → ${snapshotShortLabel(n.lastTaggedId)} (${n.snapshotIds.length} snapshots)`}
+                    {" · "}{n.role === "debunker" ? "pushed back" : timingLabel(n.hoursAfterFirstSighting).toLowerCase()}
+                    {n.role === "debunker" || n.firstAtIsPost ? "" : " · timed by first tag"}
+                  </span>
+                  <span class="flex flex-wrap gap-x-4 gap-y-1">
+                    {n.topPostUrl ? <a href={n.topPostUrl} target="_blank" rel="noreferrer noopener" class="inline-flex items-center gap-1 text-primary hover:underline">Top post <ExternalLink className="size-3" /></a> : null}
+                    <a href={historyPath(n.historySlug)} class="hover:text-foreground">Narrative history →</a>
+                  </span>
+                </CardContent>
+              </Card>
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <p class="rounded-lg border border-dashed px-4 py-3 text-sm text-muted-foreground">Not tagged on any narrative yet.</p>
+      )
+    }
+  </section>
+
+  <aside class="flex flex-col gap-8" aria-label="Breakdown">
+    <section class="flex flex-col gap-3" aria-labelledby="topics">
+      <h2 id="topics" class={h2}><PieChart className="size-5 text-primary" /> Topic mix</h2>
+      {
+        s.topics.length ? (
+          <ul class="flex flex-col gap-2.5">
+            {s.topics.map((t) => (
+              <li class="grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-1">
+                <span class="text-sm">{t.topic}</span>
+                <span class="font-mono text-xs tabular-nums text-muted-foreground">{t.count}</span>
+                <Progress value={(t.count / maxTopic) * 100} className="col-span-2 h-1.5" indicatorClassName="bg-primary" aria-label={`${t.topic}: ${t.count}`} />
+              </li>
+            ))}
+          </ul>
+        ) : <p class="text-sm text-muted-foreground">Not enough data.</p>
+      }
+    </section>
+
+    <section class="flex flex-col gap-3" aria-labelledby="co">
+      <h2 id="co" class={h2}><Network className="size-5 text-primary" /> Co-spreaders</h2>
+      {
+        s.coSpreaders.length ? (
+          <ul class="flex flex-col overflow-hidden rounded-xl border bg-card">
+            {s.coSpreaders.map((c) => (
+              <li class="border-b last:border-b-0">
+                <a href={personPath(c.person.id)} class="flex items-center justify-between gap-3 px-4 py-3 transition-colors hover:bg-muted/60">
+                  <span class="min-w-0">
+                    <span class="block truncate text-sm font-semibold">{c.person.displayName}</span>
+                    <span class="block truncate font-mono text-[0.7rem] text-muted-foreground">{c.person.accounts[0]?.handle}</span>
+                  </span>
+                  <span class="shrink-0 font-mono text-xs text-muted-foreground">{c.shared} shared</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : <p class="text-sm text-muted-foreground">No other tracked account spread the same narratives yet.</p>
+      }
+      <p class="font-mono text-[0.68rem] text-muted-foreground"><Users className="mr-1 inline size-3" />Other tracked accounts that spread the same narratives. Network chart coming later.</p>
+    </section>
+
+    <a href={correctionsHref(p)} class="inline-flex items-center justify-center gap-1.5 rounded-md border border-primary/40 px-3 py-2 text-sm font-medium text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
+      <Flag className="size-4" /> Request a correction
+    </a>
+  </aside>
+</div>
+
+<div class="mt-12"><PeopleNote /></div>

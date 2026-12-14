@@ -1,0 +1,14 @@
+{
+  "id": "mila-joy",
+  "displayName": "Mila Joy",
+  "type": "influencer",
+  "lean": "Right",
+  "shortBio": "Conservative breaking-news commentary account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@Milajoy",
+      "url": "https://x.com/Milajoy"
+    }
+  ]
+}

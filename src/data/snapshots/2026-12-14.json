@@ -772,6 +772,20 @@
         "On the other side: most Somali Minnesotans are citizens, and the high figures count Medicaid and SNAP, not cash welfare."
       ],
       "amplifiers": "Right-wing and populist: @KatieMiller (the post drawing most of the replies), @frlarson, and OMB Director Russ Vought (Saturday post on Minnesota). Counter-voices: @LawTimesDaily, @BeebleBoxer and @xtrae23 citing the state demographer. Grok replies make up a large share of matched posts.",
+      "spreaders": [
+        {
+          "personId": "katie-miller",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T13:46:47Z",
+          "topPostUrl": "https://x.com/KatieMiller/status/2132109984662245493",
+          "reach": 360059
+        },
+        {
+          "personId": "russ-vought",
+          "role": "amplifier",
+          "reach": 195294
+        }
+      ],
       "whyItWorks": "A big, round, easily repeated number ('90%') is attached to a real, charged story: Minnesota's federal fraud prosecutions. The numbers are contested in a way that keeps both sides posting, because the CIS figure counts Medicaid and SNAP while the state demographer's 8% counts only cash public-assistance income. Vought's threat of 'major actions' gives it a federal news peg.",
       "audience": "Immigration-restriction and anti-fraud Republicans, MAGA-aligned accounts, and Minnesotans angry about the fraud cases. The correcting side is Minnesota Democrats, Somali Americans, and fact-checking accounts.",
       "counter": "Separate the fraud prosecutions from an entire community: most Somali Minnesotans are U.S. citizens, and the figures in circulation measure different things. Hold the administration to naming what 'major actions' means before they touch benefits for people who are not accused of anything. Point to the actual fraud cases and who was charged, not to ancestry.",
@@ -1011,6 +1025,22 @@
         "New York's mayor is a socialist who lives like a billionaire."
       ],
       "amplifiers": "Right-wing accounts: @DavidJHarrisJr (846K followers), @Johnnypatriot64 (30K), @itsmaidsonr, and a post on Matt Gaetz's Facebook page. Creator Nick Shirley is named as the source, but we found no post or video of his making this claim. The correcting side is almost entirely Grok replies, plus Meta AI on Threads.",
+      "spreaders": [
+        {
+          "personId": "david-j-harris-jr",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T22:15:00Z",
+          "topPostUrl": "https://x.com/DavidJHarrisJr/status/2132237879678234703",
+          "reach": 846095
+        },
+        {
+          "personId": "johnnypatriot64",
+          "role": "amplifier",
+          "firstSeen": "2026-12-12T20:54:06Z",
+          "topPostUrl": "https://x.com/Johnnypatriot64/status/2131855131981517173",
+          "reach": 29802
+        }
+      ],
       "whyItWorks": "It pairs a celebrity-style detail (daily luxury spending) with a hot target (Mamdani), uses a named journalist for borrowed credibility, and spreads as a screenshot with no link. The wrong name ('Mara Juwani') is a sign the screenshot was altered, but most readers will never check it. Each new large account that posts it restarts the cycle, and the '@grok is this true?' replies add to the count.",
       "audience": "Anti-Mamdani and anti-socialist Republicans, immigration-restriction accounts, and audiences who already trust Shirley's Minnesota daycare videos.",
       "counter": "Ask for the source: no video, no named report, and the name is wrong. Duwaji is a public figure, and any claim about public money should come with a city record, not a screenshot. Do not repeat the specifics when correcting.",
@@ -1244,6 +1274,43 @@
         "On the other side: the clip carries a text overlay, the White House press pool reported he was 'announced to cheers,' and Fox News called the reception 'roaring cheers.'"
       ],
       "amplifiers": "Far-left and anti-Trump accounts: @allchronology, @sarrah_bellus, @Damaan4u33, @LucasSa56947288 (92K followers), @madameshawshank, @TheStripesGirl; Trump supporters and Fox News on the other side.",
+      "spreaders": [
+        {
+          "personId": "fox-news",
+          "role": "debunker",
+          "firstSeen": "2026-12-12T23:36:40Z",
+          "topPostUrl": "https://x.com/FoxNews/status/2131896046603383133",
+          "reach": 29432484
+        },
+        {
+          "personId": "lucassa56947288",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T15:00:00Z",
+          "topPostUrl": "https://x.com/LucasSa56947288/status/2132128410940133387",
+          "reach": 92102
+        },
+        {
+          "personId": "allchronology",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T14:38:04Z",
+          "topPostUrl": "https://x.com/allchronology/status/2132122890904506711",
+          "reach": 54012
+        },
+        {
+          "personId": "sarrah-bellus",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T23:29:19Z",
+          "topPostUrl": "https://x.com/sarrah_bellus/status/2132256583128088593",
+          "reach": 70316
+        },
+        {
+          "personId": "damaan4u33",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T14:20:01Z",
+          "topPostUrl": "https://x.com/Damaan4u33/status/2132118348456677513",
+          "reach": 93166
+        }
+      ],
       "whyItWorks": "A short video of a president at a crowded stadium is easy to caption with a feeling, and 'booed' is a claim many viewers already want to be true. Because a crowd's sound is hard to judge from a clip, it is also hard to disprove. The 'they removed it' line adds a second reason to share: proof plus suppression.",
       "audience": "Anti-Trump Democrats and progressives, who share it as proof of unpopularity; Trump supporters and fact-checkers, who correct it.",
       "counter": "Be exact about what happened: the footage is real and the dispute is over the sound. Ask for the unedited clip and the venue's audio, and don't use one clip to claim a crowd's mood.",
@@ -1472,6 +1539,29 @@
         "Some posters say they believe it was real but want unanswered questions resolved."
       ],
       "amplifiers": "Anti-Trump accounts: @LucasSa56947288 (92K followers), @aintscarylarry, @KwikWarren, @Jane_Doe82, @13vixen. The 'declined to testify' claim comes from @EAGLELEAK1 (98K) and was reposted by @ImAmericanProud and @ImBreckWorsham. A copy-paste cluster of accounts styled as MAGA ('ConservativeKay,' 'MAGA SENTINEL') posts the identical 'fake… should go to prison' line.",
+      "spreaders": [
+        {
+          "personId": "lucassa56947288",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T21:49:01Z",
+          "topPostUrl": "https://x.com/LucasSa56947288/status/2132231339940397456",
+          "reach": 92102
+        },
+        {
+          "personId": "eagleleak1",
+          "role": "amplifier",
+          "firstSeen": "2026-12-12T17:49:25Z",
+          "topPostUrl": "https://x.com/EAGLELEAK1/status/2131808657096798276",
+          "reach": 98182
+        },
+        {
+          "personId": "aintscarylarry",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T19:04:53Z",
+          "topPostUrl": "https://x.com/aintscarylarry/status/2132190034564706709",
+          "reach": 107288
+        }
+      ],
       "whyItWorks": "It offers anti-Trump audiences a single explanation for a moment they found politically costly, and it reuses 'evidence' that has circulated since 2024 (the raised fist, the ear, the photo). A fresh claim that officials 'won't testify' makes it feel current, and a yes/no 'Agreed?' prompt invites replies that boost reach.",
       "audience": "Anti-Trump progressives and 'resistance' accounts on X, conspiracy-minded users across the spectrum, and accounts that post identical text at scale.",
       "counter": "Don't touch it. A man was killed and two were critically wounded in front of thousands of witnesses, and the theory hands Trump's allies an easy story about 'deranged Democrats.' If the oversight question matters, ask for the hearing record and the Senate and House reports on Secret Service failures, which are real and damning without inventing a plot.",
@@ -1707,6 +1797,29 @@
         "ICE: 'Comparing the Holy Savior to criminal illegal aliens is certainly a choice…'"
       ],
       "amplifiers": "Right-wing and religious conservative accounts: Fox News (main account), Todd Starnes, @OliLondonTV, Will Cain (Fox), Kalshi's news account, the official ICE account, and many small 'MAGA' accounts reposting the Fox headline. Supporters quote the 'King Herod' line.",
+      "spreaders": [
+        {
+          "personId": "fox-news",
+          "role": "amplifier",
+          "firstSeen": "2026-12-14T02:39:02Z",
+          "topPostUrl": "https://x.com/FoxNews/status/2132304325955219653",
+          "reach": 29432484
+        },
+        {
+          "personId": "todd-starnes",
+          "role": "amplifier",
+          "firstSeen": "2026-12-14T01:41:43Z",
+          "topPostUrl": "https://x.com/toddstarnes/status/2132289902930706760",
+          "reach": 320710
+        },
+        {
+          "personId": "oli-london",
+          "role": "amplifier",
+          "firstSeen": "2026-12-14T06:14:57Z",
+          "topPostUrl": "https://x.com/OliLondonTV/status/2132358666133401806",
+          "reach": 600111
+        }
+      ],
       "whyItWorks": "It uses religion and the Christmas season to turn a long-running immigration fight into an identity fight, and it sets a visible Democratic senator-elect against the faith. The line is short, quotable, and easy to clip. Fox's 9:39 PM ET post and ICE's reply carried it overnight, and the Christmas timing keeps it fresh.",
       "audience": "Evangelical and Catholic conservatives, supporters of immigration enforcement, and Texas Republicans unhappy with the Senate result.",
       "counter": "The sermon draws on Matthew's account of a family fleeing violence to Egypt, a point many Christian leaders make. Do not argue about what ICE would 'really' do in a hypothetical; show what Dilley actually holds today (family detention) and let the quote stand in full.",
@@ -1938,6 +2051,15 @@
         "Corrections: the quote comes from a self-described parody account, and the attached video does not say it."
       ],
       "amplifiers": "Anti-Trump and pro-Ukraine accounts: @jimmieX07 (the viral post), @StKytti, @leosplatform, @irfankhanxy. Source: the self-labeled parody account @brimscr10 (per Grok replies and users). Correctors: Grok, @pb_in_ny, @EdgarPforUA, @FellaShaggy, @SoMersVick.",
+      "spreaders": [
+        {
+          "personId": "jimmiex07",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T08:18:13Z",
+          "topPostUrl": "https://x.com/jimmieX07/status/2132027296810742056",
+          "reach": 16365
+        }
+      ],
       "whyItWorks": "It tells pro-Ukraine audiences what they want to hear from a real, respected European head of state, in English, at a moment when Trump is pressing Kyiv for a deal before the G20. It is long and specific, which reads as authentic, and a real Steinmeier video is attached, so few viewers check the words against the clip.",
       "audience": "Pro-Ukraine Democrats and progressives, 'resistance' accounts, and European and Ukrainian supporters on X.",
       "counter": "Don't share it, and correct it fast when allies do: fake quotes discredit the real case. Point to what Steinmeier actually said on the record, and to the real story — Trump's pressure on Zelenskyy and Putin's video address at the G20 — which needs no embellishment.",
@@ -2154,6 +2276,27 @@
         "Supporters (Sen. Blackburn, FDD Action) say it protects internet-freedom tools for people under censorship."
       ],
       "amplifiers": "Right and MAGA-populist: Kari Lake (posts and War Room), @Milajoy (596K followers), DataRepublican (Daily Wire op-ed), Pete Santilli (@petersantilli), @SteakforPodcast, @doug_maga, @RaphySantiag. Sponsor Sen. Marsha Blackburn and FDD Action defend the provision.",
+      "spreaders": [
+        {
+          "personId": "kari-lake",
+          "role": "originator",
+          "reach": 3105786
+        },
+        {
+          "personId": "mila-joy",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T22:17:44Z",
+          "topPostUrl": "https://x.com/Milajoy/status/2132238570362716377",
+          "reach": 596067
+        },
+        {
+          "personId": "pete-santilli",
+          "role": "amplifier",
+          "firstSeen": "2026-12-14T07:23:23Z",
+          "topPostUrl": "https://x.com/petersantilli/status/2132375885818835445",
+          "reach": 157523
+        }
+      ],
       "whyItWorks": "It plugs a little-known provision into a story the Right already believes — USAID as a slush fund — and gives it concrete, checkable-sounding features (no FOIA, self-appointing board). The bill is a must-pass defense package in a lame-duck rush, so 'sneaked in' feels plausible, and the bipartisan co-sponsor list lets posters attack both parties.",
       "audience": "DOGE and anti-USAID conservatives, War Room listeners, MAGA activists already angry at Senate Republicans, and libertarian-leaning critics of NED.",
       "counter": "Be precise: the language is real but was a bipartisan, publicly filed amendment, and the fund can only spend what Congress appropriates. Ask for the current conference text before claiming it is in or out. If oversight is the concern, the fix is an audit and FOIA requirement, not killing tools that help people get around censorship in authoritarian states.",
@@ -2381,6 +2524,39 @@
         "Even Marjorie Taylor Greene says he is protecting his 'friends.'"
       ],
       "amplifiers": "Democratic and progressive accounts: @DemWomenCaucus, @MiDiamondDave, @aintscarylarry, @Andie00471; Rep. Robert Garcia; plus Republicans Rep. Thomas Massie (the bill's lead Republican voice) and Rep. Marjorie Taylor Greene. YouTube-title reposts ('Trump VANISHES to Avoid Signing…') from aggregators.",
+      "spreaders": [
+        {
+          "personId": "dem-womens-caucus",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T16:30:01Z",
+          "topPostUrl": "https://x.com/DemWomenCaucus/status/2132151061494534158",
+          "reach": 15226
+        },
+        {
+          "personId": "midiamonddave",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T18:40:40Z",
+          "topPostUrl": "https://x.com/MiDiamondDave/status/2132183940978909270",
+          "reach": 33197
+        },
+        {
+          "personId": "robert-garcia",
+          "role": "amplifier",
+          "reach": 96591
+        },
+        {
+          "personId": "thomas-massie",
+          "role": "amplifier",
+          "reach": 1827305
+        },
+        {
+          "personId": "aintscarylarry",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T17:43:28Z",
+          "topPostUrl": "https://x.com/aintscarylarry/status/2132169547361005896",
+          "reach": 107288
+        }
+      ],
       "whyItWorks": "A deadline, a unanimous vote, and a president who will not answer a yes-or-no question give every post an easy frame: 'why won't he sign?' The 419–4 and 100–0 numbers make the pressure feel non-partisan, so the left can push it without looking partisan.",
       "audience": "Democrats and independents focused on Epstein accountability, survivors and their advocates, and Massie-aligned Republicans and populist-right accounts who want the files out.",
       "counter": "Stay accurate about the process: unsigned, the bill becomes law on Dec 17, so claims that a veto is certain are premature. Don't call a pocket veto a certainty until Congress's adjournment plans are clear. The strongest argument is the vote count and Trump's own earlier signature on the 2025 law.",
@@ -2624,6 +2800,22 @@
         "Democrats should investigate foreign deals that enrich the president's family when they take Congress in January."
       ],
       "amplifiers": "Left and anti-Trump accounts: @WUTangKids (309K followers), @highbrow_nobrow / The Intellectualist (291K), @sethbannon (41K), @Penny9569, @karolcummins. Mainstream coverage from the NYT, Reuters, Forbes and the AP.",
+      "spreaders": [
+        {
+          "personId": "wutangkids",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T14:13:03Z",
+          "topPostUrl": "https://x.com/WUTangKids/status/2132116595694883098",
+          "reach": 308898
+        },
+        {
+          "personId": "the-intellectualist",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T15:32:39Z",
+          "topPostUrl": "https://x.com/highbrow_nobrow/status/2132136626163753432",
+          "reach": 291055
+        }
+      ],
       "whyItWorks": "The sequence is documented by mainstream outlets and easy to tell in one sentence: tariffs, tower, deal. It needs no insider knowledge, and the G20 being held at Trump's own resort adds a visual of self-dealing.",
       "audience": "Democrats and independents worried about corruption, good-government voters, and progressives pushing for investigations in the new Congress.",
       "counter": "This one is well sourced — keep it that way. Stick to the documented timeline (NYT Dec 7, approval handed over Dec 13, signing at Doral) and avoid claiming a proven quid pro quo. Ask for the trade deal's text and the Trump Organization's licensing terms, and frame it as a test for the incoming Democratic committees.",
@@ -2838,6 +3030,25 @@
         "Congress is on vacation while Trump's priorities die."
       ],
       "amplifiers": "Pro-Trump aggregators: @RawSignalQ, @RossDart, @MAGAPoint01, @SaltyGoat17, @TrumpGirlLove; Rep. Byron Donalds (quoted), Rep. Chip Roy (quoted), activist Scott Presler (quoted), Sen. Mike Lee and Sen. Ron Johnson.",
+      "spreaders": [
+        {
+          "personId": "mike-lee",
+          "role": "amplifier",
+          "reach": 696337
+        },
+        {
+          "personId": "chip-roy",
+          "role": "amplifier",
+          "reach": 535348
+        },
+        {
+          "personId": "saltygoat17",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T17:30:01Z",
+          "topPostUrl": "https://x.com/SaltyGoat17/status/2132166161588511173",
+          "reach": 402110
+        }
+      ],
       "whyItWorks": "It converts a procedural fact (the 60-vote filibuster) into a villain with a name and an easy fix (fire Thune). The target is a Republican, which makes it feel like insiders vs the base, and the 2026 midterm losses give it urgency. A rumored vote date keeps people posting.",
       "audience": "MAGA base activists, election-integrity groups, and conservatives frustrated with Senate Republicans.",
       "counter": "Name the real vote record: the Senate has voted on the bill several times and it failed to reach 60 with three Republicans opposed, not because the leader refused to hold votes (Federalist Foundation). Ask for the source of the 'Wednesday vote' and 'no talking filibuster' claims before sharing them.",
@@ -3069,6 +3280,20 @@
         "Defenders on the Right say Pritzker is attacking Hegseth to position for a 2028 run."
       ],
       "amplifiers": "Democratic and progressive accounts and officials: Gov. JB Pritzker, ProPublica and its reporters, @RadarResist and other resistance accounts. Defenders: @Bubblebathgirl, @Johnniebe0898.",
+      "spreaders": [
+        {
+          "personId": "jb-pritzker",
+          "role": "originator",
+          "firstSeen": "2026-12-13T22:56:33Z",
+          "topPostUrl": "https://x.com/GovPritzker/status/2132248338821009583",
+          "reach": 374014
+        },
+        {
+          "personId": "propublica",
+          "role": "amplifier",
+          "reach": 1087315
+        }
+      ],
       "whyItWorks": "A named investigative report, a named governor, and a date (Democrats take the House Jan. 3) turn a long-running 'remove Hegseth' demand into a countdown. It combines personal-safety stakes with the Iran war and shutdown fights.",
       "audience": "Democratic partisans, veterans' and women's-safety advocates, anti-war voters, and the Illinois governor's national audience.",
       "counter": "Lead with what ProPublica documented and how the Pentagon responded; do not attribute motives the reporting does not support. Removing a cabinet secretary needs a path (resignation, Senate conviction after impeachment), so avoid promising it.",
@@ -3284,6 +3509,27 @@
         "A 'Dominion List' shows senators were bribed to rig the 2026 midterms (unsupported)."
       ],
       "amplifiers": "Right: Joe Hoft and Unite4Freedom's Harry Haury, @SmartBlooded, @leena129_linda, Kari Lake, and many small accounts tagging @POTUS, @VP and @StephenM. New this window: @DeepLeaksHQ ('Dominion List') and the poll account @_travel__vibes.",
+      "spreaders": [
+        {
+          "personId": "kari-lake",
+          "role": "amplifier",
+          "reach": 3105786
+        },
+        {
+          "personId": "deep-leaks",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T16:05:06Z",
+          "topPostUrl": "https://x.com/DeepLeaksHQ/status/2132144792188420419",
+          "reach": 265937
+        },
+        {
+          "personId": "travel-vibes",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T10:03:09Z",
+          "topPostUrl": "https://x.com/_travel__vibes/status/2132053705994502566",
+          "reach": 21884
+        }
+      ],
       "whyItWorks": "A huge round number and a simple instruction ('do not certify') are easy to repeat with no context. Court stories about noncitizens and citizenship checks can give believers a news hook, though we did not see the posts cite them.",
       "audience": "Election-denial and 'stop the steal' audiences, MAGA activists, and small accounts that repost viral graphics.",
       "counter": "Lead with certification facts and the audits already done (including Texas's risk-limiting audit and the courts' rulings), and ask where the 38 million figure comes from before engaging. Don't amplify the number itself.",

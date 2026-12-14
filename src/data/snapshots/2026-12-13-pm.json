@@ -616,6 +616,27 @@
         "Deport the ones who committed fraud and review the citizenship of the rest."
       ],
       "amplifiers": "Right-wing and populist: @KatieMiller (the post drawing most of the replies), @MyHandleNo (37K followers), @frlarson, @Innovate1959, and OMB Director Russ Vought (@russvought's Saturday post on Minnesota). Counter-voices: @LawTimesDaily and @BeebleBoxer citing the state demographer. Grok replies make up a large share of matched posts.",
+      "spreaders": [
+        {
+          "personId": "katie-miller",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T13:46:47Z",
+          "topPostUrl": "https://x.com/KatieMiller/status/2132109984662245493",
+          "reach": 360059
+        },
+        {
+          "personId": "russ-vought",
+          "role": "amplifier",
+          "reach": 195294
+        },
+        {
+          "personId": "myhandleno",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T09:05:01Z",
+          "topPostUrl": "https://x.com/MyHandleNo/status/2132039075066466561",
+          "reach": 37033
+        }
+      ],
       "whyItWorks": "A big, easily repeated percentage ('80%') is attached to a real, charged story: the Feeding Our Future fraud case, whose charges involved about $250 million (X News). The numbers are also contested in a way that keeps both sides posting: the CIS figure counts Medicaid and SNAP, while the state demographer's 8% counts only certain cash assistance. A new federal threat from Vought gives the posts a news peg.",
       "audience": "Immigration-restriction and anti-fraud Republicans, MAGA-aligned accounts, and Minnesotans angry about the fraud cases. The correcting side is Minnesota Democrats, Somali Americans, and fact-checking accounts.",
       "counter": "Separate the fraud prosecutions from an entire community: most Somali Minnesotans are U.S. citizens, and the figures in circulation measure different things. Hold the administration to naming what 'major actions' means before they touch benefits for people who are not accused of anything. Point to the actual fraud cases and who was charged, not to ancestry.",
@@ -1063,6 +1084,22 @@
         "On the other side: the clip carries a text overlay, the White House press pool reported he was 'announced to cheers,' and Fox News called the reception 'roaring cheers.'"
       ],
       "amplifiers": "Far-left and anti-Trump accounts: @LucasSa56947288 (92K followers), @madameshawshank, @AlionSpeak; Trump supporters and Fox News on the other side. Grok replies are a large share of matched posts.",
+      "spreaders": [
+        {
+          "personId": "fox-news",
+          "role": "debunker",
+          "firstSeen": "2026-12-12T23:36:40Z",
+          "topPostUrl": "https://x.com/FoxNews/status/2131896046603383133",
+          "reach": 29432484
+        },
+        {
+          "personId": "lucassa56947288",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T15:00:00Z",
+          "topPostUrl": "https://x.com/LucasSa56947288/status/2132128410940133387",
+          "reach": 92102
+        }
+      ],
       "whyItWorks": "A short video of a president at a crowded stadium is easy to caption with a feeling, and 'booed' is a claim many viewers already want to be true. Because a crowd's sound is hard to judge from a clip, it is also hard to disprove.",
       "audience": "Anti-Trump Democrats and progressives, who share it as proof of unpopularity; Trump supporters and fact-checkers, who correct it.",
       "counter": "Be exact about what happened: the footage is real and the dispute is over the sound. Ask for the unedited clip and the venue's audio, and don't use one clip to claim a crowd's mood.",
@@ -1278,6 +1315,22 @@
         "Texas voters just sent a heretic to the Senate."
       ],
       "amplifiers": "Right-wing and religious conservative accounts: Todd Starnes (320K followers), @TheCharlesDowns (88K), @KimKatieUSA (230K), Fox News (main account). Supporters include @PopeLeoLetters quoting the 'King Herod' line.",
+      "spreaders": [
+        {
+          "personId": "fox-news",
+          "role": "amplifier",
+          "firstSeen": "2026-12-14T02:39:02Z",
+          "topPostUrl": "https://x.com/FoxNews/status/2132304325955219653",
+          "reach": 29432484
+        },
+        {
+          "personId": "todd-starnes",
+          "role": "amplifier",
+          "firstSeen": "2026-12-14T01:41:43Z",
+          "topPostUrl": "https://x.com/toddstarnes/status/2132289902930706760",
+          "reach": 320710
+        }
+      ],
       "whyItWorks": "It uses religion and the Christmas season to turn a long-running immigration fight into an identity fight, and it sets a visible Democratic senator-elect against the faith. The line is short, quotable, and easy to clip. Fox's main account sped it up in the last hour.",
       "audience": "Evangelical and Catholic conservatives, supporters of immigration enforcement, and Texas Republicans unhappy with the Senate result.",
       "counter": "The sermon draws on Matthew's account of a family fleeing violence to Egypt, a point many Christian leaders make. Do not argue about what ICE would 'really' do in a hypothetical; show what Dilley actually holds today (family detention) and let the quote stand in full.",
@@ -1486,6 +1539,32 @@
         "Massie is being attacked by Trump for pushing the bill."
       ],
       "amplifiers": "Democratic and progressive accounts: @DemWomenCaucus (15K followers), @MiDiamondDave (33K), Rep. Robert Garcia (quoted in X News), plus Rep. Thomas Massie (R-KY), who is the bill's lead Republican voice. Aggregators sharing YouTube-title reposts.",
+      "spreaders": [
+        {
+          "personId": "dem-womens-caucus",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T16:30:01Z",
+          "topPostUrl": "https://x.com/DemWomenCaucus/status/2132151061494534158",
+          "reach": 15226
+        },
+        {
+          "personId": "midiamonddave",
+          "role": "amplifier",
+          "firstSeen": "2026-12-13T18:40:40Z",
+          "topPostUrl": "https://x.com/MiDiamondDave/status/2132183940978909270",
+          "reach": 33197
+        },
+        {
+          "personId": "robert-garcia",
+          "role": "amplifier",
+          "reach": 96591
+        },
+        {
+          "personId": "thomas-massie",
+          "role": "amplifier",
+          "reach": 1827305
+        }
+      ],
       "whyItWorks": "A deadline, a unanimous vote, and a president who will not answer a yes-or-no question give every post an easy frame: 'why won't he sign?' The 419–4 and 100–0 numbers make the pressure feel non-partisan, so the left can push it without looking partisan.",
       "audience": "Democrats and independents focused on Epstein accountability, survivors and their advocates, and Massie-aligned Republicans and populist-right accounts who want the files out.",
       "counter": "Stay accurate about the process: unsigned, the bill becomes law on Dec 17, so claims that a veto is certain are premature. Don't call a pocket veto a certainty until Congress's adjournment plans are clear. The strongest argument is the vote count and Trump's own earlier signature on the 2025 law.",
@@ -1701,6 +1780,23 @@
         "Congress is on vacation while Trump's priorities die."
       ],
       "amplifiers": "Pro-Trump aggregators: @RawSignalQ, @TrumpDailyPosts, @KariLake (replies), Rep. Chip Roy, Sen. Mike Lee (author of the Senate bill), Sen. Ron Johnson, and Vice President Vance, who criticized congressional delays on the bill in a Dec 10 Hannity interview (X News).",
+      "spreaders": [
+        {
+          "personId": "kari-lake",
+          "role": "amplifier",
+          "reach": 3105786
+        },
+        {
+          "personId": "mike-lee",
+          "role": "amplifier",
+          "reach": 696337
+        },
+        {
+          "personId": "chip-roy",
+          "role": "amplifier",
+          "reach": 535348
+        }
+      ],
       "whyItWorks": "It converts a procedural fact (the 60-vote filibuster) into a villain with a name and an easy fix (fire Thune). The target is a Republican, which makes it feel like insiders vs the base, and the 2026 midterm losses give it urgency. A rumored vote date keeps people posting.",
       "audience": "MAGA base activists, election-integrity groups, and conservatives frustrated with Senate Republicans.",
       "counter": "Name the real vote record: the Senate has voted on the bill several times and it failed to reach 60 with three Republicans opposed, not because the leader refused to hold votes (Federalist Foundation). Ask for the source of the 'Wednesday vote' and 'no talking filibuster' claims before sharing them.",
@@ -1915,6 +2011,13 @@
         "On the Right: it would be paid for by taxes and would fund care for immigrants."
       ],
       "amplifiers": "Progressive and labor accounts: Sen. Bernie Sanders, Sen. Ron Wyden, the Machinists Union, @Veronica2twit1; Mark Cuban (patient-account idea, on Jon Stewart's podcast); on the Right, accounts tying it to El-Sayed and 'TrumpCare.'",
+      "spreaders": [
+        {
+          "personId": "bernie-sanders",
+          "role": "originator",
+          "reach": 14974999
+        }
+      ],
       "whyItWorks": "A concrete, popular poll number, a named sponsor with a date, and a new fight over how far to go keep both the left and the Right posting. The 'incremental vs. all-at-once' split gives progressives a reason to pressure Democratic leaders.",
       "audience": "Progressive and younger Democrats, union members, Sanders and El-Sayed voters, and health-care activists. Opposition: Republicans and moderate Democrats wary of tax and cost arguments.",
       "counter": "Keep the focus on what Sanders and Wyden actually announced: a bill and hearings, not a vote, and a transition that starts with lowering the Medicare age. Check the wording of the poll question before citing the 66% figure as support for a specific bill.",
@@ -2122,6 +2225,20 @@
         "Defenders on the Right say the attacks are partisan and point to Hegseth's combat record (X News on the Army–Navy game)."
       ],
       "amplifiers": "Democratic and progressive accounts and officials: Gov. JB Pritzker (statements Dec 8 and Dec 13), ProPublica and its reporters, and critics who quote the report's headline. Hegseth's defenders are active in the same query.",
+      "spreaders": [
+        {
+          "personId": "jb-pritzker",
+          "role": "originator",
+          "firstSeen": "2026-12-13T22:56:33Z",
+          "topPostUrl": "https://x.com/GovPritzker/status/2132248338821009583",
+          "reach": 374014
+        },
+        {
+          "personId": "propublica",
+          "role": "amplifier",
+          "reach": 1087315
+        }
+      ],
       "whyItWorks": "A named investigative report, a named governor, and a date (Democrats take the House Jan. 3) turn a long-running 'remove Hegseth' demand into a countdown. It combines personal-safety stakes with the Iran war and shutdown fights.",
       "audience": "Democratic partisans, veterans' and women's-safety advocates, anti-war voters, and the Illinois governor's national audience.",
       "counter": "Lead with what ProPublica documented and how the Pentagon responded; do not attribute motives the reporting does not support. Removing a cabinet secretary needs a path (resignation, Senate conviction after impeachment), so avoid promising it.",
@@ -2318,6 +2435,13 @@
         "Right: no NDAA has ever targeted a single country's war."
       ],
       "amplifiers": "Sen. Tammy Duckworth, Rep. Thomas Massie, Rep. Ro Khanna, Jeffries, progressive accounts such as @ErikSperling and @HowleyReporter, and on the Right Rep. Dan Crenshaw and conservative aggregators.",
+      "spreaders": [
+        {
+          "personId": "thomas-massie",
+          "role": "amplifier",
+          "reach": 1827305
+        }
+      ],
       "whyItWorks": "The left has a simple demand (no money for an unauthorized war) and a must-pass bill to attach it to, with a veteran who climbed the Senate steps on prosthetics (X News) as a visual. The 'troops' bill' counter-frame gives the Right an equally simple message.",
       "audience": "Anti-war progressives, veterans, Democratic activists pressuring Jeffries and Schumer, and libertarian-leaning Republicans who voted for H. Con. Res. 126. Opposition: defense hawks and Trump loyalists.",
       "counter": "Separate the stopgap from the defense bill: the stopgap funding ran through March 19, 2027 (Trump signed it, per X News), so the NDAA is a policy fight, not a shutdown threat. Use the vote count (14 Republicans on the procedural vote, four on the House resolution) to show it is bipartisan.",
@@ -2540,6 +2664,13 @@
         "Noncitizens vote and the courts keep letting them (Wisconsin ruling; SSA data fight)."
       ],
       "amplifiers": "Right: Joe Hoft and Unite4Freedom's Harry Haury, @SmartBlooded, @leena129_linda, Kari Lake, and many small accounts tagging @POTUS, @VP and @StephenM.",
+      "spreaders": [
+        {
+          "personId": "kari-lake",
+          "role": "amplifier",
+          "reach": 3105786
+        }
+      ],
       "whyItWorks": "A huge round number and a simple instruction ('do not certify') are easy to repeat with no context. Court stories about noncitizens and citizenship checks can give believers a news hook, though we did not see the posts cite them.",
       "audience": "Election-denial and 'stop the steal' audiences, MAGA activists, and small accounts that repost viral graphics.",
       "counter": "Lead with certification facts and the audits already done (including Texas's risk-limiting audit and the courts' rulings), and ask where the 38 million figure comes from before engaging. Don't amplify the number itself.",
@@ -2742,6 +2873,20 @@
         "Some on the left are disappointed she is not running for president in 2028."
       ],
       "amplifiers": "@OccupyDemocrats (739K followers), @NathanielSami (187K), @Gianl1974, @TJVNEWS; Sen. Gillibrand, AG Letitia James (by declining), Working Families Party.",
+      "spreaders": [
+        {
+          "personId": "occupy-democrats",
+          "role": "amplifier",
+          "firstSeen": "2026-12-08T17:47:55Z",
+          "topPostUrl": "https://x.com/OccupyDemocrats/status/2130358728188707123",
+          "reach": 739177
+        },
+        {
+          "personId": "nathaniel-sami",
+          "role": "amplifier",
+          "reach": 187294
+        }
+      ],
       "whyItWorks": "A leader retiring and a named successor with a built-in grassroots base is a complete story with a clear next step. It also resolves the 'Schumer must go' fight from the Van Hollen race without a vote.",
       "audience": "Progressive and younger Democrats, Working Families Party and DSA-aligned voters, New York Democrats, and conservative critics of the left.",
       "counter": "Keep the timeline straight: Schumer was re-elected leader Dec 1 and announced retirement Dec 6 for 2028, so he remains leader through the next Congress. Treat primary matchups as speculation until candidates file.",
@@ -2949,6 +3094,13 @@
         "Khanna is using Mamdani to build his own 2028 profile."
       ],
       "amplifiers": "Right-wing accounts and media: Kari Lake, the Blaze, @elfaddis, @BNicholsLiberty, @Amy_Buttermaker, @1775Vibe; Fox News and Unusual Whales coverage.",
+      "spreaders": [
+        {
+          "personId": "kari-lake",
+          "role": "amplifier",
+          "reach": 3105786
+        }
+      ],
       "whyItWorks": "It reduces a hypothetical answer to a Q&A into a Democratic 'plan,' ties it to Mamdani's name recognition, and appeals to a constitutional principle supporters already hold. It also reads as proof of the bigger story the Right tells about Democrats' ambitions.",
       "audience": "Constitutional conservatives, MAGA and immigration-restriction audiences, and Mamdani critics.",
       "counter": "Quote Khanna accurately: he said he was 'open' to discussing it as a general matter, not that he is introducing an amendment, and Mamdani himself has said he is not interested in the presidency. An amendment needs two-thirds of Congress and three-fourths of states.",

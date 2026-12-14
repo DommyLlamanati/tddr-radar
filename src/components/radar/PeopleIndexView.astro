@@ -1,0 +1,50 @@
+---
+import PeopleTable, { type PeopleRow } from "./PeopleTable";
+import PeopleNote from "./PeopleNote.astro";
+import type { PeopleIndex } from "../../lib/people";
+import { TYPE_LABEL, compactNumber, timingLabel } from "../../lib/people";
+import { snapshotShortLabel } from "../../lib/history";
+
+interface Props {
+  index: PeopleIndex;
+}
+
+const { index } = Astro.props;
+const active = index.stats.filter((s) => s.total > 0);
+const rows: PeopleRow[] = active.map((s) => ({
+  id: s.person.id,
+  displayName: s.person.displayName,
+  handle: s.person.accounts[0]?.handle ?? "",
+  typeLabel: TYPE_LABEL[s.person.type],
+  lean: s.person.lean,
+  reach: s.reach,
+  reachLabel: s.reach ? compactNumber(s.reach) : "—",
+  total: s.total,
+  originated: s.originated,
+  amplified: s.amplified,
+  debunked: s.debunked,
+  medianHours: s.medianHours,
+  timing: timingLabel(s.medianHours),
+  topTopic: s.topics[0]?.topic ?? null,
+}));
+const tagged = index.taggedSnapshots;
+const tags = active.reduce((sum, s) => sum + s.total, 0);
+---
+
+<section class="flex flex-col gap-4" aria-labelledby="page-title">
+  <span class="font-mono text-[0.7rem] uppercase tracking-widest text-primary">Narrative spreaders</span>
+  <h1 id="page-title" class="font-display text-5xl font-extrabold uppercase leading-[0.9] tracking-tight sm:text-7xl">
+    Who's pushing<br /><span class="text-primary">the narratives</span>
+  </h1>
+  <p class="max-w-2xl text-muted-foreground">
+    {active.length} public figures, outlets and large accounts tagged on {tags} narrative{tags === 1 ? "" : "s"}
+    {tagged.length ? `across ${tagged.length} snapshot${tagged.length === 1 ? "" : "s"} (${snapshotShortLabel(tagged[0])} → ${snapshotShortLabel(tagged[tagged.length - 1])})` : ""}.
+    Sort by reach, by how many narratives they touch, or by how early they show up.
+  </p>
+</section>
+
+<section class="mt-10" aria-label="People">
+  <PeopleTable client:load rows={rows} />
+</section>
+
+<div class="mt-10"><PeopleNote /></div>

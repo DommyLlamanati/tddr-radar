@@ -1,0 +1,14 @@
+{
+  "id": "occupy-democrats",
+  "displayName": "Occupy Democrats",
+  "type": "influencer",
+  "lean": "Left",
+  "shortBio": "Democratic-aligned political media page.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@OccupyDemocrats",
+      "url": "https://x.com/OccupyDemocrats"
+    }
+  ]
+}

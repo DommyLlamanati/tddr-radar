@@ -1,0 +1,16 @@
+---
+import Radar from "../../layouts/Radar.astro";
+import PeopleIndexView from "../../components/radar/PeopleIndexView.astro";
+import { peopleIndex } from "../../lib/people";
+import { clip, SITE_NAME } from "../../lib/share";
+
+const index = await peopleIndex();
+const active = index.stats.filter((s) => s.total > 0).length;
+const description = clip(
+  `The public figures, outlets and large accounts pushing the narratives TDDR Radar tracks: ${active} tagged so far, sortable by reach, number of narratives and how early they show up.`,
+);
+---
+
+<Radar title="People" description={description} shareTitle={`Who's pushing the narratives · ${SITE_NAME}`}>
+  <PeopleIndexView index={index} />
+</Radar>

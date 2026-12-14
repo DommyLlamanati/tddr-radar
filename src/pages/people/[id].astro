@@ -1,0 +1,22 @@
+---
+import Radar from "../../layouts/Radar.astro";
+import PersonView from "../../components/radar/PersonView.astro";
+import type { PersonStats } from "../../lib/people";
+import { peopleIndex, TYPE_LABEL } from "../../lib/people";
+import { clip, SITE_NAME } from "../../lib/share";
+
+export async function getStaticPaths() {
+  const index = await peopleIndex();
+  return index.stats.map((stats) => ({ params: { id: stats.person.id }, props: { stats } }));
+}
+
+const { stats } = Astro.props as { stats: PersonStats };
+const p = stats.person;
+const description = clip(
+  `${p.displayName} (${TYPE_LABEL[p.type].toLowerCase()}): ${p.shortBio} Tagged on ${stats.total} narrative${stats.total === 1 ? "" : "s"} tracked by ${SITE_NAME}.`,
+);
+---
+
+<Radar title={p.displayName} description={description} shareTitle={`${p.displayName}: narratives pushed · ${SITE_NAME}`}>
+  <PersonView stats={stats} />
+</Radar>

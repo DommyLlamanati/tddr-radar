@@ -30,6 +30,56 @@ export const sourceLinkSchema = z.object({
   href: z.string().url(),
 });
 
+/* ---------------- People registry (narrative spreaders) ---------------- */
+
+/**
+ * Tracking rules for the people registry in `src/data/people/<id>.json`.
+ * Only public figures, outlets and large accounts are tracked, never private individuals.
+ * `minFollowers` is the floor for any tracked account: a spreader tag with a `reach`
+ * below it fails `npm run check:data`. 15K leaves headroom over a 10K line so an account
+ * does not fall out of scope after a small follower dip, and keeps near-private accounts out.
+ */
+export const PEOPLE_RULES = {
+  minFollowers: 15_000,
+} as const;
+
+const slugId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+
+export const personTypeSchema = z.enum(["politician", "pundit", "outlet", "influencer", "anonymous"]);
+/** Where the person or account sits. Right / Left match the site's two sides; Unclear when the record does not say. */
+export const personLeanSchema = z.enum(["Right", "Left", "Nonpartisan", "Unclear"]);
+
+export const personAccountSchema = z.object({
+  platform: z.enum(["x", "threads", "bluesky", "truth-social", "facebook", "instagram", "youtube", "tiktok", "web"]),
+  handle: z.string().min(1),
+  url: z.string().url(),
+});
+
+export const personSchema = z.object({
+  id: slugId,
+  displayName: z.string().min(1),
+  type: personTypeSchema,
+  lean: personLeanSchema,
+  shortBio: z.string().min(1).max(240),
+  accounts: z.array(personAccountSchema).min(1),
+});
+
+/**
+ * One person's part in one narrative, in one snapshot.
+ * - role: originator (first or source post), amplifier (spread it), debunker (pushed back).
+ * - firstSeen: timestamp of the person's earliest post on the narrative that was actually fetched.
+ * - topPostUrl: that person's most-engaged fetched post on the narrative.
+ * - reach: the account's follower count when the tag was made.
+ * Leave an optional field out when it is not known. Never estimate it.
+ */
+export const spreaderSchema = z.object({
+  personId: slugId,
+  role: z.enum(["originator", "amplifier", "debunker"]),
+  firstSeen: z.string().datetime({ offset: true }).optional(),
+  topPostUrl: z.string().url().optional(),
+  reach: z.number().int().nonnegative().optional(),
+});
+
 export const narrativeSchema = z.object({
   id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   title: z.string().min(1),
@@ -50,6 +100,8 @@ export const narrativeSchema = z.object({
   summary: z.string().min(1),
   talkingPoints: z.array(z.string().min(1)).min(1),
   amplifiers: z.string().min(1),
+  /** Tagged people from the registry. Optional: older snapshots have none. */
+  spreaders: z.array(spreaderSchema).optional(),
   whyItWorks: z.string().min(1),
   audience: z.string().min(1),
   counter: z.string().min(1),
@@ -131,6 +183,24 @@ export const snapshotSchema = z
         });
       }
       ids.add(narrative.id);
+      const people = new Set<string>();
+      for (const spreader of narrative.spreaders ?? []) {
+        if (people.has(spreader.personId)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["narratives"],
+            message: `Narrative "${narrative.id}" tags "${spreader.personId}" more than once.`,
+          });
+        }
+        people.add(spreader.personId);
+        if (spreader.reach !== undefined && spreader.reach < PEOPLE_RULES.minFollowers) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["narratives"],
+            message: `Narrative "${narrative.id}" tags "${spreader.personId}" with reach ${spreader.reach}, below the ${PEOPLE_RULES.minFollowers} follower minimum.`,
+          });
+        }
+      }
     }
   });
 
@@ -140,3 +210,29 @@ export type SourceLink = z.output<typeof sourceLinkSchema>;
 export type Narrative = z.output<typeof narrativeSchema>;
 export type Snapshot = z.output<typeof snapshotSchema>;
 export type Side = Narrative["side"];
+export type Person = z.output<typeof personSchema>;
+export type Spreader = z.output<typeof spreaderSchema>;
+export type SpreaderRole = Spreader["role"];
+
+/**
+ * Every spreader must point at a person in the registry. Returns one message per unknown
+ * personId; `npm run check:data` (and so every build) fails when the list is not empty.
+ */
+export function checkPeopleReferences(
+  snapshots: Pick<Snapshot, "id" | "narratives">[],
+  peopleIds: ReadonlySet<string>,
+): string[] {
+  const errors: string[] = [];
+  for (const snapshot of snapshots) {
+    for (const narrative of snapshot.narratives) {
+      for (const spreader of narrative.spreaders ?? []) {
+        if (!peopleIds.has(spreader.personId)) {
+          errors.push(
+            `${snapshot.id} / ${narrative.id}: unknown personId "${spreader.personId}" (add src/data/people/${spreader.personId}.json or fix the tag)`,
+          );
+        }
+      }
+    }
+  }
+  return errors;
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ma-rothman",
+  "displayName": "M.A. Rothman",
+  "type": "pundit",
+  "lean": "Right",
+  "shortBio": "Novelist and commentator.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@MichaelARothman",
+      "url": "https://x.com/MichaelARothman"
+    }
+  ]
+}

@@ -28,10 +28,17 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { snapshotSchema, type Snapshot } from "../src/data/schema.ts";
+import {
+  checkPeopleReferences,
+  personSchema,
+  snapshotSchema,
+  type Person,
+  type Snapshot,
+} from "../src/data/schema.ts";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const snapshotDir = path.join(root, "src/data/snapshots");
+const peopleDir = path.join(root, "src/data/people");
 
 export async function collectSignals(): Promise<never> {
   throw new Error(
@@ -134,23 +141,71 @@ function pinPublishedSnapshot(data: Snapshot): void {
   }
 }
 
+/** Validate every person file in src/data/people. The filename must match `id`. */
+async function readPeople(): Promise<Person[]> {
+  const names: string[] = await readdir(peopleDir).catch(() => []);
+  const files = names
+    .filter((name: string) => name.endsWith(".json"))
+    .sort();
+  const people: Person[] = [];
+  for (const name of files) {
+    const file = path.join(peopleDir, name);
+    let json: unknown;
+    try {
+      json = JSON.parse(await readFile(file, "utf8"));
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      throw new Error(`${file} is not valid JSON: ${message}`);
+    }
+    const parsed = personSchema.safeParse(json);
+    if (!parsed.success) {
+      const details = parsed.error.issues
+        .map((issue) => `${issue.path.join(".") || "(root)"}: ${issue.message}`)
+        .join("\n");
+      throw new Error(`${file} failed the person schema:\n${details}`);
+    }
+    if (parsed.data.id !== path.basename(name, ".json")) {
+      throw new Error(`${file} id "${parsed.data.id}" must match the filename.`);
+    }
+    people.push(parsed.data);
+  }
+  return people;
+}
+
+function assertPeopleReferences(snapshots: Snapshot[], people: Person[]): void {
+  const errors = checkPeopleReferences(snapshots, new Set(people.map((person) => person.id)));
+  if (errors.length > 0) {
+    throw new Error(`Spreader tags point at people who are not in src/data/people:\n- ${errors.join("\n- ")}`);
+  }
+}
+
 async function checkAll(): Promise<void> {
   const files = (await readdir(snapshotDir))
     .filter((name) => name.endsWith(".json"))
     .sort();
   if (files.length === 0) throw new Error(`No snapshot JSON files in ${snapshotDir}`);
+  const snapshots: Snapshot[] = [];
   for (const name of files) {
     const data = await readSnapshot(path.join(snapshotDir, name));
+    snapshots.push(data);
     const facts = data.narratives.reduce((total, narrative) => total + narrative.factChecks.length, 0);
     console.log(
       `${data.id}  ${data.updatedLabel}  ${data.narratives.length} narratives  ${facts} fact-checks`,
     );
   }
+  const people = await readPeople();
+  assertPeopleReferences(snapshots, people);
+  const tags = snapshots.reduce(
+    (total, snapshot) => total + snapshot.narratives.reduce((sum, narrative) => sum + (narrative.spreaders?.length ?? 0), 0),
+    0,
+  );
+  console.log(`people  ${people.length} in the registry  ${tags} spreader tags, all known`);
 }
 
 async function install(inputPath: string, force: boolean): Promise<void> {
   const absolute = path.resolve(inputPath);
   const data = await readSnapshot(absolute);
+  assertPeopleReferences([data], await readPeople());
   const destination = path.join(snapshotDir, `${data.id}.json`);
   const exists = await readFile(destination, "utf8").then(
     () => true,

@@ -1,0 +1,14 @@
+{
+  "id": "thomas-massie",
+  "displayName": "Rep. Thomas Massie",
+  "type": "politician",
+  "lean": "Right",
+  "shortBio": "U.S. Representative (R-KY).",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@RepThomasMassie",
+      "url": "https://x.com/RepThomasMassie"
+    }
+  ]
+}

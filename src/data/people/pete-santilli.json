@@ -1,0 +1,14 @@
+{
+  "id": "pete-santilli",
+  "displayName": "Pete Santilli",
+  "type": "pundit",
+  "lean": "Right",
+  "shortBio": "Conservative internet talk-show host.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@petersantilli",
+      "url": "https://x.com/petersantilli"
+    }
+  ]
+}

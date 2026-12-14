@@ -1,0 +1,14 @@
+{
+  "id": "next-news-network",
+  "displayName": "Next News Network",
+  "type": "outlet",
+  "lean": "Right",
+  "shortBio": "Conservative online news channel.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@nextnews",
+      "url": "https://x.com/nextnews"
+    }
+  ]
+}

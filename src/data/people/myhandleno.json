@@ -1,0 +1,14 @@
+{
+  "id": "myhandleno",
+  "displayName": "@MyHandleNo",
+  "type": "anonymous",
+  "lean": "Right",
+  "shortBio": "Pseudonymous pro-Trump account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@MyHandleNo",
+      "url": "https://x.com/MyHandleNo"
+    }
+  ]
+}
