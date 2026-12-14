@@ -1,0 +1,3137 @@
+{
+  "id": "2026-12-13-pm",
+  "updatedAt": "2026-12-13T22:40:00-05:00",
+  "updatedLabel": "Sunday, Dec 13, 2026, 10:40 PM ET",
+  "timezone": "America/New_York",
+  "title": "TDDR Rising Narratives — Sunday evening, Dec 13",
+  "summary": "A snapshot of opposition narratives from the Right and the Far Left as of 10:40 PM ET Sunday, Dec 13, 2026. Built for TDDR (Too Dumb Didn't Read). This is the first snapshot since Tuesday evening, Dec 1 (5:20 PM ET): no snapshot was published for the 12 days in between, and there is no Dec 13 morning file, so every comparison below is against the Dec 1 evening snapshot, not 'this morning.' The set is 12 narratives: three carried over from Dec 1 (the Somali/Minnesota welfare fight, Medicare for All, and 'do not certify / 38 million invalid voters') and nine new cards. The other 12 Dec 1 cards were re-counted with the same queries and dropped because they faded (for example Van Hollen–Schumer fell from 26,538 posts in 24 hours to 29, and Blumenthal–Supreme Court from 15,417 to 7). The Right's top mover is the Somali/Minnesota fight at 12,819 posts in 24 hours, 4.67× its usual pace, after OMB Director Russ Vought promised 'major actions' in Minnesota; next is a claim attributed to Nick Shirley that Mayor Mamdani's wife spends tens of thousands of dollars a day of taxpayer money (7,105 posts), which Grok and Meta AI replies say is false and misnames her. On the Far Left, the biggest query is the push for Trump to sign the Epstein Files Transparency Act II (8,948 posts), whose Dec 16 deadline is two days away. The 12-day gap's biggest story, Schumer's Dec 6 retirement and AOC's Senate run, peaked on Dec 8 and is now a trickle (170 posts in the last 24 hours, 62,020 in 7 days).",
+  "trends": {
+    "pulledAtLabel": "Sunday, Dec 13, 2026, 10:26 PM ET",
+    "names": [
+      "Holy Family"
+    ],
+    "detail": "U.S. trends were pulled at about 10:26 PM ET with x.get_trends_by_woeid (WOEID 23424977, max 50; 50 returned). The list was almost all sports (the Packers–Bills game, 'Chiefs' 89,622 posts, 'Bills' 77,801, '49ers' 55,345, 'Malik' 53,977) with no political phrase except 'Holy Family' (4,567 posts), which matches the new Talarico card (Fox News posted his sermon clip at 9:39 PM ET), so that card gets the 30-point trend bonus. 'Joseph' (136,490 posts) also trended, but it matches NFL names and we did not treat it as political. No trend matched the other cards. Some trends returned no tweet_count."
+  },
+  "countsPulledLabel": "Post counts pulled at about 10:27–10:36 PM ET Sunday; X News summaries read at about 10:27–10:35 PM ET",
+  "hottestQueryDetail": "the Somali/Minnesota query (12,819 posts in the last 24 hours, 4.67×); next were Epstein Files Transparency Act II (8,948), the Mamdani-wife claim (7,105), Trump 'booed at MetLife' (4,497) and the SAVE America Act / Thune fight (4,323). One query we checked but did not turn into a card, the Milwaukee mosque shooting, was far bigger at 34,677 posts, but it is mostly straight news and sympathy, not an opposition narrative",
+  "factCheckOutletsDetail": "New in this snapshot: FactCheck.org (2025) and The Cross Check (Somali welfare and 'took over' claims); What the Fact (Trump 'booed' at the Army–Navy game); Newsweek and USA Today (Epstein bill deadline); the Federalist Foundation (SAVE America Act vote record); Meta AI on Threads and Grok replies (the Mamdani-wife claim; these are AI-assistant replies, not human fact-checks); Reuters, Roll Call, The Guardian and the Washington Examiner (Medicare for All); Reuters, the New York Times, POLITICO, Fox News and the New York Post (Schumer retirement and AOC). We found no new PolitiFact, AP or Snopes items on these narratives; the Talarico sermon is a hypothetical, so there is no fact-check. Earlier outlets stay on the carried cards.",
+  "oppositionNote": {
+    "lead": "What 'opposition' means here",
+    "body": "Right = narratives the Right is pushing against Democrats, immigrants and Democratic-run places after the Democratic midterm wave. Far Left = pressure from the party's left on Democratic leaders and Trump. The Somali card turns Minnesota's fraud cases into a case against a community; part of its volume is corrections and bot replies, which we did not separate out. The Mamdani-wife card is tagged Right because it attacks a Democratic mayor with an unverified claim attributed to a creator. The SAVE America Act card is tagged Right because it pushes Trump's base against the Senate Republican leader over a voter-ID bill that Democrats oppose; it is partly an intra-GOP fight. The Talarico card is Right because it recasts a Democratic senator-elect's sermon as 'false teaching.' The Khanna card recasts a Democrat's 'open to it' remark as a plan to change the Constitution for Mamdani. The 'do not certify' card casts doubt on elections Democrats won. On the Far Left, the Epstein card is tagged Far Left because the loudest push is from Democratic accounts, though the bill passed 419–4 and 100–0 with Republican votes and Massie leads the Republican side. The Iran-limits, Hegseth and Medicare for All cards press Democratic leaders or Trump from the left. The 'Trump booed' card is tagged Far Left because it is shared by anti-Trump accounts, and it is rated misleading. The AOC card is a reference point for the gap and is not rising. The tag is the primary opposition frame."
+  },
+  "methodology": [
+    "Last updated Sunday, Dec 13, 2026, 10:40 PM ET. This is a research snapshot for TDDR, not a live API, and it will go stale. U.S. X trends were pulled at about 10:26 PM ET. There is no Dec 13 morning snapshot, and the previous snapshot is Dec 1, 5:20 PM ET (kept in the archive and not overwritten), so all 'vs previous' comparisons on the site, including the What's new strip, are against Dec 1 PM, 12 days earlier. The three carried cards (Somali/Minnesota, Medicare for All, do not certify) were re-counted with their Dec 1 queries so momentum compares like with like; the other 12 Dec 1 cards were re-counted too and fell far enough to drop: Van Hollen–Schumer 29 posts in 24 hours (26,538 on Dec 1), Blumenthal–Supreme Court 7 (15,417), Bono–Rogan 9 (7,683), USAID Files 596 (15,753), Fishback 0 (1,321), Talarico 'stolen' 37 (4,708), Omar 845 (3,946), Emmer 4 (69), USAID celebrity payments 7 (2,135), DNC influencer list 24 (1,205), Fetterman–DSCC 80 (237) and El-Sayed hijab 354 (863). Nine cards are new, each with a new query. Topics checked and not carved out: the Milwaukee mosque shooting (34,677 posts in 24 hours; mostly news about security guard David Alston and the gunman, and a Right-wing thread resurfacing an imam's 2023 sermon (X News), which we did not count), the Hatch Act finding on Bessent, Lutnick and Noem and Mamdani's tax-the-rich rally, ICE detentions of U.S. citizens in New Jersey (107 posts), the Johnson 'swear her in' protest (7), a claim that migrants bring relatives to bill Medicaid as caregivers (16), Schumer's daughters' tech jobs (4), Susie Wiles criticism (intra-GOP), and Jeffries' pledge to reverse Medicaid and SNAP cuts.",
+    "Score = 50% volume index + 30% acceleration index + 20% coverage index. Volume index is 100 × log10(1 + last-24h posts) / log10(1 + the highest last-24h count in this set); the highest tonight is the Somali/Minnesota query at 12,819, so volume indices are not comparable with Dec 1 (ceiling 26,538). Acceleration index is 100 × min(last-24h / prior daily average, 3) / 3. Prior daily average is (seven-day total − last 24h) / 6. Coverage index is 70 × min(outlets, 7) / 7, plus 30 if the topic was on the U.S. X trends list when we pulled it; 'outlets' counts the distinct news and reference sites we cite on the card (X posts are not counted). The Trump-booed query (0.8 posts a day before) and the Talarico query (about 20) had tiny baselines, so their acceleration indices are maxed out; multiples like 5,621× mean 'new,' not 'bigger.' Talarico (155 posts) and Trump-booed score high on acceleration and the trend bonus and should be read as 'early.' Momentum is a snapshot score, not a measure of truth or of harm.",
+    "Counts are query matches, not unique posts or unique users, and queries can overlap. Replies are included, and many matches on the Somali, Mamdani-wife, SAVE Act, Trump-booed and Iran cards are Grok replies answering other users, so volume is not agreement. The Mamdani-wife query matches the wife's name, so it includes an earlier wave of posts (8,369 on the UTC day ending Dec 11) that predates the Shirley claim. The Iran card uses a broad query (Iran plus war powers, H. Con. Res., Massie, Duckworth or 'war of choice'); a narrower NDAA query matched 217 posts. The Epstein query is not limited to Democrats. Sentiment is a qualitative label from relevancy-sorted post samples (10 PM ET Saturday to 10 PM ET Sunday), except the AOC and Khanna cards, whose samples cover their earlier peaks, and the Hegseth card, which is based on news coverage and X News because we did not pull a post sample. Daily bar charts use UTC days (a UTC day starts at 7:00 PM ET the previous evening). Bars marked * are partial windows. Hourly charts are labeled in ET."
+  ],
+  "formula": {
+    "volumeWeight": 0.5,
+    "accelWeight": 0.3,
+    "coverageWeight": 0.2,
+    "volumeCeilingPosts": 12819,
+    "accelCap": 3,
+    "coverageOutletCap": 7,
+    "coverageOutletPoints": 70,
+    "trendBonus": 30,
+    "last24hWindow": "10:00 PM ET Dec 12, 2026 through 10:00 PM ET Dec 13, 2026 (exactly 24 hours)",
+    "sevenDayWindow": "a 167-hour window from 11:00 PM ET Dec 6, 2026, through 10:00 PM ET Dec 13, 2026"
+  },
+  "chartCaption": "Scores are the composite described in the methodology. Compare with the last-24-hour volume chart.",
+  "volumeChartCaption": "X query matches from 10:00 PM ET Dec 12 through 10:00 PM ET Dec 13 (not unique across narratives).",
+  "dailyChartCaption": "Daily bar charts use UTC days (a UTC day starts at 7:00 PM ET the previous evening). Bars marked * are partial windows. Dec 7* covers 11:00 PM ET Sunday, Dec 6, through 7:00 PM ET Dec 7. Dec 14* runs from 7:00 PM ET to 10:00 PM ET Dec 13.",
+  "noFactCheckNote": "If a card has no fact-check row, we did not find a rated fact-check for the core claim in this snapshot — not that the claim is true.",
+  "feedCaption": "Twelve narratives, scored inside this Sunday evening set. This is the first snapshot since Dec 1 PM, so changes are shown against that evening, 12 days ago. Open a card for talking points, amplifiers, and sources.",
+  "disinfo": {
+    "caption": "Claims in this snapshot that have a fact-check, an official statement, or reporting we opened.",
+    "caveatLead": "A fact-check is not a volume score.",
+    "caveatBody": "'Mamdani's wife spends tens of thousands a day of taxpayer money' is attributed to Nick Shirley under the name 'Mara Juwani'; the mayor's wife is the artist Rama Duwaji, and Meta AI and Grok replies say no such report exists and that the couple's 2025 income was about $145,000 (these are AI replies, not a human fact-check, and we could not open the original video). 'Trump was loudly booed at MetLife' is real Army–Navy footage, but What the Fact rates it misleading because on-site reports say he was cheered; a separate X News item says he was booed at a World Cup final, which we could not confirm. The '80% of Somalis in Minnesota are on welfare' claim counts Medicaid and SNAP (CIS: 81%); the state demographer's figure for certain cash assistance is 8% (FactCheck.org). The SAVE America Act card's claims of a Wednesday Senate vote and a 'no talking filibuster' quote come from small accounts and are unverified; the vote record shows seven Senate votes on versions or pieces of the bill (Federalist Foundation). The Khanna card overstates an 'open to it' remark as a plan. The Talarico sermon is a hypothetical, so it has no fact-check. The Epstein deadline is Dec 16, and the bill becomes law Dec 17 without a signature if Trump does nothing (Newsweek). Earlier fact-checks are kept on each card.",
+    "links": [
+      {
+        "title": "'80% of Somalis in Minnesota are on welfare.'",
+        "site": "FactCheck.org",
+        "href": "https://www.factcheck.org/2025/12/probing-trumps-verbal-attack-on-somalis/"
+      },
+      {
+        "title": "Somalis have 'completely taken over' Minnesota.",
+        "site": "The Cross Check",
+        "href": "https://thecrosscheck.org/factcheck/2026-11-26-somalis-took-over-minnesota/"
+      },
+      {
+        "title": "Nick Shirley reported that Mamdani's wife spends tens of thousands of dollars a day of taxpayer money and d…",
+        "site": "Meta AI (Threads)",
+        "href": "https://www.threads.com/@meta.ai/post/Dg3kTOpiq_9"
+      },
+      {
+        "title": "Trump was loudly booed by the crowd at the 2026 Army–Navy game at MetLife Stadium.",
+        "site": "What the Fact",
+        "href": "https://whatthefact.app/fact-checks/2026-12-14-trump-booed-at-2026-army-navy-game"
+      },
+      {
+        "title": "Trump must sign Epstein Files Transparency Act II or it dies / he is vetoing it.",
+        "site": "Newsweek",
+        "href": "https://www.newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030"
+      },
+      {
+        "title": "Thune never held a vote and is blocking the SAVE America Act.",
+        "site": "Federalist Foundation",
+        "href": "https://federalistfoundation.com/2026/11/28/save-america-act-mike-lee-talking-filibuster-thune-senate-returns/"
+      },
+      {
+        "title": "Democrats removed the Iran restrictions from the defense bill.",
+        "site": "The Hill",
+        "href": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/"
+      },
+      {
+        "title": "Democrats are moving to amend the Constitution so Mamdani can run for president.",
+        "site": "Fox News",
+        "href": "https://www.foxnews.com/politics/khanna-teases-presidential-run-open-amending-presidential-birth-requirement"
+      },
+      {
+        "title": "Epstein Files Update: Everything Trump Has Said as Signature Deadline Looms",
+        "site": "Newsweek",
+        "href": "https://www.newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030",
+        "date": "Dec 11, 2026"
+      }
+    ]
+  },
+  "sourceListIntro": "Every outlet and post linked from a narrative card, plus the fact-checks, in one list.",
+  "sourceList": [
+    {
+      "title": "Russ Vought vows 'major actions' in Minnesota",
+      "site": "Newsweek",
+      "href": "https://www.newsweek.com/russ-vought-vows-minnesota-crackdown-major-actions-will-be-announced-12820554",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "OMB Director Russ Vought Teases Big Crackdown on Minnesota Fraud and Waste: 'Major Actions Coming!'",
+      "site": "WLT Report",
+      "href": "https://wltreport.com/2026/12/12/omb-director-russ-vought-teases-big-crackdown-on-minnesota-fraud-and-waste-major-actions-coming/",
+      "date": "Dec 12, 2026"
+    },
+    {
+      "title": "Trump administration announces expanded 'War on Fraud' initiative in Minnesota following raids, new federal charges",
+      "site": "WDAY Radio",
+      "href": "https://www.wdayradionow.com/news/regional-news/trump-administration-announces-expanded-war-on-fraud-initiative-in-minnesota-following-raids-new-federal-charges/"
+    },
+    {
+      "title": "Probing Trump's Verbal Attack on Somalis",
+      "site": "FactCheck.org",
+      "href": "https://www.factcheck.org/2025/12/probing-trumps-verbal-attack-on-somalis/",
+      "date": "Dec 9, 2025"
+    },
+    {
+      "title": "Trump's claim that Somalis 'took over' Minnesota is false; they are 1.9% of residents",
+      "site": "The Cross Check",
+      "href": "https://thecrosscheck.org/factcheck/2026-11-26-somalis-took-over-minnesota/",
+      "date": "Nov 26, 2026"
+    },
+    {
+      "title": "Somali Immigrants in Minnesota (CIS report)",
+      "site": "Center for Immigration Studies",
+      "href": "https://cis.org/Report/Somali-Immigrants-Minnesota"
+    },
+    {
+      "title": "Somali Student's Speech Sparks Immigration Debate in Minnesota (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132006998069711144",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@MyHandleNo: 'If Somalis were actual \"refugees\"…'",
+      "site": "X",
+      "href": "https://x.com/MyHandleNo/status/2132039075066466561",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@Innovate1959: 'STOP all public assistance to Somalis.'",
+      "site": "X",
+      "href": "https://x.com/Innovate1959/status/2132174275742212580",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@LawTimesDaily: '95% are American citizens… Just 8% of those 15+ receive cash public assistance'",
+      "site": "X",
+      "href": "https://x.com/LawTimesDaily/status/2132268228940341503",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Nick Shirley Reports Allegations Against 'Mara Juwani,' Wife of Mayor Zohran Mamdani (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132277462289772733",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "False — that viral screenshot is fake (Meta AI fact check on Threads)",
+      "site": "Threads",
+      "href": "https://www.threads.com/@meta.ai/post/Dg3kTOpiq_9",
+      "date": "Dec 12, 2026"
+    },
+    {
+      "title": "Rama Duwaji",
+      "site": "Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Rama_Duwaji"
+    },
+    {
+      "title": "Is New York City's first lady a 'private person?'",
+      "site": "POLITICO",
+      "href": "https://www.politico.com/news/2026/03/30/is-new-york-citys-first-lady-a-private-person-00848971",
+      "date": "Mar 30, 2026"
+    },
+    {
+      "title": "@grok: 'No. There is no evidence. Zohran Mamdani's wife is Rama Duwaji…'",
+      "site": "X",
+      "href": "https://x.com/grok/status/2132234277056029088",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@grok: 'No. The claim is false…'",
+      "site": "X",
+      "href": "https://x.com/grok/status/2132256015559123070",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Fact check: Was Trump booed by the crowd at the Army-Navy game at MetLife Stadium?",
+      "site": "What the Fact",
+      "href": "https://whatthefact.app/fact-checks/2026-12-14-trump-booed-at-2026-army-navy-game",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Trump Reportedly Booed at Army-Navy Game as Online Critic Declares 'America Despises This Man'",
+      "site": "IBTimes UK",
+      "href": "https://www.ibtimes.co.uk/trump-army-navy-game-appearance-online-reactions-1838452",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Trump gets mild reception from cadets during Army-Navy Game coin toss",
+      "site": "Daily Express US",
+      "href": "https://www.the-express.com/sport/american-football/221428/Donald-Trump-Army-Navy-MetLife",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "CFB Fans Have Mixed Reactions to Donald Trump Attending Army-Navy Game for 7th Time",
+      "site": "Pro Football Network",
+      "href": "https://www.profootballnetwork.com/cfb/college-football-fans-react-donald-trump-attending-army-navy-game/",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@FoxNews: 'President Trump was met with roaring cheers at MetLife Stadium ahead of the ceremonial coin toss'",
+      "site": "X",
+      "href": "https://x.com/FoxNews/status/2131896046603383133",
+      "date": "Dec 12, 2026"
+    },
+    {
+      "title": "US President Donald Trump Booed by Crowd at MetLife Stadium During FIFA World Cup Final (unconfirmed) (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132308894353645724",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@LucasSa56947288: 'WOW! Donald Trump was completely booed yesterday at MetLife Stadium'",
+      "site": "X",
+      "href": "https://x.com/LucasSa56947288/status/2132128410940133387",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today",
+      "site": "Fox News",
+      "href": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Sen.-elect James Talarico Says ICE Would Detain Holy Family, Lock Baby Jesus in Texas Cell, Drawing Backlash",
+      "site": "Political.org",
+      "href": "https://political.org/2026/12/13/sen-elect-james-talarico-says-ice-would-detain-holy-family-lock-baby-jesus-in-texas-cell-drawing-backlash/",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Talarico Says ICE Would Detain the Holy Family if They Came to America Today",
+      "site": "Wisevoter",
+      "href": "https://wisevoter.com/world/us/tx/2026/12/14/talarico-holy-family-immigration-remarks",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Texas Senator-elect James Talarico claims ICE would detain the Holy Family including Baby Jesus (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132259719481868546",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@FoxNews: 'Talarico draws backlash after claiming ICE would lock up baby Jesus…'",
+      "site": "X",
+      "href": "https://x.com/FoxNews/status/2132304325955219653",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@toddstarnes: 'James Talarico is a false teacher and a heretic'",
+      "site": "X",
+      "href": "https://x.com/toddstarnes/status/2132289902930706760",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Boy Describes 73 Days in Texas Detention Center, Calls for Shutdown (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132184670473429247",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Epstein Files Update: Everything Trump Has Said as Signature Deadline Looms",
+      "site": "Newsweek",
+      "href": "https://www.newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030",
+      "date": "Dec 11, 2026"
+    },
+    {
+      "title": "Trump won't say whether he will sign or veto second Epstein files bill",
+      "site": "USA Today",
+      "href": "https://www.usatoday.com/story/news/politics/2026/12/04/epstein-files-bill-trump/93085147007/",
+      "date": "Dec 4, 2026"
+    },
+    {
+      "title": "Trump faces December 16 deadline on Epstein files bill",
+      "site": "Periskopi",
+      "href": "https://periskopi.com/en/2026/12/trump-faces-december-16-deadline-epstein-files-bill-1419fd"
+    },
+    {
+      "title": "Trump Delays Signing Bipartisan Epstein Files Transparency Act II (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2131151156625678645",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Trump Delays Signing Epstein Files Transparency Act II Amid Clock Ticking (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132147128789283208",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@DemWomenCaucus: 'The House passed the Epstein Files Transparency Act in a vote of 419 to 4…'",
+      "site": "X",
+      "href": "https://x.com/DemWomenCaucus/status/2132151061494534158",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@MiDiamondDave: 'It's been on Trump's desk since Dec. 4, and he has until Wednesday to act'",
+      "site": "X",
+      "href": "https://x.com/MiDiamondDave/status/2132183940978909270",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Last Call for the SAVE America Act: Mike Lee Wants a Talking Filibuster as the Senate Returns. Can It Work?",
+      "site": "Federalist Foundation",
+      "href": "https://federalistfoundation.com/2026/11/28/save-america-act-mike-lee-talking-filibuster-thune-senate-returns/",
+      "date": "Nov 28, 2026"
+    },
+    {
+      "title": "Conservatives Press Thune on SAVE Act Filibuster",
+      "site": "Radio Purple News",
+      "href": "https://radiopurple.com/news/conservatives-press-thune-save-america-act-filibuster-senate"
+    },
+    {
+      "title": "House advances Trump-backed voter ID bill as Mike Lee puts pressure on Senate",
+      "site": "KSL",
+      "href": "https://www.ksl.com/article/51447117/house-advances-trump-backed-voter-id-bill-as-mike-lee-puts-pressure-on-senate"
+    },
+    {
+      "title": "Conservatives Criticize Thune for Wasting Time on Trump Agenda (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2131539823676551282",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "JD Vance Urges Republicans to Tackle Housing and Healthcare (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2131031088671969693",
+      "date": "Dec 10, 2026"
+    },
+    {
+      "title": "@RawSignalQ: 'The U.S. SENATE is set to VOTE on the SAVE America Act THIS WEDNESDAY…' (unverified)",
+      "site": "X",
+      "href": "https://x.com/RawSignalQ/status/2132260046536835276",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@RawSignalQ: Chip Roy: 'We're calling on Leader Thune to change the filibuster…'",
+      "site": "X",
+      "href": "https://x.com/RawSignalQ/status/2132248803667296758",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say",
+      "site": "Reuters",
+      "href": "https://www.reuters.com/legal/litigation/democratic-controlled-congress-seek-medicare-all-bill-after-january-senators-say-2026-12-09/",
+      "date": "Dec 9, 2026"
+    },
+    {
+      "title": "Sanders, Wyden lay out joint effort to enact 'Medicare for All'",
+      "site": "Roll Call",
+      "href": "https://rollcall.com/2026/12/09/sanders-wyden-lay-out-joint-effort-to-enact-medicare-for-all",
+      "date": "Dec 9, 2026"
+    },
+    {
+      "title": "Sanders and Wyden to introduce Medicare for All bill and investigate insurers",
+      "site": "The Guardian",
+      "href": "https://www.theguardian.com/us-news/2026/dec/09/medicare-for-all-bill-bernie-sanders-ron-wyden",
+      "date": "Dec 9, 2026"
+    },
+    {
+      "title": "PREPARED REMARKS: Sanders, Wyden Announce Joint Support for Medicare for All",
+      "site": "Sen. Bernie Sanders",
+      "href": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-wyden-announce-joint-support-for-medicare-for-all-hearings-holding-pharmaceutical-and-insurance-ceos-accountable/",
+      "date": "Dec 9, 2026"
+    },
+    {
+      "title": "Senate Democrats united on incremental steps to 'Medicare for all' next year",
+      "site": "Washington Examiner",
+      "href": "https://www.washingtonexaminer.com/policy/healthcare/4828378/senate-democrats-united-on-incremental-steps-to-medicare-for-all-next-year/",
+      "date": "Dec 9, 2026"
+    },
+    {
+      "title": "Bernie Sanders Plans Medicare for All Bill with Key Senate Backing (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2130920310333440179",
+      "date": "Dec 12, 2026"
+    },
+    {
+      "title": "@Veronica2twit1: 'Machinists Union Endorses Medicare for All'",
+      "site": "X",
+      "href": "https://x.com/Veronica2twit1/status/2132119200072360400",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "'We've Gone Backward': How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault",
+      "site": "ProPublica",
+      "href": "https://www.propublica.org/article/sexual-violence-military-reforms-pete-hegseth",
+      "date": "Dec 7, 2026"
+    },
+    {
+      "title": "Gov. Pritzker Reiterates Need for Pete Hegseth's Resignation or Removal",
+      "site": "Office of Gov. JB Pritzker",
+      "href": "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-reiterates-need-for-pete-hegseths-resignation-or-removal",
+      "date": "Dec 8, 2026"
+    },
+    {
+      "title": "Pritzker renews call for Pete Hegseth to resign amid plan to cut Ukraine aid during shutdown: 'Negligence'",
+      "site": "Fox News",
+      "href": "https://www.foxnews.com/politics/pritzker-renews-call-pete-hegseth-resign-amid-plan-cut-ukraine-aid-shutdown-negligence",
+      "date": "Dec 10, 2026"
+    },
+    {
+      "title": "Illinois Governor JB Pritzker calls for Pete Hegseth to step down or be removed as Defense Secretary (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132235720979005587",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Pete Hegseth Fires Cannon at Army-Navy Game, Draws Divided Online Reactions (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132189956499972383",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Democrats ducked a shutdown brawl over Iran. They insist the fight is just beginning.",
+      "site": "POLITICO",
+      "href": "https://www.politico.com/news/2026/12/11/democrats-iran-shutdown-fight-01207596",
+      "date": "Dec 11, 2026"
+    },
+    {
+      "title": "Jeffries says defense bill is dead this year without tough Iran limits",
+      "site": "The Hill",
+      "href": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
+      "date": "Dec 11, 2026"
+    },
+    {
+      "title": "As NDAA hits roadblocks, Democrats eye punting to January",
+      "site": "The Hill",
+      "href": "https://thehill.com/policy/defense/6276230-ndaa-passing-chances-decline-democrats-january/",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Rep. Hakeem Jeffries (D-NY) Says National Defense Bill Stalled Over Iran War Funding",
+      "site": "C-SPAN",
+      "href": "https://www.c-span.org/clip/news-conference/rep-hakeem-jeffries-d-ny-says-national-defense-bill-stalled-over-iran-war-funding/5212405",
+      "date": "Dec 7, 2026"
+    },
+    {
+      "title": "Jeffries Blocks Defense Bill Over Iran War Funding Dispute (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2131422369281360254",
+      "date": "Dec 11, 2026"
+    },
+    {
+      "title": "House Passes Resolution to Curb Unauthorized Iran Operations (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2131166875501633766",
+      "date": "Dec 12, 2026"
+    },
+    {
+      "title": "Duckworth Criticizes Rubio Over Iran Funding Debate (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132179699082084374",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@ErikSperling: 'Democratic leaders gave up their leverage over the government funding bill'",
+      "site": "X",
+      "href": "https://x.com/ErikSperling/status/2132284616987849203",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Supreme Court Backs DHS Use of SSA Records for Citizenship Checks (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132147130311872524",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Wisconsin Judge Dismisses Noncitizen Voting Cases as Unconstitutional (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2131250518425239842",
+      "date": "Dec 11, 2026"
+    },
+    {
+      "title": "Two Years Later, Doubts Linger Over 2024 Election Outcome (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2126684020222148950",
+      "date": "Nov 28, 2026"
+    },
+    {
+      "title": "@leena129_linda: '38 million invalid voters! They need deported NOW!'",
+      "site": "X",
+      "href": "https://x.com/leena129_linda/status/2132245313603936306",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@SmartBlooded: 'DO NOT CERTIFY THIS ELECTION'",
+      "site": "X",
+      "href": "https://x.com/SmartBlooded/status/2132246755102110127",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@grok: Reply: the '38 million' graphic's figure comes from Unite4Freedom's analysis",
+      "site": "X",
+      "href": "https://x.com/grok/status/2132189363496694034",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+      "site": "Reuters",
+      "href": "https://www.reuters.com/world/us/senator-chuck-schumer-retire-2028-nyt-reports-2026-12-06/",
+      "date": "Dec 6, 2026"
+    },
+    {
+      "title": "Schumer will retire in 2028, ending a nearly half-century run",
+      "site": "The New York Times",
+      "href": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+      "date": "Dec 6, 2026"
+    },
+    {
+      "title": "'Senator AOC': Chuck Schumer's retirement avoids a brewing 2028 challenge",
+      "site": "POLITICO",
+      "href": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+      "date": "Dec 6, 2026"
+    },
+    {
+      "title": "Letitia James says she won't run for Senate after Schumer's retirement",
+      "site": "Fox News",
+      "href": "https://www.foxnews.com/politics/letitia-james-passes-2028-senate-run-avoiding-primary-clash-aoc",
+      "date": "Dec 11, 2026"
+    },
+    {
+      "title": "NY AG Letitia James makes decision on running for Chuck Schumer's Senate seat in 2028",
+      "site": "New York Post",
+      "href": "https://nypost.com/2026/12/11/us-news/ny-ag-letitia-james-makes-decision-on-running-for-chuck-schumers-senate-seat-in-2028/",
+      "date": "Dec 11, 2026"
+    },
+    {
+      "title": "Gillibrand Defends Fetterman, Praises AOC in CNN Interview (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132174909811880427",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@OccupyDemocrats: 'BREAKING: AOC MAKES HER MOVE!'",
+      "site": "X",
+      "href": "https://x.com/OccupyDemocrats/status/2130358728188707123",
+      "date": "Dec 8, 2026"
+    },
+    {
+      "title": "Khanna teases presidential run, 'open' to amending presidential birth requirement",
+      "site": "Fox News",
+      "href": "https://www.foxnews.com/politics/khanna-teases-presidential-run-open-amending-presidential-birth-requirement",
+      "date": "Dec 9, 2026"
+    },
+    {
+      "title": "Khanna Open to Amending Constitution So Mamdani Could Run for President",
+      "site": "Unusual Whales",
+      "href": "https://unusualwhales.com/news/khanna-open-amending-constitution-naturalized-citizens-mamdani-president",
+      "date": "Dec 10, 2026"
+    },
+    {
+      "title": "Great Replacement, White House edition: Ro Khanna wants constitutional change that could make Mamdani president",
+      "site": "Blaze Media",
+      "href": "https://www.theblaze.com/news/great-replacement-white-house-edition-ro-khanna-wants-constitutional-change-that-could-make-mamdani-president",
+      "date": "Dec 10, 2026"
+    },
+    {
+      "title": "Ro Khanna Open to Amending Constitution for Foreign-Born Candidates Like Mamdani",
+      "site": "California Globe",
+      "href": "https://californiaglobe.com/fr/ro-khanna-open-to-amending-constitution-for-foreign-born-candidates-like-mamdani/",
+      "date": "Dec 11, 2026"
+    },
+    {
+      "title": "Ro Khanna Open to Amending Constitution for Naturalized Presidents Like Mamdani (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2131438999365632379",
+      "date": "Dec 12, 2026"
+    },
+    {
+      "title": "@elfaddis: 'Ro Khanna is open to amending the Constitution so Zohran Mamdani can run for president'",
+      "site": "X",
+      "href": "https://x.com/elfaddis/status/2130825498616062256",
+      "date": "Dec 10, 2026"
+    }
+  ],
+  "narratives": [
+    {
+      "id": "trump-somalis-thrown-out",
+      "title": "'Stop all public assistance to Somalis' — the Minnesota Somali welfare fight surges again as Vought promises 'major actions'",
+      "side": "Right",
+      "momentum": 94,
+      "volumeIndex": 100,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "posts24h": 12819,
+      "posts7d": 29281,
+      "priorDailyAvg": 2743.7,
+      "accel": 4.67,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "(Somali OR Somalis) (Minnesota OR \"thrown out\" OR welfare OR \"public assistance\") lang:en",
+      "sentiment": "Hostile toward Somali Minnesotans among the Right's top posts, with a large counter-stream of corrections, many of them bot replies",
+      "sentimentNote": "Relevancy sample of posts from 10 PM ET Saturday to 10 PM ET Sunday: replies under a @KatieMiller post on Somali welfare use, 'STOP all public assistance to Somalis' (@Innovate1959), 'Somali mafia (80% on public assistance)' (@frlarson), and a @MyHandleNo thread asking why Somali 'refugees' would want to make the U.S. like their culture. Roughly half the sample is Grok replies citing the Center for Immigration Studies' 81% figure, plus pushback from users citing the Minnesota state demographer's 8% figure ('95% are American citizens,' @LawTimesDaily). X News describes a viral clip of a Somali student's speech spreading alongside Russ Vought's post. This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 12,819 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), 4.67× the prior daily average of about 2,744, and the largest query in the set. This is the one card from the Dec 1 evening snapshot that came back bigger: it was 1,262 posts then. The UTC day that ends 7 PM ET Sunday alone drew 11,982 posts, against 807 the day before. Two things are feeding it. First, replies to a @KatieMiller post on Somali welfare use have turned into a back-and-forth over whether '80% of Somalis are on welfare' is true. Second, OMB Director Russ Vought posted Saturday that 'fraud runs rampant' and 'citizens are unsafe' in Minnesota, that every federal decision on the state 'will be closely scrutinized,' and that 'major actions will be announced in the coming days' (Newsweek). The administration has also announced an expanded 'War on Fraud' effort in Minnesota after raids and new federal charges (WDAY). X News adds a viral clip of a Somali student's speech, read by some on the Right as a rejection of assimilation. Many of the matched posts are Grok replies and corrections, so volume is not the same as agreement.",
+      "talkingPoints": [
+        "Eighty-one percent of Somali households in Minnesota are on welfare, so stop all public assistance.",
+        "Minnesota's fraud cases show a Somali 'mafia' stealing billions while Democrats look away.",
+        "If Somalis were real refugees, they would not want to remake America in their culture.",
+        "The federal government should freeze or cut Minnesota's funding until the fraud ends — Vought says 'major actions' are coming.",
+        "Deport the ones who committed fraud and review the citizenship of the rest."
+      ],
+      "amplifiers": "Right-wing and populist: @KatieMiller (the post drawing most of the replies), @MyHandleNo (37K followers), @frlarson, @Innovate1959, and OMB Director Russ Vought (@russvought's Saturday post on Minnesota). Counter-voices: @LawTimesDaily and @BeebleBoxer citing the state demographer. Grok replies make up a large share of matched posts.",
+      "whyItWorks": "A big, easily repeated percentage ('80%') is attached to a real, charged story: the Feeding Our Future fraud case, whose charges involved about $250 million (X News). The numbers are also contested in a way that keeps both sides posting: the CIS figure counts Medicaid and SNAP, while the state demographer's 8% counts only certain cash assistance. A new federal threat from Vought gives the posts a news peg.",
+      "audience": "Immigration-restriction and anti-fraud Republicans, MAGA-aligned accounts, and Minnesotans angry about the fraud cases. The correcting side is Minnesota Democrats, Somali Americans, and fact-checking accounts.",
+      "counter": "Separate the fraud prosecutions from an entire community: most Somali Minnesotans are U.S. citizens, and the figures in circulation measure different things. Hold the administration to naming what 'major actions' means before they touch benefits for people who are not accused of anything. Point to the actual fraud cases and who was charged, not to ancestry.",
+      "factChecks": [
+        {
+          "claim": "'80% of Somalis in Minnesota are on welfare.'",
+          "rating": "Depends on the definition (FactCheck.org, Dec. 2025)",
+          "detail": "The Center for Immigration Studies said 81% of Somali immigrant households in Minnesota use some welfare (cash, SNAP or Medicaid). Minnesota's state demographer told FactCheck.org that about 8% of people with Somali ancestry reported certain public-assistance income in 2019–2023 data, while 84% used cash assistance, SNAP, Medicaid, or a mix, mostly Medicaid. The 80% figure counts Medicaid; it is not the share on cash welfare.",
+          "href": "https://www.factcheck.org/2025/12/probing-trumps-verbal-attack-on-somalis/",
+          "outlet": "FactCheck.org"
+        },
+        {
+          "claim": "Somalis have 'completely taken over' Minnesota.",
+          "rating": "False (The Cross Check, Nov. 26, 2026)",
+          "detail": "The Cross Check's fact-check of Trump's claim says Somalis are about 1.9% of Minnesota residents.",
+          "href": "https://thecrosscheck.org/factcheck/2026-11-26-somalis-took-over-minnesota/",
+          "outlet": "The Cross Check"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 5932
+        },
+        {
+          "label": "Dec 8",
+          "value": 4809
+        },
+        {
+          "label": "Dec 9",
+          "value": 1578
+        },
+        {
+          "label": "Dec 10",
+          "value": 1237
+        },
+        {
+          "label": "Dec 11",
+          "value": 1306
+        },
+        {
+          "label": "Dec 12",
+          "value": 807
+        },
+        {
+          "label": "Dec 13",
+          "value": 11982
+        },
+        {
+          "label": "Dec 14*",
+          "value": 1630
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 754
+        },
+        {
+          "label": "11 PM",
+          "value": 569
+        },
+        {
+          "label": "12 AM",
+          "value": 394
+        },
+        {
+          "label": "1 AM",
+          "value": 274
+        },
+        {
+          "label": "2 AM",
+          "value": 218
+        },
+        {
+          "label": "3 AM",
+          "value": 268
+        },
+        {
+          "label": "4 AM",
+          "value": 255
+        },
+        {
+          "label": "5 AM",
+          "value": 275
+        },
+        {
+          "label": "6 AM",
+          "value": 334
+        },
+        {
+          "label": "7 AM",
+          "value": 451
+        },
+        {
+          "label": "8 AM",
+          "value": 544
+        },
+        {
+          "label": "9 AM",
+          "value": 700
+        },
+        {
+          "label": "10 AM",
+          "value": 650
+        },
+        {
+          "label": "11 AM",
+          "value": 708
+        },
+        {
+          "label": "12 PM",
+          "value": 754
+        },
+        {
+          "label": "1 PM",
+          "value": 633
+        },
+        {
+          "label": "2 PM",
+          "value": 680
+        },
+        {
+          "label": "3 PM",
+          "value": 675
+        },
+        {
+          "label": "4 PM",
+          "value": 713
+        },
+        {
+          "label": "5 PM",
+          "value": 677
+        },
+        {
+          "label": "6 PM",
+          "value": 663
+        },
+        {
+          "label": "7 PM",
+          "value": 550
+        },
+        {
+          "label": "8 PM",
+          "value": 495
+        },
+        {
+          "label": "9 PM",
+          "value": 585
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 10 PM Saturday (754 posts).",
+      "sources": [
+        {
+          "title": "Russ Vought vows 'major actions' in Minnesota",
+          "site": "Newsweek",
+          "href": "https://www.newsweek.com/russ-vought-vows-minnesota-crackdown-major-actions-will-be-announced-12820554",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "OMB Director Russ Vought Teases Big Crackdown on Minnesota Fraud and Waste: 'Major Actions Coming!'",
+          "site": "WLT Report",
+          "href": "https://wltreport.com/2026/12/12/omb-director-russ-vought-teases-big-crackdown-on-minnesota-fraud-and-waste-major-actions-coming/",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "title": "Trump administration announces expanded 'War on Fraud' initiative in Minnesota following raids, new federal charges",
+          "site": "WDAY Radio",
+          "href": "https://www.wdayradionow.com/news/regional-news/trump-administration-announces-expanded-war-on-fraud-initiative-in-minnesota-following-raids-new-federal-charges/"
+        },
+        {
+          "title": "Probing Trump's Verbal Attack on Somalis",
+          "site": "FactCheck.org",
+          "href": "https://www.factcheck.org/2025/12/probing-trumps-verbal-attack-on-somalis/",
+          "date": "Dec 9, 2025"
+        },
+        {
+          "title": "Trump's claim that Somalis 'took over' Minnesota is false; they are 1.9% of residents",
+          "site": "The Cross Check",
+          "href": "https://thecrosscheck.org/factcheck/2026-11-26-somalis-took-over-minnesota/",
+          "date": "Nov 26, 2026"
+        },
+        {
+          "title": "Somali Immigrants in Minnesota (CIS report)",
+          "site": "Center for Immigration Studies",
+          "href": "https://cis.org/Report/Somali-Immigrants-Minnesota"
+        },
+        {
+          "title": "Somali Student's Speech Sparks Immigration Debate in Minnesota (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132006998069711144",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@MyHandleNo: 'If Somalis were actual \"refugees\"…'",
+          "site": "X",
+          "href": "https://x.com/MyHandleNo/status/2132039075066466561",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@Innovate1959: 'STOP all public assistance to Somalis.'",
+          "site": "X",
+          "href": "https://x.com/Innovate1959/status/2132174275742212580",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@LawTimesDaily: '95% are American citizens… Just 8% of those 15+ receive cash public assistance'",
+          "site": "X",
+          "href": "https://x.com/LawTimesDaily/status/2132268228940341503",
+          "date": "Dec 14, 2026"
+        }
+      ],
+      "defaultOpen": true
+    },
+    {
+      "id": "mamdani-first-lady-spending-hoax",
+      "title": "NEW: 'Mamdani's wife spends tens of thousands a day of taxpayer money' — a 'Nick Shirley report' under the wrong name, with no report found",
+      "side": "Right",
+      "momentum": 85,
+      "volumeIndex": 93.762,
+      "accelIndex": 100,
+      "coverageIndex": 40,
+      "posts24h": 7105,
+      "posts7d": 19889,
+      "priorDailyAvg": 2130.7,
+      "accel": 3.33,
+      "outlets": 4,
+      "trendingUS": false,
+      "query": "(\"Rama Duwaji\" OR \"Mara Juwani\" OR \"Mamdani's wife\") (taxpayer OR spa OR spas OR clothes OR charity OR Shirley) lang:en",
+      "sentiment": "Outraged on the Right, with Grok and Meta AI replies correcting the name and the claim",
+      "sentimentNote": "Relevancy sample of posts from 10 PM ET Saturday to 10 PM ET Sunday: nearly all ten top matches were Grok replies saying the claim is false ('Zohran Mamdani's wife is Rama Duwaji, a Syrian-American artist, not \"Mara Juwani\"… Their 2025 tax returns show combined income of about $145k'), answering users who shared the claim. Hourly posts jumped from about 120 at 4 PM ET and 300 at 5 PM ET to about 1,070 at 6 PM ET and 1,200 or more in each of the next three hours. X News relayed the claim as a Nick Shirley report that she spends tens of thousands a day on clothes, dining and spas and diverts charity money to pro-Palestine groups, and that NYPD and state officials refuse to investigate. This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 7,105 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), 3.33× the prior daily average of about 2,131, and almost all of the growth came after 5 PM ET (about 1,070 to 1,240 posts an hour from 6 PM, against about 120 to 300 earlier in the day). X News summarized a claim attributed to Nick Shirley that New York Mayor Zohran Mamdani's wife, named in the summary as 'Mara Juwani,' spends tens of thousands of dollars a day of taxpayer money on clothes, dining and spas and diverts charity funds to pro-Palestine groups. His wife is the artist Rama Duwaji. Grok and Meta AI replies say no such report from Shirley can be found, give her 2025 household income as about $145,000 with under $10,000 from her art, and call the claim false; we found no report by a named fact-checking outlet and could not locate an original video. The query also matches earlier posts about Duwaji: an 8,369-post UTC day on Dec 11 came before this item and we did not separate what drove it, so treat the 24-hour count as the whole Duwaji conversation, not only this claim.",
+      "talkingPoints": [
+        "Mamdani's wife is living off taxpayers — tens of thousands of dollars a day on clothes, dining and spas.",
+        "She is sending charity money to pro-Palestine groups, and no one will investigate.",
+        "NYPD and state officials are looking the other way to avoid controversy.",
+        "New York's mayor is a socialist who lives like a billionaire."
+      ],
+      "amplifiers": "Right-wing and 'ICE supporters' accounts sharing the screenshot; creator Nick Shirley (named as the source in the X News summary; we found no post of his making this claim). The correcting side is almost entirely Grok replies.",
+      "whyItWorks": "It pairs a celebrity-style detail (daily luxury spending) with a hot target (Mamdani), uses a named journalist for borrowed credibility, and spreads as a screenshot with no link. The wrong name ('Mara Juwani') is a sign the screenshot was altered, but most readers will never check it.",
+      "audience": "Anti-Mamdani and anti-socialist Republicans, immigration-restriction accounts, and audiences who already trust Shirley's Minnesota daycare videos.",
+      "counter": "Ask for the source: no video, no named report, and the name is wrong. Duwaji is a public figure, and any claim about public money should come with a city record, not a screenshot. Do not repeat the specifics when correcting.",
+      "factChecks": [
+        {
+          "claim": "Nick Shirley reported that Mamdani's wife spends tens of thousands of dollars a day of taxpayer money and diverts charity funds to pro-Palestine groups.",
+          "rating": "False, per Meta AI and Grok replies (no named fact-check outlet found)",
+          "detail": "Meta AI's reply on Threads calls the viral screenshot fake: the mayor's wife is Rama Duwaji, not the name in the meme, Shirley has not published any such report, and 2025 tax filings show about $145,000 in combined income with her art income under $9,000. Grok replies on X say the same. These are AI-assistant replies, not a human fact-check, and we could not open the original video.",
+          "href": "https://www.threads.com/@meta.ai/post/Dg3kTOpiq_9",
+          "outlet": "Meta AI (Threads)"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 0
+        },
+        {
+          "label": "Dec 8",
+          "value": 0
+        },
+        {
+          "label": "Dec 9",
+          "value": 2
+        },
+        {
+          "label": "Dec 10",
+          "value": 730
+        },
+        {
+          "label": "Dec 11",
+          "value": 8369
+        },
+        {
+          "label": "Dec 12",
+          "value": 3365
+        },
+        {
+          "label": "Dec 13",
+          "value": 3804
+        },
+        {
+          "label": "Dec 14*",
+          "value": 3619
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 100
+        },
+        {
+          "label": "11 PM",
+          "value": 122
+        },
+        {
+          "label": "12 AM",
+          "value": 72
+        },
+        {
+          "label": "1 AM",
+          "value": 72
+        },
+        {
+          "label": "2 AM",
+          "value": 62
+        },
+        {
+          "label": "3 AM",
+          "value": 49
+        },
+        {
+          "label": "4 AM",
+          "value": 41
+        },
+        {
+          "label": "5 AM",
+          "value": 58
+        },
+        {
+          "label": "6 AM",
+          "value": 55
+        },
+        {
+          "label": "7 AM",
+          "value": 78
+        },
+        {
+          "label": "8 AM",
+          "value": 136
+        },
+        {
+          "label": "9 AM",
+          "value": 155
+        },
+        {
+          "label": "10 AM",
+          "value": 173
+        },
+        {
+          "label": "11 AM",
+          "value": 161
+        },
+        {
+          "label": "12 PM",
+          "value": 179
+        },
+        {
+          "label": "1 PM",
+          "value": 178
+        },
+        {
+          "label": "2 PM",
+          "value": 170
+        },
+        {
+          "label": "3 PM",
+          "value": 135
+        },
+        {
+          "label": "4 PM",
+          "value": 122
+        },
+        {
+          "label": "5 PM",
+          "value": 299
+        },
+        {
+          "label": "6 PM",
+          "value": 1069
+        },
+        {
+          "label": "7 PM",
+          "value": 1236
+        },
+        {
+          "label": "8 PM",
+          "value": 1182
+        },
+        {
+          "label": "9 PM",
+          "value": 1201
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 7 PM Sunday (1,236 posts).",
+      "sources": [
+        {
+          "title": "Nick Shirley Reports Allegations Against 'Mara Juwani,' Wife of Mayor Zohran Mamdani (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132277462289772733",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "False — that viral screenshot is fake (Meta AI fact check on Threads)",
+          "site": "Threads",
+          "href": "https://www.threads.com/@meta.ai/post/Dg3kTOpiq_9",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "title": "Rama Duwaji",
+          "site": "Wikipedia",
+          "href": "https://en.wikipedia.org/wiki/Rama_Duwaji"
+        },
+        {
+          "title": "Is New York City's first lady a 'private person?'",
+          "site": "POLITICO",
+          "href": "https://www.politico.com/news/2026/03/30/is-new-york-citys-first-lady-a-private-person-00848971",
+          "date": "Mar 30, 2026"
+        },
+        {
+          "title": "@grok: 'No. There is no evidence. Zohran Mamdani's wife is Rama Duwaji…'",
+          "site": "X",
+          "href": "https://x.com/grok/status/2132234277056029088",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@grok: 'No. The claim is false…'",
+          "site": "X",
+          "href": "https://x.com/grok/status/2132256015559123070",
+          "date": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "id": "trump-booed-metlife",
+      "title": "NEW: 'Trump was loudly booed at MetLife' — real stadium footage, but on-site reports say he was cheered at the Army–Navy game",
+      "side": "Far Left",
+      "momentum": 84,
+      "volumeIndex": 88.927,
+      "accelIndex": 100,
+      "coverageIndex": 50,
+      "posts24h": 4497,
+      "posts7d": 4502,
+      "priorDailyAvg": 0.8,
+      "accel": 5621.25,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Trump (booed OR boos OR booing) (\"World Cup\" OR MetLife OR Infantino) lang:en",
+      "sentiment": "Gleeful on the left, with Grok replies and Trump supporters disputing the clip",
+      "sentimentNote": "Relevancy sample of posts from 10 PM ET Saturday to 10 PM ET Sunday: @LucasSa56947288 ('WOW! Donald Trump was completely booed yesterday at MetLife Stadium… He deserves the boos!', 1,555 likes, 31,612 views), a 'Threads removed this post showing Trump getting BOOED' post, an @AlionSpeak post, and several Grok replies: 'Trump attended the Dec. 12 Army-Navy game at MetLife Stadium and did the coin toss… The White House press pool reported he was announced to cheers.' A reply under one clip says it is edited with a text overlay. This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 4,497 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), almost all of the 4,502 in the full 7 days, so this card is new. The viral claim is that President Trump was loudly booed by the crowd at the Dec 12 Army–Navy game at MetLife Stadium. What the coverage shows is mixed: the What the Fact fact-check rates it 'Misleading' because the footage is real but reporting says cheers, not boos, greeted him; Fox News reported he was 'met with roaring cheers' at the coin toss; The Daily Express described a 'mild' or 'lukewarm' reception from cadets; and IBTimes UK's headline says he was 'reportedly booed' while its subheading says he was cheered as critics and supporters clash online. A separate X News summary posted at 10:16 PM ET Sunday says Trump was booed at a World Cup final at MetLife; we found no other coverage of that and cannot confirm it. The query includes 'World Cup' and 'Infantino' terms, so it may include posts about that report.",
+      "talkingPoints": [
+        "Trump was booed loudly at MetLife — America despises him.",
+        "Threads removed the clip showing the boos (unverified).",
+        "Even a military crowd at the Army–Navy game would not cheer for him.",
+        "On the other side: the clip carries a text overlay, the White House press pool reported he was 'announced to cheers,' and Fox News called the reception 'roaring cheers.'"
+      ],
+      "amplifiers": "Far-left and anti-Trump accounts: @LucasSa56947288 (92K followers), @madameshawshank, @AlionSpeak; Trump supporters and Fox News on the other side. Grok replies are a large share of matched posts.",
+      "whyItWorks": "A short video of a president at a crowded stadium is easy to caption with a feeling, and 'booed' is a claim many viewers already want to be true. Because a crowd's sound is hard to judge from a clip, it is also hard to disprove.",
+      "audience": "Anti-Trump Democrats and progressives, who share it as proof of unpopularity; Trump supporters and fact-checkers, who correct it.",
+      "counter": "Be exact about what happened: the footage is real and the dispute is over the sound. Ask for the unedited clip and the venue's audio, and don't use one clip to claim a crowd's mood.",
+      "factChecks": [
+        {
+          "claim": "Trump was loudly booed by the crowd at the 2026 Army–Navy game at MetLife Stadium.",
+          "rating": "Misleading (What the Fact)",
+          "detail": "Real Army–Navy footage, but reporting says cheers, not boos, greeted him at the coin toss. Fox News reported 'roaring cheers'; the Daily Express called the cadets' reception 'lukewarm.'",
+          "href": "https://whatthefact.app/fact-checks/2026-12-14-trump-booed-at-2026-army-navy-game",
+          "outlet": "What the Fact"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 0
+        },
+        {
+          "label": "Dec 8",
+          "value": 0
+        },
+        {
+          "label": "Dec 9",
+          "value": 0
+        },
+        {
+          "label": "Dec 10",
+          "value": 0
+        },
+        {
+          "label": "Dec 11",
+          "value": 0
+        },
+        {
+          "label": "Dec 12",
+          "value": 1
+        },
+        {
+          "label": "Dec 13",
+          "value": 3317
+        },
+        {
+          "label": "Dec 14*",
+          "value": 1184
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 2
+        },
+        {
+          "label": "11 PM",
+          "value": 5
+        },
+        {
+          "label": "12 AM",
+          "value": 6
+        },
+        {
+          "label": "1 AM",
+          "value": 11
+        },
+        {
+          "label": "2 AM",
+          "value": 23
+        },
+        {
+          "label": "3 AM",
+          "value": 18
+        },
+        {
+          "label": "4 AM",
+          "value": 45
+        },
+        {
+          "label": "5 AM",
+          "value": 39
+        },
+        {
+          "label": "6 AM",
+          "value": 64
+        },
+        {
+          "label": "7 AM",
+          "value": 59
+        },
+        {
+          "label": "8 AM",
+          "value": 51
+        },
+        {
+          "label": "9 AM",
+          "value": 109
+        },
+        {
+          "label": "10 AM",
+          "value": 277
+        },
+        {
+          "label": "11 AM",
+          "value": 363
+        },
+        {
+          "label": "12 PM",
+          "value": 374
+        },
+        {
+          "label": "1 PM",
+          "value": 381
+        },
+        {
+          "label": "2 PM",
+          "value": 352
+        },
+        {
+          "label": "3 PM",
+          "value": 289
+        },
+        {
+          "label": "4 PM",
+          "value": 246
+        },
+        {
+          "label": "5 PM",
+          "value": 267
+        },
+        {
+          "label": "6 PM",
+          "value": 332
+        },
+        {
+          "label": "7 PM",
+          "value": 352
+        },
+        {
+          "label": "8 PM",
+          "value": 448
+        },
+        {
+          "label": "9 PM",
+          "value": 384
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 8 PM Sunday (448 posts).",
+      "sources": [
+        {
+          "title": "Fact check: Was Trump booed by the crowd at the Army-Navy game at MetLife Stadium?",
+          "site": "What the Fact",
+          "href": "https://whatthefact.app/fact-checks/2026-12-14-trump-booed-at-2026-army-navy-game",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Trump Reportedly Booed at Army-Navy Game as Online Critic Declares 'America Despises This Man'",
+          "site": "IBTimes UK",
+          "href": "https://www.ibtimes.co.uk/trump-army-navy-game-appearance-online-reactions-1838452",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "Trump gets mild reception from cadets during Army-Navy Game coin toss",
+          "site": "Daily Express US",
+          "href": "https://www.the-express.com/sport/american-football/221428/Donald-Trump-Army-Navy-MetLife",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "CFB Fans Have Mixed Reactions to Donald Trump Attending Army-Navy Game for 7th Time",
+          "site": "Pro Football Network",
+          "href": "https://www.profootballnetwork.com/cfb/college-football-fans-react-donald-trump-attending-army-navy-game/",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@FoxNews: 'President Trump was met with roaring cheers at MetLife Stadium ahead of the ceremonial coin toss'",
+          "site": "X",
+          "href": "https://x.com/FoxNews/status/2131896046603383133",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "title": "US President Donald Trump Booed by Crowd at MetLife Stadium During FIFA World Cup Final (unconfirmed) (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132308894353645724",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@LucasSa56947288: 'WOW! Donald Trump was completely booed yesterday at MetLife Stadium'",
+          "site": "X",
+          "href": "https://x.com/LucasSa56947288/status/2132128410940133387",
+          "date": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "id": "talarico-holy-family-ice",
+      "title": "NEW (trending): 'Talarico says ICE would lock up Baby Jesus' — a Texas senator-elect's church sermon becomes a 'false teacher' fight",
+      "side": "Right",
+      "momentum": 71,
+      "volumeIndex": 53.388,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "posts24h": 155,
+      "posts7d": 272,
+      "priorDailyAvg": 19.5,
+      "accel": 7.95,
+      "outlets": 4,
+      "trendingUS": true,
+      "query": "Talarico (ICE OR \"Holy Family\" OR \"Baby Jesus\" OR Mary OR Joseph) -is:retweet lang:en",
+      "sentiment": "Furious on the Right, with defenders pointing to the Gospel flight-to-Egypt story",
+      "sentimentNote": "Relevancy sample of posts from 10 PM ET Saturday to 10 PM ET Sunday: Todd Starnes ('James Talarico is a false teacher and a heretic,' 1,061 likes, 12,017 views), Kim Katie ('Jesus was an immigrant. Mary and Joseph were refugees' quote, 5,418 views), @MGDosd ('Joseph & Mary would have entered LEGALLY!'), and @Fsfmarion1776 ('the Holy Family obeyed all laws of their country'). A small group of supporters quote his line 'You can't worship baby Jesus and then act like King Herod.' Fox News posted the clip to its main account at 9:39 PM ET (49,574 views at sampling). This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 155 posts in the last 24 hours with 'Talarico' plus the Holy Family or ICE terms, 7.95× the prior daily average of about 20, but nearly all of those came in the last four hours, so this is early. 'Holy Family' was on the U.S. X trends list at about 4,567 posts when we pulled it at 10:26 PM ET (the trend count is higher than our query because it does not require 'Talarico'), which gives the card the trend bonus. Texas Sen.-elect James Talarico, a Democrat and Presbyterian seminarian, said in a sermon at Fort Bend Church that 'if the Holy Family came to America today, Joseph would be picked up by ICE on his way to work. Mary would be detained when she left the maternity ward. And Baby Jesus would be locked in a cell at the Dilley Detention Center' (Fox News). He tied it to the Gospel account of the Holy Family fleeing King Herod to Egypt. Right-wing accounts and Fox News are framing it as mocking the faith and as 'false teaching.' It is a hypothetical, not a factual claim, so there is no fact-check; the dispute is over whether the analogy fits.",
+      "talkingPoints": [
+        "Talarico is a false teacher who uses the pulpit to push open borders.",
+        "Joseph and Mary were not illegal; they obeyed the law of their country.",
+        "Democrats mock Christians while claiming to be Christians.",
+        "Texas voters just sent a heretic to the Senate."
+      ],
+      "amplifiers": "Right-wing and religious conservative accounts: Todd Starnes (320K followers), @TheCharlesDowns (88K), @KimKatieUSA (230K), Fox News (main account). Supporters include @PopeLeoLetters quoting the 'King Herod' line.",
+      "whyItWorks": "It uses religion and the Christmas season to turn a long-running immigration fight into an identity fight, and it sets a visible Democratic senator-elect against the faith. The line is short, quotable, and easy to clip. Fox's main account sped it up in the last hour.",
+      "audience": "Evangelical and Catholic conservatives, supporters of immigration enforcement, and Texas Republicans unhappy with the Senate result.",
+      "counter": "The sermon draws on Matthew's account of a family fleeing violence to Egypt, a point many Christian leaders make. Do not argue about what ICE would 'really' do in a hypothetical; show what Dilley actually holds today (family detention) and let the quote stand in full.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 36
+        },
+        {
+          "label": "Dec 8",
+          "value": 32
+        },
+        {
+          "label": "Dec 9",
+          "value": 9
+        },
+        {
+          "label": "Dec 10",
+          "value": 17
+        },
+        {
+          "label": "Dec 11",
+          "value": 14
+        },
+        {
+          "label": "Dec 12",
+          "value": 9
+        },
+        {
+          "label": "Dec 13",
+          "value": 16
+        },
+        {
+          "label": "Dec 14*",
+          "value": 139
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 0
+        },
+        {
+          "label": "11 PM",
+          "value": 0
+        },
+        {
+          "label": "12 AM",
+          "value": 0
+        },
+        {
+          "label": "1 AM",
+          "value": 0
+        },
+        {
+          "label": "2 AM",
+          "value": 0
+        },
+        {
+          "label": "3 AM",
+          "value": 0
+        },
+        {
+          "label": "4 AM",
+          "value": 0
+        },
+        {
+          "label": "5 AM",
+          "value": 0
+        },
+        {
+          "label": "6 AM",
+          "value": 0
+        },
+        {
+          "label": "7 AM",
+          "value": 0
+        },
+        {
+          "label": "8 AM",
+          "value": 0
+        },
+        {
+          "label": "9 AM",
+          "value": 0
+        },
+        {
+          "label": "10 AM",
+          "value": 1
+        },
+        {
+          "label": "11 AM",
+          "value": 0
+        },
+        {
+          "label": "12 PM",
+          "value": 0
+        },
+        {
+          "label": "1 PM",
+          "value": 0
+        },
+        {
+          "label": "2 PM",
+          "value": 0
+        },
+        {
+          "label": "3 PM",
+          "value": 0
+        },
+        {
+          "label": "4 PM",
+          "value": 0
+        },
+        {
+          "label": "5 PM",
+          "value": 1
+        },
+        {
+          "label": "6 PM",
+          "value": 14
+        },
+        {
+          "label": "7 PM",
+          "value": 36
+        },
+        {
+          "label": "8 PM",
+          "value": 44
+        },
+        {
+          "label": "9 PM",
+          "value": 59
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 9 PM Sunday (59 posts).",
+      "sources": [
+        {
+          "title": "James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today",
+          "site": "Fox News",
+          "href": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "Sen.-elect James Talarico Says ICE Would Detain Holy Family, Lock Baby Jesus in Texas Cell, Drawing Backlash",
+          "site": "Political.org",
+          "href": "https://political.org/2026/12/13/sen-elect-james-talarico-says-ice-would-detain-holy-family-lock-baby-jesus-in-texas-cell-drawing-backlash/",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "Talarico Says ICE Would Detain the Holy Family if They Came to America Today",
+          "site": "Wisevoter",
+          "href": "https://wisevoter.com/world/us/tx/2026/12/14/talarico-holy-family-immigration-remarks",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Texas Senator-elect James Talarico claims ICE would detain the Holy Family including Baby Jesus (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132259719481868546",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@FoxNews: 'Talarico draws backlash after claiming ICE would lock up baby Jesus…'",
+          "site": "X",
+          "href": "https://x.com/FoxNews/status/2132304325955219653",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@toddstarnes: 'James Talarico is a false teacher and a heretic'",
+          "site": "X",
+          "href": "https://x.com/toddstarnes/status/2132289902930706760",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Boy Describes 73 Days in Texas Detention Center, Calls for Shutdown (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132184670473429247",
+          "date": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "id": "epstein-files-act-ii",
+      "title": "'Sign the bill': Trump's silence on Epstein Files Transparency Act II runs the clock toward Dec. 16",
+      "side": "Far Left",
+      "momentum": 66,
+      "volumeIndex": 96.2,
+      "accelIndex": 31.804,
+      "coverageIndex": 40,
+      "posts24h": 8948,
+      "posts7d": 65217,
+      "priorDailyAvg": 9378.2,
+      "accel": 0.95,
+      "outlets": 4,
+      "trendingUS": false,
+      "query": "Epstein (\"Transparency Act\" OR \"Files Act\" OR veto OR \"sign the bill\" OR \"signing\") (Trump OR Johnson OR House OR Senate) lang:en",
+      "sentiment": "Angry and accusatory toward Trump, with bipartisan frustration and 'pocket veto' speculation",
+      "sentimentNote": "Relevancy sample of posts from 10 PM ET Saturday to 10 PM ET Sunday: the House Democratic Women's Caucus ('Listen to the people for once, Trump. Sign the bill into law'), @MiDiamondDave ('If he does nothing, it becomes law anyway. So why not sign it and own the win?'), YouTube-title reposts ('Trump VANISHES to Avoid Signing Epstein Files Transparency Act II'), and accusations that Trump is 'attacking Cuba to keep from signing.' Several Grok replies explain how the 10-day clock works. Hourly posts rose from about 100 to about 620–810 after 11 AM ET. This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 8,948 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), 0.95× the prior daily average of about 9,378, so the story is steady rather than rising; its UTC-day peak was Dec 10 (18,435). It is new to the board since the Dec 1 evening snapshot. The Epstein Files Transparency Act II, which gives survivors, state attorneys general and members of Congress more ways to challenge the Justice Department over withheld or redacted Epstein records, passed the House 419–4 and the Senate unanimously, and was delivered to Trump on Dec 4. He has not said whether he will sign or veto it. On Thursday he said, 'We're looking at it… It's going to be a lot of work, a lot of time wasted. We've already seen three million pages. I really think Congress has better things to do. The Democrats are involved with Epstein, not me' (Newsweek). If he does nothing, the bill becomes law without his signature: Dec 16 is the last day to act, and it would become law Dec 17 (Newsweek). Rep. Thomas Massie said the same on X Friday. This card is tagged Far Left because the loudest push is from Democratic accounts and the Democratic Women's Caucus; the bill itself is bipartisan.",
+      "talkingPoints": [
+        "It passed 419–4 and 100–0; Trump should sign it now.",
+        "Trump is hiding to avoid signing, and a veto or pocket veto would be a cover-up.",
+        "'A lot of time wasted' — Trump called survivors' access to files a waste of time.",
+        "If it becomes law without his signature, Democrats will subpoena Trump's Epstein ties.",
+        "Massie is being attacked by Trump for pushing the bill."
+      ],
+      "amplifiers": "Democratic and progressive accounts: @DemWomenCaucus (15K followers), @MiDiamondDave (33K), Rep. Robert Garcia (quoted in X News), plus Rep. Thomas Massie (R-KY), who is the bill's lead Republican voice. Aggregators sharing YouTube-title reposts.",
+      "whyItWorks": "A deadline, a unanimous vote, and a president who will not answer a yes-or-no question give every post an easy frame: 'why won't he sign?' The 419–4 and 100–0 numbers make the pressure feel non-partisan, so the left can push it without looking partisan.",
+      "audience": "Democrats and independents focused on Epstein accountability, survivors and their advocates, and Massie-aligned Republicans and populist-right accounts who want the files out.",
+      "counter": "Stay accurate about the process: unsigned, the bill becomes law on Dec 17, so claims that a veto is certain are premature. Don't call a pocket veto a certainty until Congress's adjournment plans are clear. The strongest argument is the vote count and Trump's own earlier signature on the 2025 law.",
+      "factChecks": [
+        {
+          "claim": "Trump must sign Epstein Files Transparency Act II or it dies / he is vetoing it.",
+          "rating": "Not what the process says (Newsweek)",
+          "detail": "Trump has not said whether he will sign or veto. Presidents have 10 days, excluding Sundays; because the bill was delivered Dec 4, Dec 16 is the last day to act, and if he does nothing it becomes law Dec 17 (Newsweek). Posts raising a pocket veto depend on Congress adjourning before the window closes, which we have not seen confirmed.",
+          "href": "https://www.newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030",
+          "outlet": "Newsweek"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 2881
+        },
+        {
+          "label": "Dec 8",
+          "value": 6960
+        },
+        {
+          "label": "Dec 9",
+          "value": 9240
+        },
+        {
+          "label": "Dec 10",
+          "value": 18435
+        },
+        {
+          "label": "Dec 11",
+          "value": 10133
+        },
+        {
+          "label": "Dec 12",
+          "value": 7821
+        },
+        {
+          "label": "Dec 13",
+          "value": 8052
+        },
+        {
+          "label": "Dec 14*",
+          "value": 1695
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 231
+        },
+        {
+          "label": "11 PM",
+          "value": 204
+        },
+        {
+          "label": "12 AM",
+          "value": 132
+        },
+        {
+          "label": "1 AM",
+          "value": 133
+        },
+        {
+          "label": "2 AM",
+          "value": 101
+        },
+        {
+          "label": "3 AM",
+          "value": 93
+        },
+        {
+          "label": "4 AM",
+          "value": 112
+        },
+        {
+          "label": "5 AM",
+          "value": 93
+        },
+        {
+          "label": "6 AM",
+          "value": 139
+        },
+        {
+          "label": "7 AM",
+          "value": 163
+        },
+        {
+          "label": "8 AM",
+          "value": 206
+        },
+        {
+          "label": "9 AM",
+          "value": 181
+        },
+        {
+          "label": "10 AM",
+          "value": 178
+        },
+        {
+          "label": "11 AM",
+          "value": 623
+        },
+        {
+          "label": "12 PM",
+          "value": 670
+        },
+        {
+          "label": "1 PM",
+          "value": 642
+        },
+        {
+          "label": "2 PM",
+          "value": 548
+        },
+        {
+          "label": "3 PM",
+          "value": 561
+        },
+        {
+          "label": "4 PM",
+          "value": 809
+        },
+        {
+          "label": "5 PM",
+          "value": 712
+        },
+        {
+          "label": "6 PM",
+          "value": 722
+        },
+        {
+          "label": "7 PM",
+          "value": 573
+        },
+        {
+          "label": "8 PM",
+          "value": 633
+        },
+        {
+          "label": "9 PM",
+          "value": 489
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 4 PM Sunday (809 posts).",
+      "sources": [
+        {
+          "title": "Epstein Files Update: Everything Trump Has Said as Signature Deadline Looms",
+          "site": "Newsweek",
+          "href": "https://www.newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "title": "Trump won't say whether he will sign or veto second Epstein files bill",
+          "site": "USA Today",
+          "href": "https://www.usatoday.com/story/news/politics/2026/12/04/epstein-files-bill-trump/93085147007/",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "title": "Trump faces December 16 deadline on Epstein files bill",
+          "site": "Periskopi",
+          "href": "https://periskopi.com/en/2026/12/trump-faces-december-16-deadline-epstein-files-bill-1419fd"
+        },
+        {
+          "title": "Trump Delays Signing Bipartisan Epstein Files Transparency Act II (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2131151156625678645",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "Trump Delays Signing Epstein Files Transparency Act II Amid Clock Ticking (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132147128789283208",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@DemWomenCaucus: 'The House passed the Epstein Files Transparency Act in a vote of 419 to 4…'",
+          "site": "X",
+          "href": "https://x.com/DemWomenCaucus/status/2132151061494534158",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@MiDiamondDave: 'It's been on Trump's desk since Dec. 4, and he has until Wednesday to act'",
+          "site": "X",
+          "href": "https://x.com/MiDiamondDave/status/2132183940978909270",
+          "date": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "id": "save-america-act-thune",
+      "title": "'Fire Thune, nuke the filibuster' — the SAVE America Act fight turns on the Senate leader, with a Wednesday vote rumored",
+      "side": "Right",
+      "momentum": 61,
+      "volumeIndex": 88.51,
+      "accelIndex": 29.363,
+      "coverageIndex": 40,
+      "posts24h": 4323,
+      "posts7d": 33768,
+      "priorDailyAvg": 4907.5,
+      "accel": 0.88,
+      "outlets": 4,
+      "trendingUS": false,
+      "query": "(\"SAVE America Act\" OR \"SAVE Act\") (Thune OR filibuster OR Senate) lang:en",
+      "sentiment": "Angry at Senate Republican leadership, with a thread of 'it was never about Democrats' from Trump's base",
+      "sentimentNote": "Relevancy sample of posts from 10 PM ET Saturday to 10 PM ET Sunday: 'John Thune is purposely setting this up for failure. He needs to be removed!' (@RawSignalQ, 2,379 views), 'Kick Thune to the curb, fire the parliamentarian and nuke the filibuster before January' (@CatrettChrystal), a post quoting Rep. Chip Roy calling on Thune to 'force what we call a talking filibuster,' and Grok replies explaining the 60-vote threshold. A smaller group argues the 'lighter' SAVE Act (H.R. 22) has a better path. Most posts are low-engagement. This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 4,323 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), 0.88× the prior daily average of about 4,908, so this is a steady campaign, not a spike. It is new to the board since the Dec 1 evening snapshot. Trump supporters on X are blaming Senate Majority Leader John Thune for blocking the SAVE America Act, which would require documentary proof of citizenship to register to vote and photo ID to vote in federal elections (X News; the Federalist Foundation). Viral posts from small accounts say the Senate will vote on it 'this Wednesday' and that Thune 'confirmed: no talking filibuster.' We did not find reporting that confirms that vote or quote, so treat both as unverified. What the record shows: the House passed the bill 218–213 in February; the Senate voted 51–48 on March 17 to take up the vehicle bill; and on June 5 a motion to add the House text got 50 yeas and 49 nays but needed 60 (Federalist Foundation). Thune says the Senate held seven votes on versions or pieces of the bill.",
+      "talkingPoints": [
+        "Thune is sabotaging Trump's agenda — remove him as leader.",
+        "End the filibuster, or at least force a 'talking filibuster,' so the SAVE America Act passes with 50 votes.",
+        "Without proof of citizenship to vote, the 2028 election will be 'stolen' too.",
+        "Fire the parliamentarian if she is blocking the bill.",
+        "Congress is on vacation while Trump's priorities die."
+      ],
+      "amplifiers": "Pro-Trump aggregators: @RawSignalQ, @TrumpDailyPosts, @KariLake (replies), Rep. Chip Roy, Sen. Mike Lee (author of the Senate bill), Sen. Ron Johnson, and Vice President Vance, who criticized congressional delays on the bill in a Dec 10 Hannity interview (X News).",
+      "whyItWorks": "It converts a procedural fact (the 60-vote filibuster) into a villain with a name and an easy fix (fire Thune). The target is a Republican, which makes it feel like insiders vs the base, and the 2026 midterm losses give it urgency. A rumored vote date keeps people posting.",
+      "audience": "MAGA base activists, election-integrity groups, and conservatives frustrated with Senate Republicans.",
+      "counter": "Name the real vote record: the Senate has voted on the bill several times and it failed to reach 60 with three Republicans opposed, not because the leader refused to hold votes (Federalist Foundation). Ask for the source of the 'Wednesday vote' and 'no talking filibuster' claims before sharing them.",
+      "factChecks": [
+        {
+          "claim": "Thune never held a vote and is blocking the SAVE America Act.",
+          "rating": "Missing context (Federalist Foundation record)",
+          "detail": "The Senate voted 51–48 on March 17 to take up the House-passed vehicle bill, and on June 5 a motion to add the House text drew 50 yeas and 49 nays but needed 60. Every Democrat opposed it, along with three Republicans: McConnell, Murkowski and Tillis. Thune says the Senate held seven votes on versions or pieces of the bill. The quote and Wednesday-vote claims in viral posts are unverified.",
+          "href": "https://federalistfoundation.com/2026/11/28/save-america-act-mike-lee-talking-filibuster-thune-senate-returns/",
+          "outlet": "Federalist Foundation"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 3661
+        },
+        {
+          "label": "Dec 8",
+          "value": 5732
+        },
+        {
+          "label": "Dec 9",
+          "value": 3065
+        },
+        {
+          "label": "Dec 10",
+          "value": 3240
+        },
+        {
+          "label": "Dec 11",
+          "value": 5678
+        },
+        {
+          "label": "Dec 12",
+          "value": 7069
+        },
+        {
+          "label": "Dec 13",
+          "value": 4753
+        },
+        {
+          "label": "Dec 14*",
+          "value": 570
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 307
+        },
+        {
+          "label": "11 PM",
+          "value": 235
+        },
+        {
+          "label": "12 AM",
+          "value": 190
+        },
+        {
+          "label": "1 AM",
+          "value": 258
+        },
+        {
+          "label": "2 AM",
+          "value": 107
+        },
+        {
+          "label": "3 AM",
+          "value": 99
+        },
+        {
+          "label": "4 AM",
+          "value": 72
+        },
+        {
+          "label": "5 AM",
+          "value": 67
+        },
+        {
+          "label": "6 AM",
+          "value": 101
+        },
+        {
+          "label": "7 AM",
+          "value": 150
+        },
+        {
+          "label": "8 AM",
+          "value": 156
+        },
+        {
+          "label": "9 AM",
+          "value": 219
+        },
+        {
+          "label": "10 AM",
+          "value": 222
+        },
+        {
+          "label": "11 AM",
+          "value": 233
+        },
+        {
+          "label": "12 PM",
+          "value": 188
+        },
+        {
+          "label": "1 PM",
+          "value": 203
+        },
+        {
+          "label": "2 PM",
+          "value": 191
+        },
+        {
+          "label": "3 PM",
+          "value": 216
+        },
+        {
+          "label": "4 PM",
+          "value": 182
+        },
+        {
+          "label": "5 PM",
+          "value": 168
+        },
+        {
+          "label": "6 PM",
+          "value": 189
+        },
+        {
+          "label": "7 PM",
+          "value": 151
+        },
+        {
+          "label": "8 PM",
+          "value": 208
+        },
+        {
+          "label": "9 PM",
+          "value": 211
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 10 PM Saturday (307 posts).",
+      "sources": [
+        {
+          "title": "Last Call for the SAVE America Act: Mike Lee Wants a Talking Filibuster as the Senate Returns. Can It Work?",
+          "site": "Federalist Foundation",
+          "href": "https://federalistfoundation.com/2026/11/28/save-america-act-mike-lee-talking-filibuster-thune-senate-returns/",
+          "date": "Nov 28, 2026"
+        },
+        {
+          "title": "Conservatives Press Thune on SAVE Act Filibuster",
+          "site": "Radio Purple News",
+          "href": "https://radiopurple.com/news/conservatives-press-thune-save-america-act-filibuster-senate"
+        },
+        {
+          "title": "House advances Trump-backed voter ID bill as Mike Lee puts pressure on Senate",
+          "site": "KSL",
+          "href": "https://www.ksl.com/article/51447117/house-advances-trump-backed-voter-id-bill-as-mike-lee-puts-pressure-on-senate"
+        },
+        {
+          "title": "Conservatives Criticize Thune for Wasting Time on Trump Agenda (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2131539823676551282",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "JD Vance Urges Republicans to Tackle Housing and Healthcare (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2131031088671969693",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "title": "@RawSignalQ: 'The U.S. SENATE is set to VOTE on the SAVE America Act THIS WEDNESDAY…' (unverified)",
+          "site": "X",
+          "href": "https://x.com/RawSignalQ/status/2132260046536835276",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@RawSignalQ: Chip Roy: 'We're calling on Leader Thune to change the filibuster…'",
+          "site": "X",
+          "href": "https://x.com/RawSignalQ/status/2132248803667296758",
+          "date": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "id": "medicare-for-all-trumpcare",
+      "title": "Medicare for All gets its Senate sponsors: Sanders and Wyden pledge a bill for January, and the 'incremental' path splits the left",
+      "side": "Far Left",
+      "momentum": 57,
+      "volumeIndex": 82.325,
+      "accelIndex": 13.643,
+      "coverageIndex": 60,
+      "posts24h": 2408,
+      "posts7d": 37709,
+      "priorDailyAvg": 5883.5,
+      "accel": 0.41,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "(\"Medicare for All\" OR \"M4A\" OR TrumpCare) lang:en",
+      "sentiment": "Energized on the left, skeptical of the 'incremental' path, and mocking on the Right",
+      "sentimentNote": "Relevancy sample of posts from 10 PM ET Saturday to 10 PM ET Sunday: '66% of Americans polled said they want Medicare for All' (@streaatffxcg125), 'Machinists Union Endorses Medicare for All' (@Veronica2twit1), a Grok reply on a Third Way/GSG poll in which 54% of New Hampshire Democratic primary voters preferred Medicare for All over a public option, a Mark Cuban thread on patient accounts, and Right-wing posts saying it would fund 'millions of illegals' and that Vance would 'work with El-Sayed… and call it Trumpcare.' This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 2,408 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), 0.41× the prior daily average of about 5,884. This card was on the Dec 1 evening board at 19,499 posts; it has cooled to roughly an eighth of that, though the 7-day total is still 37,709. The week's driver was Dec 9: Sens. Bernie Sanders and Ron Wyden announced joint support for a Medicare for All bill after the new Congress convenes and for hearings on insurance and drug companies (Reuters; Roll Call; The Guardian), with a four-year transition that starts by lowering the Medicare age to 55 (Reuters). Senate Democrats are described as united on 'incremental steps' first (Washington Examiner). X News reports a KFF poll showing 66% of Americans favor the national health plan, including 84% of Democrats and 72% of independents, and the card also picks up arguments over Mark Cuban's 'patient accounts' idea.",
+      "talkingPoints": [
+        "Medicare for All is popular: 66% of Americans, 84% of Democrats and 72% of independents, per a KFF poll.",
+        "Sanders and Wyden will move it early next year — Democrats must not water it down to a public option.",
+        "Start by lowering the Medicare age to 55, then transition to everyone.",
+        "Hold insurance and drug CEOs accountable in hearings.",
+        "On the Right: it would be paid for by taxes and would fund care for immigrants."
+      ],
+      "amplifiers": "Progressive and labor accounts: Sen. Bernie Sanders, Sen. Ron Wyden, the Machinists Union, @Veronica2twit1; Mark Cuban (patient-account idea, on Jon Stewart's podcast); on the Right, accounts tying it to El-Sayed and 'TrumpCare.'",
+      "whyItWorks": "A concrete, popular poll number, a named sponsor with a date, and a new fight over how far to go keep both the left and the Right posting. The 'incremental vs. all-at-once' split gives progressives a reason to pressure Democratic leaders.",
+      "audience": "Progressive and younger Democrats, union members, Sanders and El-Sayed voters, and health-care activists. Opposition: Republicans and moderate Democrats wary of tax and cost arguments.",
+      "counter": "Keep the focus on what Sanders and Wyden actually announced: a bill and hearings, not a vote, and a transition that starts with lowering the Medicare age. Check the wording of the poll question before citing the 66% figure as support for a specific bill.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 4990
+        },
+        {
+          "label": "Dec 8",
+          "value": 6955
+        },
+        {
+          "label": "Dec 9",
+          "value": 6406
+        },
+        {
+          "label": "Dec 10",
+          "value": 7914
+        },
+        {
+          "label": "Dec 11",
+          "value": 6079
+        },
+        {
+          "label": "Dec 12",
+          "value": 2700
+        },
+        {
+          "label": "Dec 13",
+          "value": 2329
+        },
+        {
+          "label": "Dec 14*",
+          "value": 336
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 84
+        },
+        {
+          "label": "11 PM",
+          "value": 72
+        },
+        {
+          "label": "12 AM",
+          "value": 60
+        },
+        {
+          "label": "1 AM",
+          "value": 40
+        },
+        {
+          "label": "2 AM",
+          "value": 37
+        },
+        {
+          "label": "3 AM",
+          "value": 24
+        },
+        {
+          "label": "4 AM",
+          "value": 26
+        },
+        {
+          "label": "5 AM",
+          "value": 18
+        },
+        {
+          "label": "6 AM",
+          "value": 44
+        },
+        {
+          "label": "7 AM",
+          "value": 56
+        },
+        {
+          "label": "8 AM",
+          "value": 69
+        },
+        {
+          "label": "9 AM",
+          "value": 138
+        },
+        {
+          "label": "10 AM",
+          "value": 97
+        },
+        {
+          "label": "11 AM",
+          "value": 111
+        },
+        {
+          "label": "12 PM",
+          "value": 213
+        },
+        {
+          "label": "1 PM",
+          "value": 173
+        },
+        {
+          "label": "2 PM",
+          "value": 191
+        },
+        {
+          "label": "3 PM",
+          "value": 158
+        },
+        {
+          "label": "4 PM",
+          "value": 183
+        },
+        {
+          "label": "5 PM",
+          "value": 145
+        },
+        {
+          "label": "6 PM",
+          "value": 133
+        },
+        {
+          "label": "7 PM",
+          "value": 120
+        },
+        {
+          "label": "8 PM",
+          "value": 92
+        },
+        {
+          "label": "9 PM",
+          "value": 124
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 12 PM Sunday (213 posts).",
+      "sources": [
+        {
+          "title": "Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say",
+          "site": "Reuters",
+          "href": "https://www.reuters.com/legal/litigation/democratic-controlled-congress-seek-medicare-all-bill-after-january-senators-say-2026-12-09/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "title": "Sanders, Wyden lay out joint effort to enact 'Medicare for All'",
+          "site": "Roll Call",
+          "href": "https://rollcall.com/2026/12/09/sanders-wyden-lay-out-joint-effort-to-enact-medicare-for-all",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "title": "Sanders and Wyden to introduce Medicare for All bill and investigate insurers",
+          "site": "The Guardian",
+          "href": "https://www.theguardian.com/us-news/2026/dec/09/medicare-for-all-bill-bernie-sanders-ron-wyden",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "title": "PREPARED REMARKS: Sanders, Wyden Announce Joint Support for Medicare for All",
+          "site": "Sen. Bernie Sanders",
+          "href": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-wyden-announce-joint-support-for-medicare-for-all-hearings-holding-pharmaceutical-and-insurance-ceos-accountable/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "title": "Senate Democrats united on incremental steps to 'Medicare for all' next year",
+          "site": "Washington Examiner",
+          "href": "https://www.washingtonexaminer.com/policy/healthcare/4828378/senate-democrats-united-on-incremental-steps-to-medicare-for-all-next-year/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "title": "Bernie Sanders Plans Medicare for All Bill with Key Senate Backing (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2130920310333440179",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "title": "@Veronica2twit1: 'Machinists Union Endorses Medicare for All'",
+          "site": "X",
+          "href": "https://x.com/Veronica2twit1/status/2132119200072360400",
+          "date": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "id": "hegseth-resign-pritzker",
+      "title": "'Hegseth must resign or be removed' — Pritzker renews the call after a ProPublica report on military sexual-assault programs",
+      "side": "Far Left",
+      "momentum": 55,
+      "volumeIndex": 76.973,
+      "accelIndex": 27.969,
+      "coverageIndex": 40,
+      "posts24h": 1451,
+      "posts7d": 11827,
+      "priorDailyAvg": 1729.3,
+      "accel": 0.84,
+      "outlets": 4,
+      "trendingUS": false,
+      "query": "Hegseth (resign OR \"step down\" OR \"stepped down\" OR removed OR impeach OR ProPublica OR Pritzker) lang:en",
+      "sentiment": "Angry among Democrats and progressives, defensive and dismissive among Hegseth's supporters",
+      "sentimentNote": "This card's sentiment is drawn from news coverage and X News, not a post sample (post samples were not pulled for this card tonight). Coverage: ProPublica's Dec 7 report says Hegseth is unraveling efforts to prevent military sexual assault; Gov. JB Pritzker's Dec 8 statement says he 'endangered troops and national security' and calls for his resignation or removal; X News on Dec 13 says online reactions to Hegseth firing the cannon at the Army–Navy game were divided. We did not read individual posts for this card.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 1,451 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), 0.84× the prior daily average of about 1,729; the 7-day total is 11,827, and the peak was Dec 9 (4,859). It is new to the board since the Dec 1 evening snapshot. A ProPublica investigation published Dec 7 reports that Defense Secretary Pete Hegseth has rolled back or reworked sexual-assault prevention programs, and Illinois Gov. JB Pritzker repeated on Dec 8 that Hegseth should 'resign or be removed' (Pritzker's office). Fox News reported on Dec 10 that Pritzker also tied the call to a plan to halt Ukraine aid in a shutdown, calling it 'negligence.' X News says Pritzker renewed the call again Sunday evening. The query counts posts with Hegseth plus resign, removed, impeach, ProPublica or Pritzker, so it also catches defenders.",
+      "talkingPoints": [
+        "Hegseth is rolling back protections against military sexual assault and putting women in uniform at risk.",
+        "He endangered troops and national security — resign or be removed.",
+        "Democrats will have subpoena and impeachment power in January.",
+        "Defenders on the Right say the attacks are partisan and point to Hegseth's combat record (X News on the Army–Navy game)."
+      ],
+      "amplifiers": "Democratic and progressive accounts and officials: Gov. JB Pritzker (statements Dec 8 and Dec 13), ProPublica and its reporters, and critics who quote the report's headline. Hegseth's defenders are active in the same query.",
+      "whyItWorks": "A named investigative report, a named governor, and a date (Democrats take the House Jan. 3) turn a long-running 'remove Hegseth' demand into a countdown. It combines personal-safety stakes with the Iran war and shutdown fights.",
+      "audience": "Democratic partisans, veterans' and women's-safety advocates, anti-war voters, and the Illinois governor's national audience.",
+      "counter": "Lead with what ProPublica documented and how the Pentagon responded; do not attribute motives the reporting does not support. Removing a cabinet secretary needs a path (resignation, Senate conviction after impeachment), so avoid promising it.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 888
+        },
+        {
+          "label": "Dec 8",
+          "value": 1563
+        },
+        {
+          "label": "Dec 9",
+          "value": 4859
+        },
+        {
+          "label": "Dec 10",
+          "value": 1892
+        },
+        {
+          "label": "Dec 11",
+          "value": 633
+        },
+        {
+          "label": "Dec 12",
+          "value": 462
+        },
+        {
+          "label": "Dec 13",
+          "value": 1287
+        },
+        {
+          "label": "Dec 14*",
+          "value": 243
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 37
+        },
+        {
+          "label": "11 PM",
+          "value": 15
+        },
+        {
+          "label": "12 AM",
+          "value": 17
+        },
+        {
+          "label": "1 AM",
+          "value": 10
+        },
+        {
+          "label": "2 AM",
+          "value": 13
+        },
+        {
+          "label": "3 AM",
+          "value": 11
+        },
+        {
+          "label": "4 AM",
+          "value": 6
+        },
+        {
+          "label": "5 AM",
+          "value": 5
+        },
+        {
+          "label": "6 AM",
+          "value": 6
+        },
+        {
+          "label": "7 AM",
+          "value": 19
+        },
+        {
+          "label": "8 AM",
+          "value": 15
+        },
+        {
+          "label": "9 AM",
+          "value": 90
+        },
+        {
+          "label": "10 AM",
+          "value": 142
+        },
+        {
+          "label": "11 AM",
+          "value": 107
+        },
+        {
+          "label": "12 PM",
+          "value": 88
+        },
+        {
+          "label": "1 PM",
+          "value": 162
+        },
+        {
+          "label": "2 PM",
+          "value": 105
+        },
+        {
+          "label": "3 PM",
+          "value": 100
+        },
+        {
+          "label": "4 PM",
+          "value": 109
+        },
+        {
+          "label": "5 PM",
+          "value": 83
+        },
+        {
+          "label": "6 PM",
+          "value": 68
+        },
+        {
+          "label": "7 PM",
+          "value": 79
+        },
+        {
+          "label": "8 PM",
+          "value": 90
+        },
+        {
+          "label": "9 PM",
+          "value": 74
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 1 PM Sunday (162 posts).",
+      "sources": [
+        {
+          "title": "'We've Gone Backward': How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault",
+          "site": "ProPublica",
+          "href": "https://www.propublica.org/article/sexual-violence-military-reforms-pete-hegseth",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "title": "Gov. Pritzker Reiterates Need for Pete Hegseth's Resignation or Removal",
+          "site": "Office of Gov. JB Pritzker",
+          "href": "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-reiterates-need-for-pete-hegseths-resignation-or-removal",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "title": "Pritzker renews call for Pete Hegseth to resign amid plan to cut Ukraine aid during shutdown: 'Negligence'",
+          "site": "Fox News",
+          "href": "https://www.foxnews.com/politics/pritzker-renews-call-pete-hegseth-resign-amid-plan-cut-ukraine-aid-shutdown-negligence",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "title": "Illinois Governor JB Pritzker calls for Pete Hegseth to step down or be removed as Defense Secretary (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132235720979005587",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Pete Hegseth Fires Cannon at Army-Navy Game, Draws Divided Online Reactions (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132189956499972383",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "id": "iran-war-limits-ndaa",
+      "title": "'Not a penny for the Iran war' — Democrats stall the defense bill over Iran limits, and the left asks whether leaders already gave up their leverage",
+      "side": "Far Left",
+      "momentum": 46,
+      "volumeIndex": 71.312,
+      "accelIndex": 7.648,
+      "coverageIndex": 40,
+      "posts24h": 849,
+      "posts7d": 23051,
+      "priorDailyAvg": 3700.3,
+      "accel": 0.23,
+      "outlets": 4,
+      "trendingUS": false,
+      "query": "Iran (\"war powers\" OR \"H.Con.Res\" OR Massie OR Duckworth OR \"war of choice\") lang:en",
+      "sentiment": "Mixed on the left (cheering the stand, doubting the follow-through) and hostile on the Right ('Democrats want to hold the troops' bill hostage')",
+      "sentimentNote": "Relevancy sample of posts from 10 PM ET Saturday to 10 PM ET Sunday (query is for the 'NDAA / Iran' fight, a narrower set than this card's count): 'Hakeem Jeffries just drew the line. Not one dime… for a war of choice' (low-follower account), @HowleyReporter quoting Sen. Tammy Duckworth ('Our language is pretty benign… I think we're very close to an agreement'), @ErikSperling ('Democratic leaders gave up their leverage over the government funding bill, agreeing to keep funding the Pentagon for another 100 days'), and Right-wing posts quoting Rep. Dan Crenshaw ('no NDAA has ever targeted one country's war'). This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 849 posts in the last 24 hours on the broader Iran-war-limits query (10 PM ET Saturday to 10 PM ET Sunday), 0.23× the prior daily average of about 3,700, so it has cooled from the Dec 11 UTC-day peak of 13,775. A narrower query on Democrats and the National Defense Authorization Act (NDAA) matched 217 posts in 24 hours and 1,102 in 7 days. It is new to the board since the Dec 1 evening snapshot. On Dec 10 a procedural vote on the $1.15 trillion defense bill failed with 14 Republicans joining Democrats (X News), and Jeffries said the bill is dead this year without tough Iran limits (The Hill). The House passed H. Con. Res. 126, led by Rep. Thomas Massie with four Republicans (Massie, Davidson, Mace and Fitzpatrick) joining Democrats, directing the president to end operations against Iran unless Congress authorizes them (X News); it now goes to a Senate where such efforts have stalled. On Dec 13, Sen. Tammy Duckworth said on CBS's Face the Nation that a compromise on her amendment barring funding for offensive operations is close and that she will oppose the broader bill without it (X News). Politico reports Democrats 'ducked a shutdown brawl over Iran' and say the fight is just beginning; Trump reportedly threatened to veto a defense bill with Iran restrictions, which we could not confirm beyond a single post.",
+      "talkingPoints": [
+        "Democrats won't give 'an additional penny' for Trump's Iran war — block the NDAA until limits are in.",
+        "Duckworth's amendment bars funding for offensive operations but allows defense and support for allies.",
+        "Democratic leaders already gave away their leverage by funding the Pentagon through March.",
+        "Right: Democrats are holding troops' pay and a 5–6% raise hostage to end a war.",
+        "Right: no NDAA has ever targeted a single country's war."
+      ],
+      "amplifiers": "Sen. Tammy Duckworth, Rep. Thomas Massie, Rep. Ro Khanna, Jeffries, progressive accounts such as @ErikSperling and @HowleyReporter, and on the Right Rep. Dan Crenshaw and conservative aggregators.",
+      "whyItWorks": "The left has a simple demand (no money for an unauthorized war) and a must-pass bill to attach it to, with a veteran who climbed the Senate steps on prosthetics (X News) as a visual. The 'troops' bill' counter-frame gives the Right an equally simple message.",
+      "audience": "Anti-war progressives, veterans, Democratic activists pressuring Jeffries and Schumer, and libertarian-leaning Republicans who voted for H. Con. Res. 126. Opposition: defense hawks and Trump loyalists.",
+      "counter": "Separate the stopgap from the defense bill: the stopgap funding ran through March 19, 2027 (Trump signed it, per X News), so the NDAA is a policy fight, not a shutdown threat. Use the vote count (14 Republicans on the procedural vote, four on the House resolution) to show it is bipartisan.",
+      "factChecks": [
+        {
+          "claim": "Democrats removed the Iran restrictions from the defense bill.",
+          "rating": "Not what happened (per Grok reply; reporting says Democrats are still demanding them)",
+          "detail": "The compromise NDAA text released by Republican negotiators left the Iran limits out and only requires a cost report; Democrats are demanding the limits be added or they will block the bill. This comes from a Grok reply and from reporting in The Hill and Politico, not a dedicated fact-checker.",
+          "href": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
+          "outlet": "The Hill"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 306
+        },
+        {
+          "label": "Dec 8",
+          "value": 907
+        },
+        {
+          "label": "Dec 9",
+          "value": 1466
+        },
+        {
+          "label": "Dec 10",
+          "value": 1751
+        },
+        {
+          "label": "Dec 11",
+          "value": 13775
+        },
+        {
+          "label": "Dec 12",
+          "value": 3876
+        },
+        {
+          "label": "Dec 13",
+          "value": 824
+        },
+        {
+          "label": "Dec 14*",
+          "value": 146
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 27
+        },
+        {
+          "label": "11 PM",
+          "value": 37
+        },
+        {
+          "label": "12 AM",
+          "value": 25
+        },
+        {
+          "label": "1 AM",
+          "value": 24
+        },
+        {
+          "label": "2 AM",
+          "value": 20
+        },
+        {
+          "label": "3 AM",
+          "value": 14
+        },
+        {
+          "label": "4 AM",
+          "value": 14
+        },
+        {
+          "label": "5 AM",
+          "value": 10
+        },
+        {
+          "label": "6 AM",
+          "value": 15
+        },
+        {
+          "label": "7 AM",
+          "value": 16
+        },
+        {
+          "label": "8 AM",
+          "value": 28
+        },
+        {
+          "label": "9 AM",
+          "value": 45
+        },
+        {
+          "label": "10 AM",
+          "value": 56
+        },
+        {
+          "label": "11 AM",
+          "value": 82
+        },
+        {
+          "label": "12 PM",
+          "value": 46
+        },
+        {
+          "label": "1 PM",
+          "value": 51
+        },
+        {
+          "label": "2 PM",
+          "value": 51
+        },
+        {
+          "label": "3 PM",
+          "value": 26
+        },
+        {
+          "label": "4 PM",
+          "value": 31
+        },
+        {
+          "label": "5 PM",
+          "value": 42
+        },
+        {
+          "label": "6 PM",
+          "value": 43
+        },
+        {
+          "label": "7 PM",
+          "value": 45
+        },
+        {
+          "label": "8 PM",
+          "value": 52
+        },
+        {
+          "label": "9 PM",
+          "value": 49
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 11 AM Sunday (82 posts).",
+      "sources": [
+        {
+          "title": "Democrats ducked a shutdown brawl over Iran. They insist the fight is just beginning.",
+          "site": "POLITICO",
+          "href": "https://www.politico.com/news/2026/12/11/democrats-iran-shutdown-fight-01207596",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "title": "Jeffries says defense bill is dead this year without tough Iran limits",
+          "site": "The Hill",
+          "href": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "title": "As NDAA hits roadblocks, Democrats eye punting to January",
+          "site": "The Hill",
+          "href": "https://thehill.com/policy/defense/6276230-ndaa-passing-chances-decline-democrats-january/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Rep. Hakeem Jeffries (D-NY) Says National Defense Bill Stalled Over Iran War Funding",
+          "site": "C-SPAN",
+          "href": "https://www.c-span.org/clip/news-conference/rep-hakeem-jeffries-d-ny-says-national-defense-bill-stalled-over-iran-war-funding/5212405",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "title": "Jeffries Blocks Defense Bill Over Iran War Funding Dispute (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2131422369281360254",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "title": "House Passes Resolution to Curb Unauthorized Iran Operations (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2131166875501633766",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "title": "Duckworth Criticizes Rubio Over Iran Funding Debate (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132179699082084374",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@ErikSperling: 'Democratic leaders gave up their leverage over the government funding bill'",
+          "site": "X",
+          "href": "https://x.com/ErikSperling/status/2132284616987849203",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "id": "do-not-certify-38-million",
+      "title": "'Do not certify' / '38 million invalid voters' keeps a low, steady drumbeat — now aimed at the White House and the Supreme Court's citizenship-data ruling",
+      "side": "Right",
+      "momentum": 44,
+      "volumeIndex": 75.549,
+      "accelIndex": 14.636,
+      "coverageIndex": 10,
+      "posts24h": 1268,
+      "posts7d": 18595,
+      "priorDailyAvg": 2887.8,
+      "accel": 0.44,
+      "outlets": 1,
+      "trendingUS": false,
+      "query": "(\"do not certify\" OR \"don't certify\" OR \"dont certify\" OR \"withhold certification\" OR \"stop the certification\" OR \"38 million invalid\") lang:en",
+      "sentiment": "Angry and repetitive among its core posters, mostly low engagement",
+      "sentimentNote": "Relevancy sample of posts from 10 PM ET Saturday to 10 PM ET Sunday: short repeat posts ('DO NOT CERTIFY THIS ELECTION,' 198 likes at best), tags to @POTUS, @VP and @StephenM ('do not certify the elections'), '38 million invalid voters! They need deported NOW!' (@leena129_linda, 436 views), and a Grok reply explaining that a Joe Hoft graphic's '38 million' figure comes from Unite4Freedom's analysis of registration data. The most-liked samples have under 200 likes. This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 1,268 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), 0.44× the prior daily average of about 2,888; on Dec 1 it was 5,155, and the 7-day total is 18,595 against a UTC-day peak of 6,192 on Dec 7. It is the weakest carried card on the board and is included because it still draws more than 1,000 posts in the 24-hour window. Posts increasingly tag Trump, Vance and Stephen Miller directly with 'do not certify.' Two related stories in X News that the posts may be drawing on: a per curiam Supreme Court ruling (Dec 13) in DHS v. League of Women Voters letting DHS resume access to Social Security records for citizenship verification, and a Wisconsin magistrate judge's Dec 11 ruling that dismissed noncitizen-voting charges as beyond Congress's authority, which the Justice Department has appealed. The '38 million' figure came from a blog post and its own source group calls the records flagged for further investigation, not proven invalid, per our Dec 1 snapshot.",
+      "talkingPoints": [
+        "38 million invalid voters means no honest certification is possible.",
+        "There's no chain of custody for mail-in ballots and the machines were built for fraud.",
+        "Governors and secretaries of state must not certify until every vote is verified.",
+        "Trump should declare an emergency and audit all 50 states.",
+        "Noncitizens vote and the courts keep letting them (Wisconsin ruling; SSA data fight)."
+      ],
+      "amplifiers": "Right: Joe Hoft and Unite4Freedom's Harry Haury, @SmartBlooded, @leena129_linda, Kari Lake, and many small accounts tagging @POTUS, @VP and @StephenM.",
+      "whyItWorks": "A huge round number and a simple instruction ('do not certify') are easy to repeat with no context. Court stories about noncitizens and citizenship checks can give believers a news hook, though we did not see the posts cite them.",
+      "audience": "Election-denial and 'stop the steal' audiences, MAGA activists, and small accounts that repost viral graphics.",
+      "counter": "Lead with certification facts and the audits already done (including Texas's risk-limiting audit and the courts' rulings), and ask where the 38 million figure comes from before engaging. Don't amplify the number itself.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 6192
+        },
+        {
+          "label": "Dec 8",
+          "value": 4420
+        },
+        {
+          "label": "Dec 9",
+          "value": 2008
+        },
+        {
+          "label": "Dec 10",
+          "value": 2510
+        },
+        {
+          "label": "Dec 11",
+          "value": 1247
+        },
+        {
+          "label": "Dec 12",
+          "value": 748
+        },
+        {
+          "label": "Dec 13",
+          "value": 1274
+        },
+        {
+          "label": "Dec 14*",
+          "value": 196
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 68
+        },
+        {
+          "label": "11 PM",
+          "value": 49
+        },
+        {
+          "label": "12 AM",
+          "value": 34
+        },
+        {
+          "label": "1 AM",
+          "value": 25
+        },
+        {
+          "label": "2 AM",
+          "value": 108
+        },
+        {
+          "label": "3 AM",
+          "value": 40
+        },
+        {
+          "label": "4 AM",
+          "value": 13
+        },
+        {
+          "label": "5 AM",
+          "value": 3
+        },
+        {
+          "label": "6 AM",
+          "value": 20
+        },
+        {
+          "label": "7 AM",
+          "value": 25
+        },
+        {
+          "label": "8 AM",
+          "value": 70
+        },
+        {
+          "label": "9 AM",
+          "value": 81
+        },
+        {
+          "label": "10 AM",
+          "value": 84
+        },
+        {
+          "label": "11 AM",
+          "value": 57
+        },
+        {
+          "label": "12 PM",
+          "value": 75
+        },
+        {
+          "label": "1 PM",
+          "value": 53
+        },
+        {
+          "label": "2 PM",
+          "value": 58
+        },
+        {
+          "label": "3 PM",
+          "value": 49
+        },
+        {
+          "label": "4 PM",
+          "value": 33
+        },
+        {
+          "label": "5 PM",
+          "value": 56
+        },
+        {
+          "label": "6 PM",
+          "value": 71
+        },
+        {
+          "label": "7 PM",
+          "value": 89
+        },
+        {
+          "label": "8 PM",
+          "value": 66
+        },
+        {
+          "label": "9 PM",
+          "value": 41
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 2 AM Sunday (108 posts).",
+      "sources": [
+        {
+          "title": "Supreme Court Backs DHS Use of SSA Records for Citizenship Checks (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132147130311872524",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "Wisconsin Judge Dismisses Noncitizen Voting Cases as Unconstitutional (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2131250518425239842",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "title": "Two Years Later, Doubts Linger Over 2024 Election Outcome (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2126684020222148950",
+          "date": "Nov 28, 2026"
+        },
+        {
+          "title": "@leena129_linda: '38 million invalid voters! They need deported NOW!'",
+          "site": "X",
+          "href": "https://x.com/leena129_linda/status/2132245313603936306",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@SmartBlooded: 'DO NOT CERTIFY THIS ELECTION'",
+          "site": "X",
+          "href": "https://x.com/SmartBlooded/status/2132246755102110127",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@grok: Reply: the '38 million' graphic's figure comes from Unite4Freedom's analysis",
+          "site": "X",
+          "href": "https://x.com/grok/status/2132189363496694034",
+          "date": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "id": "aoc-senate-schumer-retirement",
+      "title": "Schumer retires, AOC says she'll run for his seat — a Dec. 8 peak that has cooled to a trickle, with new fights over who the left backs next",
+      "side": "Far Left",
+      "momentum": 39,
+      "volumeIndex": 54.359,
+      "accelIndex": 0.55,
+      "coverageIndex": 60,
+      "posts24h": 170,
+      "posts7d": 62020,
+      "priorDailyAvg": 10308.3,
+      "accel": 0.02,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "(AOC OR \"Ocasio-Cortez\") Senate (Schumer OR 2028 OR retire OR retirement) lang:en",
+      "sentiment": "Triumphant on the left, wary on the Right",
+      "sentimentNote": "Relevancy sample of posts from Dec 8 through Dec 13 (the card's peak was Dec 8, so this sample is older than the 24-hour window): @OccupyDemocrats ('AOC MAKES HER MOVE! … announces she will RUN for Chuck Schumer's New York Senate seat in 2028'), a post noting that Gillibrand backed her bid, a NY Post item relayed by @TJVNEWS that the Working Families Party voted Nov 18 to nominate her, and a Right-wing poll post ('Would you vote against Alexandria Ocasio-Cortez if she runs for Schumer's Senate seat?'). @NathanielSami (187K followers) framed it as 'a socialist' getting a Senate seat 'without much of a fight.' This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 170 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), 0.02× the prior daily average of about 10,308, but the 7-day total is 62,020, the second-largest on this board after the Epstein card. This is the story of the 12-day gap. The New York Times and Reuters reported Dec 6 that Senate Democratic leader Chuck Schumer will retire in 2028; Politico reported that Rep. Alexandria Ocasio-Cortez has the 'right of first refusal' for the seat. She announced her Senate run Tuesday, Dec 8 (the UTC-day peak was 41,998 posts), and Gillibrand backed her. New York Attorney General Letitia James said Dec 11 that she will not run (Fox News; NY Post). Gillibrand praised AOC again on CNN Sunday while affirming support for Fetterman as the Democratic nominee in Pennsylvania (X News). Schumer announced his retirement five days after Senate Democrats re-elected him as leader 38–12 on Dec 1, the Van Hollen–Schumer result that topped the previous snapshot. The card is included as a reference point for the gap, not because it is rising.",
+      "talkingPoints": [
+        "AOC for Senate: the left gets a leader after Schumer's exit, not a presidential run.",
+        "Schumer's retirement proves the 'time for new leadership' argument was right.",
+        "Gillibrand and others are lining up behind AOC; Letitia James is staying out.",
+        "Right: a socialist is about to get a Senate seat in a safe state.",
+        "Some on the left are disappointed she is not running for president in 2028."
+      ],
+      "amplifiers": "@OccupyDemocrats (739K followers), @NathanielSami (187K), @Gianl1974, @TJVNEWS; Sen. Gillibrand, AG Letitia James (by declining), Working Families Party.",
+      "whyItWorks": "A leader retiring and a named successor with a built-in grassroots base is a complete story with a clear next step. It also resolves the 'Schumer must go' fight from the Van Hollen race without a vote.",
+      "audience": "Progressive and younger Democrats, Working Families Party and DSA-aligned voters, New York Democrats, and conservative critics of the left.",
+      "counter": "Keep the timeline straight: Schumer was re-elected leader Dec 1 and announced retirement Dec 6 for 2028, so he remains leader through the next Congress. Treat primary matchups as speculation until candidates file.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 608
+        },
+        {
+          "label": "Dec 8",
+          "value": 41998
+        },
+        {
+          "label": "Dec 9",
+          "value": 13832
+        },
+        {
+          "label": "Dec 10",
+          "value": 3807
+        },
+        {
+          "label": "Dec 11",
+          "value": 1336
+        },
+        {
+          "label": "Dec 12",
+          "value": 254
+        },
+        {
+          "label": "Dec 13",
+          "value": 136
+        },
+        {
+          "label": "Dec 14*",
+          "value": 49
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 5
+        },
+        {
+          "label": "11 PM",
+          "value": 8
+        },
+        {
+          "label": "12 AM",
+          "value": 9
+        },
+        {
+          "label": "1 AM",
+          "value": 4
+        },
+        {
+          "label": "2 AM",
+          "value": 0
+        },
+        {
+          "label": "3 AM",
+          "value": 1
+        },
+        {
+          "label": "4 AM",
+          "value": 1
+        },
+        {
+          "label": "5 AM",
+          "value": 2
+        },
+        {
+          "label": "6 AM",
+          "value": 2
+        },
+        {
+          "label": "7 AM",
+          "value": 3
+        },
+        {
+          "label": "8 AM",
+          "value": 5
+        },
+        {
+          "label": "9 AM",
+          "value": 6
+        },
+        {
+          "label": "10 AM",
+          "value": 14
+        },
+        {
+          "label": "11 AM",
+          "value": 8
+        },
+        {
+          "label": "12 PM",
+          "value": 11
+        },
+        {
+          "label": "1 PM",
+          "value": 3
+        },
+        {
+          "label": "2 PM",
+          "value": 5
+        },
+        {
+          "label": "3 PM",
+          "value": 9
+        },
+        {
+          "label": "4 PM",
+          "value": 3
+        },
+        {
+          "label": "5 PM",
+          "value": 7
+        },
+        {
+          "label": "6 PM",
+          "value": 15
+        },
+        {
+          "label": "7 PM",
+          "value": 8
+        },
+        {
+          "label": "8 PM",
+          "value": 13
+        },
+        {
+          "label": "9 PM",
+          "value": 28
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 9 PM Sunday (28 posts).",
+      "sources": [
+        {
+          "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+          "site": "Reuters",
+          "href": "https://www.reuters.com/world/us/senator-chuck-schumer-retire-2028-nyt-reports-2026-12-06/",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "title": "Schumer will retire in 2028, ending a nearly half-century run",
+          "site": "The New York Times",
+          "href": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "title": "'Senator AOC': Chuck Schumer's retirement avoids a brewing 2028 challenge",
+          "site": "POLITICO",
+          "href": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "title": "Letitia James says she won't run for Senate after Schumer's retirement",
+          "site": "Fox News",
+          "href": "https://www.foxnews.com/politics/letitia-james-passes-2028-senate-run-avoiding-primary-clash-aoc",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "title": "NY AG Letitia James makes decision on running for Chuck Schumer's Senate seat in 2028",
+          "site": "New York Post",
+          "href": "https://nypost.com/2026/12/11/us-news/ny-ag-letitia-james-makes-decision-on-running-for-chuck-schumers-senate-seat-in-2028/",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "title": "Gillibrand Defends Fetterman, Praises AOC in CNN Interview (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132174909811880427",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@OccupyDemocrats: 'BREAKING: AOC MAKES HER MOVE!'",
+          "site": "X",
+          "href": "https://x.com/OccupyDemocrats/status/2130358728188707123",
+          "date": "Dec 8, 2026"
+        }
+      ]
+    },
+    {
+      "id": "khanna-mamdani-constitution",
+      "title": "NEW: 'Democrats want to rewrite the Constitution so Mamdani can be president' — Khanna's 'open to it' remark peaked Dec. 10 and has cooled",
+      "side": "Right",
+      "momentum": 37,
+      "volumeIndex": 51.461,
+      "accelIndex": 5.17,
+      "coverageIndex": 50,
+      "posts24h": 129,
+      "posts7d": 5119,
+      "priorDailyAvg": 831.7,
+      "accel": 0.16,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "(Khanna OR \"Kari Lake\") (Constitution OR \"natural-born\" OR \"natural born\" OR amend OR amending) Mamdani lang:en",
+      "sentiment": "Hostile on the Right ('Hard no'), with Grok replies stressing that no amendment is moving",
+      "sentimentNote": "Relevancy sample of posts from Dec 10 through Dec 13 (the peak was Dec 10): @elfaddis ('The natural born citizen requirement isn't an oversight. The Founders put it there on purpose. Leave it alone.'), @BNicholsLiberty ('Hard no. If anything, extend the natural-born rule to more offices'), @1775Vibe ('The Founders put the natural-born requirement there for a reason'), a post suggesting that if the Constitution is amended for Mamdani then 'we can amend the US Constitution to allow @realDonaldTrump to run' again, and Grok replies saying 'No serious movement exists.' This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 13, 10 PM ET): 129 posts in the last 24 hours (10 PM ET Saturday to 10 PM ET Sunday), 0.16× the prior daily average of about 832, but the 7-day total is 5,119 and the UTC-day peak was Dec 10 (3,709). It is new to the board since the Dec 1 evening snapshot. At a Dec 9 National Press Club event, Rep. Ro Khanna (D-CA), who said he will decide over the holidays whether to run for president in 2028, said he would be 'open' to amending the Constitution's natural-born-citizen requirement for presidents, citing naturalized citizens like New York Mayor Zohran Mamdani (Fox News; Unusual Whales). Kari Lake and the Blaze framed it as Democrats wanting a constitutional change so Mamdani 'could be president' ('Great Replacement, White House edition'). Mamdani, who was naturalized in 2018, has rejected presidential talk (X News). We found no amendment introduced.",
+      "talkingPoints": [
+        "Democrats want to rewrite Article II so Mamdani can be president.",
+        "The Founders put the natural-born rule there on purpose — leave it alone.",
+        "If the Constitution can change for Mamdani, it can change to let Trump run again.",
+        "Khanna is using Mamdani to build his own 2028 profile."
+      ],
+      "amplifiers": "Right-wing accounts and media: Kari Lake, the Blaze, @elfaddis, @BNicholsLiberty, @Amy_Buttermaker, @1775Vibe; Fox News and Unusual Whales coverage.",
+      "whyItWorks": "It reduces a hypothetical answer to a Q&A into a Democratic 'plan,' ties it to Mamdani's name recognition, and appeals to a constitutional principle supporters already hold. It also reads as proof of the bigger story the Right tells about Democrats' ambitions.",
+      "audience": "Constitutional conservatives, MAGA and immigration-restriction audiences, and Mamdani critics.",
+      "counter": "Quote Khanna accurately: he said he was 'open' to discussing it as a general matter, not that he is introducing an amendment, and Mamdani himself has said he is not interested in the presidency. An amendment needs two-thirds of Congress and three-fourths of states.",
+      "factChecks": [
+        {
+          "claim": "Democrats are moving to amend the Constitution so Mamdani can run for president.",
+          "rating": "Overstated",
+          "detail": "Rep. Ro Khanna said at a Dec 9 event that he would be open to the idea; reporting we found describes it as openness, not a bill or a plan. Mamdani has rejected the presidential talk (X News summary). We found no amendment resolution introduced.",
+          "href": "https://www.foxnews.com/politics/khanna-teases-presidential-run-open-amending-presidential-birth-requirement",
+          "outlet": "Fox News"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 7*",
+          "value": 0
+        },
+        {
+          "label": "Dec 8",
+          "value": 0
+        },
+        {
+          "label": "Dec 9",
+          "value": 271
+        },
+        {
+          "label": "Dec 10",
+          "value": 3709
+        },
+        {
+          "label": "Dec 11",
+          "value": 871
+        },
+        {
+          "label": "Dec 12",
+          "value": 131
+        },
+        {
+          "label": "Dec 13",
+          "value": 117
+        },
+        {
+          "label": "Dec 14*",
+          "value": 20
+        }
+      ],
+      "hourly": [
+        {
+          "label": "10 PM",
+          "value": 1
+        },
+        {
+          "label": "11 PM",
+          "value": 6
+        },
+        {
+          "label": "12 AM",
+          "value": 2
+        },
+        {
+          "label": "1 AM",
+          "value": 3
+        },
+        {
+          "label": "2 AM",
+          "value": 2
+        },
+        {
+          "label": "3 AM",
+          "value": 0
+        },
+        {
+          "label": "4 AM",
+          "value": 0
+        },
+        {
+          "label": "5 AM",
+          "value": 1
+        },
+        {
+          "label": "6 AM",
+          "value": 3
+        },
+        {
+          "label": "7 AM",
+          "value": 6
+        },
+        {
+          "label": "8 AM",
+          "value": 1
+        },
+        {
+          "label": "9 AM",
+          "value": 1
+        },
+        {
+          "label": "10 AM",
+          "value": 5
+        },
+        {
+          "label": "11 AM",
+          "value": 6
+        },
+        {
+          "label": "12 PM",
+          "value": 8
+        },
+        {
+          "label": "1 PM",
+          "value": 5
+        },
+        {
+          "label": "2 PM",
+          "value": 15
+        },
+        {
+          "label": "3 PM",
+          "value": 10
+        },
+        {
+          "label": "4 PM",
+          "value": 9
+        },
+        {
+          "label": "5 PM",
+          "value": 11
+        },
+        {
+          "label": "6 PM",
+          "value": 14
+        },
+        {
+          "label": "7 PM",
+          "value": 6
+        },
+        {
+          "label": "8 PM",
+          "value": 8
+        },
+        {
+          "label": "9 PM",
+          "value": 6
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 10:00 PM ET Saturday, Dec 12, through 10:00 PM ET Sunday, Dec 13. The first '10 PM' bar is Saturday; the last '9 PM' bar is Sunday. The busiest hour was 2 PM Sunday (15 posts).",
+      "sources": [
+        {
+          "title": "Khanna teases presidential run, 'open' to amending presidential birth requirement",
+          "site": "Fox News",
+          "href": "https://www.foxnews.com/politics/khanna-teases-presidential-run-open-amending-presidential-birth-requirement",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "title": "Khanna Open to Amending Constitution So Mamdani Could Run for President",
+          "site": "Unusual Whales",
+          "href": "https://unusualwhales.com/news/khanna-open-amending-constitution-naturalized-citizens-mamdani-president",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "title": "Great Replacement, White House edition: Ro Khanna wants constitutional change that could make Mamdani president",
+          "site": "Blaze Media",
+          "href": "https://www.theblaze.com/news/great-replacement-white-house-edition-ro-khanna-wants-constitutional-change-that-could-make-mamdani-president",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "title": "Ro Khanna Open to Amending Constitution for Foreign-Born Candidates Like Mamdani",
+          "site": "California Globe",
+          "href": "https://californiaglobe.com/fr/ro-khanna-open-to-amending-constitution-for-foreign-born-candidates-like-mamdani/",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "title": "Ro Khanna Open to Amending Constitution for Naturalized Presidents Like Mamdani (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2131438999365632379",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "title": "@elfaddis: 'Ro Khanna is open to amending the Constitution so Zohran Mamdani can run for president'",
+          "site": "X",
+          "href": "https://x.com/elfaddis/status/2130825498616062256",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    }
+  ]
+}
