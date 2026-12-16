@@ -1,0 +1,4098 @@
+{
+  "id": "2026-12-16-pm",
+  "updatedAt": "2026-12-16T17:30:00-05:00",
+  "updatedLabel": "Wednesday, Dec 16, 2026, 5:30 PM ET",
+  "timezone": "America/New_York",
+  "title": "TDDR Rising Narratives — Wednesday evening, Dec 16",
+  "summary": "A snapshot of opposition narratives from the Right and the Far Left as of 5:30 PM ET Wednesday, Dec 16, 2026. Built for TDDR (Too Dumb Didn't Read). Comparisons are against this morning's snapshot (Wednesday, Dec 16, 7:30 AM ET); the two 24-hour windows overlap by 14 hours. The set is 15 narratives: eleven carried and re-counted with the same queries, four new ones (the Right celebrating the Supreme Court taking Trump's E. Jean Carroll appeal, Nancy Mace's 'Tim McBride is a man' farewell speech, 'temporary means temporary' as DHS ends TPS for Sudan, and Adam Schiff blocking Dalilah's Law on truck licenses), and four dropped as they faded (Haley Stevens' Newsmax slip, the El-Sayed clearance hoax, the gold Trump statue and Talarico's 'Holy Family' post). The Pretti murder charge is still the biggest query at 67,009 posts, down from 77,781 this morning, while the 'Ashli Babbitt's shooter walked free' comparison more than doubled to 7,870. Trump calling Kaitlan Collins 'a corrupt person' grew to 18,865, and 'Sleepy Don' to 11,262. The Epstein Files Act II is set to become law at midnight without Trump's signature (Reuters). The Comey dismissal faded.",
+  "trends": {
+    "pulledAtLabel": "Wednesday, Dec 16, 2026, about 5:08 PM ET",
+    "names": [
+      "Pretti",
+      "Nancy Mace",
+      "Byrd",
+      "Jean Carroll",
+      "Schiff",
+      "Tim McBride",
+      "Sudanese",
+      "Rittenhouse"
+    ],
+    "detail": "U.S. trends were pulled at about 5:08 PM ET with x.get_trends_by_woeid (WOEID 23424977, max 50; 50 returned). Much of the list was sports and entertainment ('Bucky Irving' 33,839 posts, 'NCAA' 34,020, 'Pro Bowl' 21,099). Political or near-political entries: 'Pretti' (134,786), 'Nancy Mace' (11,798), 'Byrd' (11,283), 'Jean Carroll' (10,300), 'Schiff' (9,115; X News ties it to Dalilah's Law, though it also catches investor Peter Schiff), 'Tim McBride' (8,210), 'Sudanese' (6,100), 'Rittenhouse' (5,273) and 'AI Bill of Rights' (1,787). 'Kaitlan', 'Ochoa', 'Bovino' and 'Lula' from this morning's list were gone."
+  },
+  "countsPulledLabel": "Post counts pulled at about 5:08–5:12 PM ET Wednesday; post samples, X News summaries and web coverage read at about 5:08–5:25 PM ET",
+  "hottestQueryDetail": "the Pretti murder-charge query (67,009 posts in the last 24 hours); next were 'You're a corrupt person' (18,865), 'Sleepy Don' (11,262), the Carroll appeal (9,931), Epstein Files Act II (8,495).",
+  "factCheckOutletsDetail": "No new rated fact-checks this evening. The new Carroll card notes, from BBC reporting, that the Supreme Court only agreed to hear the appeal and has not ruled. Earlier items stay on their cards (Lawfare on the Pretti charge, the Justice Department's 2021 Byrd decision, FactCheck.org on Somali welfare claims); the Lead Stories and Snopes El-Sayed checks left with their dropped card.",
+  "oppositionNote": {
+    "lead": "What 'opposition' means here",
+    "body": "Right = narratives the Right is pushing against Democrats, immigrants, Democratic-run places and Trump's perceived enemies after the Democratic midterm wave. Far Left = pressure and attacks from the party's left on Trump and on Democratic leaders. New this evening, all on the Right: the Supreme Court taking Trump's Carroll appeal, Nancy Mace's attack on Rep. Sarah McBride, the end of TPS for Sudan, and Adam Schiff's objection to Dalilah's Law. The Pretti, Collins and Carroll queries are broad and include news and both sides, so volume is not agreement with either frame."
+  },
+  "methodology": [
+    "Last updated Wednesday, Dec 16, 2026, 5:30 PM ET. This is a research snapshot for TDDR, not a live API, and it will go stale. U.S. X trends were pulled at about 5:08 PM ET. The previous snapshot is this morning's (Wednesday, Dec 16, 7:30 AM ET), kept in the archive and not overwritten, so all 'vs previous' comparisons on the site, including the What's new strip, are against Dec 16 AM. Its 24-hour window ran 7 AM ET Tuesday to 7 AM ET Wednesday; this one runs 5 PM ET Tuesday to 5 PM ET Wednesday, so the windows share 14 hours. Eleven cards were carried and re-counted with their earlier queries so momentum compares like with like; four are new; the Haley Stevens, El-Sayed, gold statue and Talarico cards were dropped as they faded.",
+    "Score = 50% volume index + 30% acceleration index + 20% coverage index. Volume index is 100 × log10(1 + last-24h posts) / log10(1 + the highest last-24h count in this set); the highest this evening is the Pretti query at 67,009, so volume indices are not directly comparable with this morning (ceiling 77,781). Acceleration index is 100 × min(last-24h / prior daily average, 3) / 3. Prior daily average is (seven-day total − last 24h) / 6. Coverage index is 70 × min(outlets, 7) / 7, plus 30 if the topic was on the U.S. X trends list when we pulled it; 'outlets' counts the distinct news and fact-check outlets we linked or confirmed for the card (official pages and X are not counted).",
+    "Counts are query matches from X recent-search counts, not unique posts or unique users, and queries can overlap (the Babbitt and Pretti queries share posts). Replies are included. The Pretti, Collins and Carroll queries are broad and include news, supporters and critics. Sentiment is a qualitative label from relevancy-sorted samples of original posts for the four new cards (7 AM to about 5 PM ET Wednesday); carried cards keep their earlier read and say so. No metric in this snapshot is estimated: every count comes from X's counts endpoint."
+  ],
+  "formula": {
+    "volumeWeight": 0.5,
+    "accelWeight": 0.3,
+    "coverageWeight": 0.2,
+    "volumeCeilingPosts": 67009,
+    "accelCap": 3,
+    "coverageOutletCap": 7,
+    "coverageOutletPoints": 70,
+    "trendBonus": 30,
+    "last24hWindow": "5:00 PM ET Dec 15, 2026 through 5:00 PM ET Dec 16, 2026 (exactly 24 hours)",
+    "sevenDayWindow": "a 167-hour window from 6:00 PM ET Dec 9, 2026, through 5:00 PM ET Dec 16, 2026"
+  },
+  "chartCaption": "Scores are the composite described in the methodology. Compare with the last-24-hour volume chart.",
+  "volumeChartCaption": "X query matches from 5:00 PM ET Dec 15 through 5:00 PM ET Dec 16 (not unique across narratives).",
+  "dailyChartCaption": "Daily bar charts use UTC days (a UTC day starts at 7:00 PM ET the previous evening). Bars marked * are partial windows. Dec 9* covers 6:00 PM ET to 7:00 PM ET Wednesday, Dec 9. Dec 16* runs from 7:00 PM ET Dec 15 to 5:00 PM ET Dec 16.",
+  "noFactCheckNote": "If a card has no fact-check row, we did not find a rated fact-check for the core claim in this snapshot — not that the claim is true.",
+  "feedCaption": "Fifteen narratives, scored within this Wednesday evening set. Changes are shown against this morning's snapshot (Dec 16, 7:30 AM ET). Open a card for talking points, amplifiers, and sources.",
+  "disinfo": {
+    "caption": "Claims in this snapshot that have a fact-check, an official statement, or reporting we opened.",
+    "caveatLead": "A fact-check is not a volume score.",
+    "caveatBody": "Several claims in this set are false, misleading or unverified. DHS's line that federal officers 'can only be investigated and charged by other Federal agencies' is wrong as stated: states can charge them, and Supremacy Clause immunity applies only if a court finds the officer's actions were authorized and necessary (Lawfare). Posts saying Ashli Babbitt's shooter 'was never held to account' leave out that the Justice Department investigated Lt. Michael Byrd and declined charges in April 2021. Posts saying the Supreme Court 'tossed' the Carroll verdict are wrong: it only agreed to hear the appeal (BBC). 'Whoopi admitted she hired an illegal alien' goes beyond what she said. The Comey case was dismissed on the statute of limitations, which is not a finding on the leak claim either way. The Epstein Files Act II takes effect at midnight without Trump's signature, so posts saying it dies unsigned are wrong (Reuters).",
+    "links": [
+      {
+        "title": "Federal officers can only be investigated and charged by other federal agencies (DHS).",
+        "site": "Lawfare",
+        "href": "https://www.lawfaremedia.org/article/minnesota-can-prosecute-jonathan-ross-but-it-may-not-be-easy"
+      },
+      {
+        "title": "Ashli Babbitt's shooter was never held to account: DOJ investigated and declined charges in 2021.",
+        "site": "U.S. Department of Justice",
+        "href": "https://justice.gov/usao-dc/pr/department-justice-closes-investigation-death-ashli-babbitt"
+      },
+      {
+        "title": "'80% (or 90%) of Somalis in Minnesota are on welfare.'",
+        "site": "FactCheck.org",
+        "href": "https://www.factcheck.org/2025/12/probing-trumps-verbal-attack-on-somalis/"
+      },
+      {
+        "title": "Somalis have 'completely taken over' Minnesota.",
+        "site": "The Cross Check",
+        "href": "https://thecrosscheck.org/factcheck/2026-11-26-somalis-took-over-minnesota/"
+      },
+      {
+        "title": "Trump must sign Epstein Files Transparency Act II or it dies / he is vetoing it.",
+        "site": "Newsweek",
+        "href": "https://www.newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030"
+      },
+      {
+        "title": "The Supreme Court tossed the Carroll verdict / ruled for Trump.",
+        "site": "BBC News",
+        "href": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
+      }
+    ]
+  },
+  "sourceListIntro": "Every outlet and post linked from a narrative card, plus the fact-checks, in one list.",
+  "sourceList": [
+    {
+      "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+      "site": "Reuters",
+      "date": "Dec 15, 2026",
+      "href": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/"
+    },
+    {
+      "title": "Read the Murder Charges Against the Border Patrol Agent Jesus Ochoa",
+      "site": "The New York Times",
+      "date": "Dec 15, 2026",
+      "href": "https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html"
+    },
+    {
+      "title": "Federal agent Jesus Ochoa charged with murder for killing Alex Pretti",
+      "site": "Minnesota Star Tribune",
+      "date": "Dec 15, 2026",
+      "href": "https://www.startribune.com/pretti-murder-charges/601945185/"
+    },
+    {
+      "title": "Border Patrol agent charged with murder in Alex Pretti killing during Minnesota ICE surge",
+      "site": "MPR News",
+      "date": "Dec 15, 2026",
+      "href": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+    },
+    {
+      "title": "Border Patrol Agent Who Fatally Shot Alex Pretti Charged",
+      "site": "The Daily Wire",
+      "date": "Dec 15, 2026",
+      "href": "https://www.dailywire.com/news/border-patrol-agent-who-fatally-shot-alex-pretti-charged"
+    },
+    {
+      "title": "So You CAN Charge a Federal Immigration Agent with Murder, Then",
+      "site": "Jezebel",
+      "date": "Dec 15, 2026",
+      "href": "https://www.jezebel.com/alex-pretti-shooting-killing-murder-charges-minnesota-ice-border-patrol-agent-jesus-ochoa-second-shooter-justice-department"
+    },
+    {
+      "title": "Minnesota Can Prosecute Jonathan Ross—But It May Not Be Easy",
+      "site": "Lawfare",
+      "href": "https://www.lawfaremedia.org/article/minnesota-can-prosecute-jonathan-ross-but-it-may-not-be-easy"
+    },
+    {
+      "title": "X News: Minnesota prosecutors charge Border Patrol agent Jesus Ochoa with second-degree murder",
+      "site": "X",
+      "date": "Dec 15, 2026",
+      "href": "https://x.com/i/trending/2132913603376279742"
+    },
+    {
+      "title": "DHS calls murder charge against Border Patrol agent 'politically motivated retaliation'; Bovino calls agent 'a hero'",
+      "site": "KTTC",
+      "date": "Dec 16, 2026",
+      "href": "https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/"
+    },
+    {
+      "title": "Border Patrol agent Jesus Ochoa charged with murder in Alex Pretti shooting",
+      "site": "Fox News",
+      "date": "Dec 15, 2026",
+      "href": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+    },
+    {
+      "title": "Gregory Bovino Slams MN Officials Who Charged CBP Agent With Murder in Alex Pretti Shooting",
+      "site": "Townhall",
+      "date": "Dec 16, 2026",
+      "href": "https://townhall.com/news/mattvespa/2026/12/16/gregory-bovino-slams-mn-officials-who-charged-cbp-agent-with-murder-in-alex-pretti-shooting-n2688163"
+    },
+    {
+      "title": "Arrest warrant issued for U.S. border agent charged in Alex Pretti killing",
+      "site": "CNN",
+      "date": "Dec 16, 2026",
+      "href": "https://www.cnn.com/2026/12/16/us/video/pretti-killing-legal-prokupecz-live-ctw-121609aseg1-cnni-us-fast"
+    },
+    {
+      "title": "The Local: What's next in Alex Pretti murder case",
+      "site": "The New York Times",
+      "date": "Dec 16, 2026",
+      "href": "https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html"
+    },
+    {
+      "title": "Meme Compares Rittenhouse and Pretti Self-Defense Cases",
+      "site": "X News",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/i/trending/2133318604812849523"
+    },
+    {
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "site": "BBC News",
+      "date": "Dec 16, 2026",
+      "href": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
+    },
+    {
+      "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+      "site": "The New York Times",
+      "date": "Dec 16, 2026",
+      "href": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+    },
+    {
+      "title": "Supreme Court to review Trump's appeal of $83M verdict for E. Jean Carroll",
+      "site": "CNN",
+      "date": "Dec 16, 2026",
+      "href": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court"
+    },
+    {
+      "title": "Supreme Court to hear Trump appeal of $83.3 million E. Jean Carroll verdict",
+      "site": "Axios",
+      "date": "Dec 16, 2026",
+      "href": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal"
+    },
+    {
+      "title": "SCOTUS to decide if Trump has to pay E. Jean Carroll $83M",
+      "site": "Law&Crime",
+      "date": "Dec 16, 2026",
+      "href": "https://lawandcrime.com/supreme-court/scotus-tees-up-major-case-that-may-save-trump-from-having-to-pay-larger-e-jean-carroll-penalty/"
+    },
+    {
+      "title": "Supreme Court Takes Up Trump E. Jean Carroll Defamation Appeal",
+      "site": "X News",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/i/trending/2133214445698470276"
+    },
+    {
+      "title": "Post: Supreme Court agrees to hear DOJ's appeal in the Carroll case",
+      "site": "X",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/AndrewKolvet/status/2133228678418952311"
+    },
+    {
+      "title": "Trump drifts to sleep repeatedly during G20 meeting",
+      "site": "CNN",
+      "href": "https://www.cnn.com/2026/12/14/politics/video/trump-eyes-closing-g20-vrtc",
+      "date": "Dec 15, 2026"
+    },
+    {
+      "title": "Trump Accused of Falling Asleep Again at G20 Summit",
+      "site": "Newsweek",
+      "href": "https://www.newsweek.com/trump-accused-falling-asleep-again-g20-summit-12825506",
+      "date": "Dec 15, 2026"
+    },
+    {
+      "title": "'Sleepy Don': Trump appears to nod off at the G20 he's hosting at his own golf resort",
+      "site": "PinkNews",
+      "href": "https://www.thepinknews.com/2026/12/14/trump-g20-summit-2026/",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Trump, 80, Struggles to Keep His Eyes Open at G20 Summit",
+      "site": "The Daily Beast",
+      "href": "https://www.thedailybeast.com/trump-80-struggles-to-keep-his-eyes-open-at-g20-summit-at-trump-national-doral-miami-florida",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Caught On Camera: Trump Nods Off At G20 As Erdogan Watches",
+      "site": "NDTV",
+      "href": "https://www.ndtv.com/world-news/caught-on-camera-trump-nods-off-at-g20-as-erdogan-watches-internet-explodes-12465439",
+      "date": "Dec 15, 2026"
+    },
+    {
+      "title": "Satirical Clip Shows Erdoğan Tampering with Trump's Toupee at G20 (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132672699868520667",
+      "date": "Dec 15, 2026"
+    },
+    {
+      "title": "Ted Lieu calls on President Donald Trump to 'stop sleeping' at G20 summit",
+      "site": "The Hill",
+      "date": "Dec 15, 2026",
+      "href": "https://thehill.com/homenews/house/6282640-lieu-criticizes-trump-g20/"
+    },
+    {
+      "title": "'Dozy Don': Trump appears to fall asleep at G20 summit, sparking online mockery",
+      "site": "France 24",
+      "date": "Dec 15, 2026",
+      "href": "https://www.france24.com/en/tv-shows/truth-or-fake/20261215-dozy-don-trump-appears-to-fall-asleep-at-g20-summit-sparking-online-mockery"
+    },
+    {
+      "title": "Clinton Shares AI Cartoon Jabbing Trump's G20 with Putin",
+      "site": "X News",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/i/trending/2133188886398718292"
+    },
+    {
+      "title": "Mace takes parting jabs at Rep. Sarah McBride during farewell speech",
+      "site": "Fox News",
+      "date": "Dec 16, 2026",
+      "href": "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man"
+    },
+    {
+      "title": "Sarah McBride Fires Back at Nancy Mace's Farewell Rant",
+      "site": "The Advocate",
+      "date": "Dec 16, 2026",
+      "href": "https://www.advocate.com/politics/national/sarah-mcbride-nancy-mace-farewell"
+    },
+    {
+      "title": "Nancy Mace Fires Parting Shot At Trans-Identifying Dem",
+      "site": "The Daily Wire",
+      "date": "Dec 16, 2026",
+      "href": "https://www.dailywire.com/news/nancy-mace-fires-parting-shot-at-trans-identifying-dem-tim-mcbride-is-a-man"
+    },
+    {
+      "title": "Nancy Mace Uses Her Farewell Speech to Mock Someone Who Actually Won Their Election",
+      "site": "Jezebel",
+      "date": "Dec 16, 2026",
+      "href": "https://www.jezebel.com/nancy-mace-uses-her-farewell-speech-to-mock-someone-who-actually-won-their-election"
+    },
+    {
+      "title": "Nancy Mace Challenges Sarah McBride in Farewell Speech",
+      "site": "X News",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/i/trending/2133056789101097222"
+    },
+    {
+      "title": "Post: Mace uses farewell speech to go at McBride",
+      "site": "X",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/ThePatriotOasis/status/2133238904681594907"
+    },
+    {
+      "title": "Trump rips into Kaitlan Collins over G20 question: 'You're a corrupt person'",
+      "site": "Newsweek",
+      "date": "Dec 15, 2026",
+      "href": "https://www.newsweek.com/trump-rips-into-kaitlan-collins-over-g20-corruption-question-12829144"
+    },
+    {
+      "title": "Trump Melts Down at Kaitlan Collins in Wild Corruption Rant",
+      "site": "The Daily Beast",
+      "href": "https://www.thedailybeast.com/trump-melts-down-at-kaitlan-collins-in-wild-corruption-rant"
+    },
+    {
+      "title": "Trump tells G20 press conference: 'I'm not a corrupt person'",
+      "site": "The Korea Times",
+      "date": "Dec 16, 2026",
+      "href": "https://www.koreatimes.co.kr/world/20261216/trump-tells-g20-press-conference-im-not-a-corrupt-person"
+    },
+    {
+      "title": "Trump says 'there's no corruption from me' when asked about hosting G20 at his resort",
+      "site": "Yahoo News",
+      "href": "https://ca.news.yahoo.com/trump-says-no-corruption-asked-013912765.html"
+    },
+    {
+      "title": "Department of Justice Closes Investigation into the Death of Ashli Babbitt",
+      "site": "U.S. Department of Justice",
+      "date": "Apr 14, 2021",
+      "href": "https://justice.gov/usao-dc/pr/department-justice-closes-investigation-death-ashli-babbitt"
+    },
+    {
+      "title": "Border Patrol agent charged with murdering Alex Pretti",
+      "site": "Sahan Journal",
+      "href": "https://sahanjournal.com/public-safety/border-patrol-agent-charged-murder-jesus-ochoa-alex-pretti/"
+    },
+    {
+      "title": "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine",
+      "site": "CNN",
+      "date": "Dec 15, 2026",
+      "href": "https://www.cnn.com/2026/12/15/politics/jared-kushner-steve-witkoff-russia-ukraine"
+    },
+    {
+      "title": "Kushner, Witkoff decline to say if Russia illegally invaded Ukraine",
+      "site": "CBS News",
+      "date": "Dec 15, 2026",
+      "href": "https://www.cbsnews.com/news/kushner-witkoff-russia-ukraine-illegal-invasion/"
+    },
+    {
+      "title": "Trump's envoys stumble as CNN reporter corners them over Russia's war in Ukraine",
+      "site": "Raw Story",
+      "date": "Dec 15, 2026",
+      "href": "https://www.rawstory.com/cnn-russia-ukraine/"
+    },
+    {
+      "title": "Witkoff and Kushner refuse to say Russia's invasion of Ukraine is illegal",
+      "site": "The Independent",
+      "date": "Dec 16, 2026",
+      "href": "https://www.independent.co.uk/news/world/europe/witkoff-kushner-russia-ukraine-b3103756.html"
+    },
+    {
+      "title": "Donald Trump envoys Steve Witkoff, Jared Kushner refuse to say Russia invaded Ukraine",
+      "site": "The Jerusalem Post",
+      "href": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918348"
+    },
+    {
+      "title": "U.S. Envoys Decline to Call War in Ukraine an Invasion",
+      "site": "The Wall Street Journal",
+      "href": "https://www.wsj.com/world/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226"
+    },
+    {
+      "title": "Trump Says Putin Seeks Ukraine Peace Deal, Zelenskyy Does Not",
+      "site": "X News",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/i/trending/2133161431889797428"
+    },
+    {
+      "title": "Whoopi Goldberg Says Legal Employee \"Disappeared\" After Deportation",
+      "site": "Deadline",
+      "date": "Dec 15, 2026",
+      "href": "https://deadline.com/2026/12/whoopi-goldberg-employee-disappeared-ice-1237250689/"
+    },
+    {
+      "title": "The View: Whoopi Reveals One of Her Employees 'Was Disappeared' by ICE",
+      "site": "TheWrap",
+      "date": "Dec 15, 2026",
+      "href": "https://www.thewrap.com/creative-content/tv-shows/whoopi-goldberg-employee-disappeared-by-ice/"
+    },
+    {
+      "title": "Whoopi Goldberg Reveals Her Employee Was 'Disappeared' by ICE",
+      "site": "TV Insider",
+      "date": "Dec 15, 2026",
+      "href": "https://www.tvinsider.com/1326460/the-view-whoopi-goldberg-employee-detained-ice/"
+    },
+    {
+      "title": "Whoopi Goldberg Admits Employee Was Deported, Addresses Immigration Controversy",
+      "site": "NewsBusters",
+      "date": "Dec 15, 2026",
+      "href": "https://newsbusters.org/blogs/nb/siena-do/2026/12/15/did-whoopi-hire-illegal-immigrant-admits-employee-was-deported"
+    },
+    {
+      "title": "Whoopi Goldberg says on 'The View' she knew a worker disappeared by ICE",
+      "site": "Fox News",
+      "date": "Dec 15, 2026",
+      "href": "https://www.foxnews.com/media/whoopi-goldberg-admits-hiring-immigrant-worker-claims-he-disappeared-trump-admin"
+    },
+    {
+      "title": "DHS Terminates Temporary Protected Status for Sudan",
+      "site": "U.S. Department of Homeland Security",
+      "date": "Dec 16, 2026",
+      "href": "https://www.dhs.gov/news/2026/12/16/dhs-terminates-temporary-protected-status-sudan"
+    },
+    {
+      "title": "DHS Terminates Temporary Protected Status for Sudan",
+      "site": "USCIS",
+      "date": "Dec 16, 2026",
+      "href": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan"
+    },
+    {
+      "title": "US terminating deportation protections for Sudanese migrants",
+      "site": "Reuters",
+      "date": "Dec 16, 2026",
+      "href": "https://www.reuters.com/world/us-ends-temporary-protected-status-sudanese-migrants-2026-12-16/"
+    },
+    {
+      "title": "DHS ends Sudan temporary protected status after 29 years, 60-day delay",
+      "site": "Fox News",
+      "date": "Dec 16, 2026",
+      "href": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years"
+    },
+    {
+      "title": "Trump Administration Ends TPS for Sudanese Nationals After 29 Years",
+      "site": "X News",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/i/trending/2133246089356878263"
+    },
+    {
+      "title": "Post: DHS terminating TPS for Sudanese nationals",
+      "site": "X",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/BillMelugin_/status/2133234830502510918"
+    },
+    {
+      "title": "Adam Schiff Kills Jim Banks' Dalilah's Law and Keeps Illegal Truckers Rolling",
+      "site": "Townhall",
+      "date": "Dec 16, 2026",
+      "href": "https://townhall.com/news/jeff-charles/2026/12/16/adam-schiff-kills-jim-banks-dalilahs-law-and-keeps-illegal-truckers-rolling-n2688197"
+    },
+    {
+      "title": "Schiff Blocks Dalilah's Law Aimed at Removing Illegal Alien CDL Holders from California Roads",
+      "site": "California Globe",
+      "date": "Dec 16, 2026",
+      "href": "https://californiaglobe.com/fr/schiff-blocks-dalilahs-law-aimed-at-removing-illegal-alien-cdl-holders-from-california-roads/"
+    },
+    {
+      "title": "Dalilah's Law Is Moving Through Congress: what is actually in it",
+      "site": "FreightWaves",
+      "href": "https://www.freightwaves.com/news/dalilahs-law-is-moving-through-congress-here-is-everything-that-is-actually-in-it-everything-that-was-promised-but-is-not-and-the-parts-nobody-is-talking-about"
+    },
+    {
+      "title": "Senator Banks Introduces the Dalilah Law to Get Illegal Truckers Off America's Roads",
+      "site": "Office of Sen. Jim Banks",
+      "href": "https://www.banks.senate.gov/news/press-releases/senator-banks-introduces-the-dalilah-law-to-get-illegal-truckers-off-americas-roads/"
+    },
+    {
+      "title": "Senate Democrats Block Bill to Bar Illegal Immigrants from Truck Licenses",
+      "site": "X News",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/i/trending/2133285251762036888"
+    },
+    {
+      "title": "Post: Senate Democrats blocked Sen. Banks' CDL bill",
+      "site": "X",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/BillMelugin_/status/2133273204181639586"
+    },
+    {
+      "title": "Trump Administration Halts Disaster Aid to Minnesota",
+      "site": "The New York Times",
+      "href": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Trump administration cuts off disaster aid to Minnesota",
+      "site": "CNN",
+      "href": "https://www.cnn.com/2026/12/14/politics/trump-administration-halts-disaster-aid-minnesota",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Walz denounces the withholding of disaster funds to Minnesota",
+      "site": "Star Tribune",
+      "href": "https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587",
+      "date": "Dec 15, 2026"
+    },
+    {
+      "title": "FEMA Halts Disaster Aid to Minnesota Amid Fraud Probe (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132656955453772163",
+      "date": "Dec 15, 2026"
+    },
+    {
+      "title": "Federal Emergency Management Agency halts disaster aid to Minnesota",
+      "site": "MPR News",
+      "date": "Dec 15, 2026",
+      "href": "https://www.mprnews.org/story/2026/12/15/federal-emergency-management-agency-halts-disaster-aid-to-minnesota"
+    },
+    {
+      "title": "Tim Walz Slams Trump Admin Over Reports Minnesota Disaster Aid Halted",
+      "site": "Newsweek",
+      "date": "Dec 15, 2026",
+      "href": "https://www.newsweek.com/tim-walz-slams-trump-admin-over-reports-minnesota-disaster-aid-halted-12826662"
+    },
+    {
+      "title": "More questions than answers as FEMA freezes funds to Minnesota",
+      "site": "KSTP",
+      "href": "https://kstp.com/kstp-news/top-news/more-questions-than-answers-as-fema-freezes-funds-to-minnesota/"
+    },
+    {
+      "title": "Epstein Files Update: Everything Trump Has Said as Signature Deadline Looms",
+      "site": "Newsweek",
+      "href": "https://www.newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030"
+    },
+    {
+      "title": "Trump won't say whether he will sign or veto second Epstein files bill",
+      "site": "USA Today",
+      "href": "https://www.usatoday.com/story/news/politics/2026/12/04/epstein-files-bill-trump/93085147007/",
+      "date": "Dec 4, 2026"
+    },
+    {
+      "title": "Trump faces December 16 deadline on Epstein files bill",
+      "site": "Periskopi",
+      "href": "https://periskopi.com/en/2026/12/trump-faces-december-16-deadline-epstein-files-bill-1419fd"
+    },
+    {
+      "title": "Trump Delays Signing Bipartisan Epstein Files Transparency Act II (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2131151156625678645",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Trump Delays Signing Epstein Files Transparency Act II Amid Clock Ticking (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132147128789283208",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Greene suggests Trump is withholding signature on Epstein bill to protect 'friends'",
+      "site": "The Hill",
+      "href": "https://thehill.com/homenews/house/6277703-greene-claims-trump-protecting-friends/",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Trump Brushes Off Signing New Epstein Files Bill: 'Time Wasted'",
+      "site": "Rolling Stone",
+      "href": "https://www.rollingstone.com/politics/politics-news/trump-brushes-off-signing-epstein-transparency-act-1235673408/",
+      "date": "Dec 10, 2026"
+    },
+    {
+      "title": "Trump Has Not Signed Epstein Files Transparency Act II as Dec. 16 Veto Window Nears",
+      "site": "Wisevoter",
+      "href": "https://wisevoter.com/world/us/2026/12/14/trump-epstein-files-transparency-act-unsigned",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "H.R.185 — Epstein Files Transparency Act II",
+      "site": "Congress.gov",
+      "href": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+    },
+    {
+      "title": "@DemWomenCaucus: 'Listen to the people for once, Trump. Sign the bill…'",
+      "site": "X",
+      "href": "https://x.com/DemWomenCaucus/status/2132151061494534158",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@MiDiamondDave: 'If he does nothing, it becomes law anyway. So why not sign it and own the win?'",
+      "site": "X",
+      "href": "https://x.com/MiDiamondDave/status/2132183940978909270",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@aintscarylarry: 'flees to Mar-a-Lago for 23 DAYS without signing…' (accusation)",
+      "site": "X",
+      "href": "https://x.com/aintscarylarry/status/2132169547361005896",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@ROOZVA: 'Trump has until December 16 to sign or veto it.'",
+      "site": "X",
+      "href": "https://x.com/ROOZVA/status/2132499483800076363",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@ArtCandee on the Epstein Files Transparency Act II 10-day clock",
+      "site": "X",
+      "href": "https://x.com/ArtCandee/status/2132460336792183118",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Trump says he is looking at Epstein files enforcement bill",
+      "site": "Reuters",
+      "date": "Dec 10, 2026",
+      "href": "https://www.reuters.com/world/us/trump-says-he-is-looking-epstein-files-enforcement-bill-2026-12-10/"
+    },
+    {
+      "title": "Today marks final chance for Trump to sign or veto Epstein files bill",
+      "site": "USA Today",
+      "date": "Dec 16, 2026",
+      "href": "https://www.usatoday.com/story/news/politics/2026/12/16/donald-trump-epstein-files-transparency-act-ii-deadline/93242978007/"
+    },
+    {
+      "title": "Epstein files legislation will pass without Trump's signature: Massie",
+      "site": "NewsNation",
+      "date": "Dec 15, 2026",
+      "href": "https://www.newsnationnow.com/us-news/epstein-files-bill-pass-without-trump-massie/"
+    },
+    {
+      "title": "Law requiring release of Epstein files takes effect at midnight without Trump action",
+      "site": "Reuters",
+      "date": "Dec 16, 2026",
+      "href": "https://www.reuters.com/legal/government/new-epstein-files-law-set-take-effect-midnight-without-trump-action-2026-12-16/"
+    },
+    {
+      "title": "New Epstein files bill will become law if Trump doesn't act by midnight, Massie says",
+      "site": "CNN",
+      "date": "Dec 16, 2026",
+      "href": "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump"
+    },
+    {
+      "title": "Epstein Files Transparency Act II Set to Become Law Without Trump's Signature",
+      "site": "X News",
+      "date": "Dec 16, 2026",
+      "href": "https://x.com/i/trending/2132863955060355338"
+    },
+    {
+      "title": "Russ Vought vows 'major actions' in Minnesota",
+      "site": "Newsweek",
+      "href": "https://www.newsweek.com/russ-vought-vows-minnesota-crackdown-major-actions-will-be-announced-12820554",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "OMB Director Russ Vought Teases Big Crackdown on Minnesota Fraud and Waste: 'Major Actions Coming!'",
+      "site": "WLT Report",
+      "href": "https://wltreport.com/2026/12/12/omb-director-russ-vought-teases-big-crackdown-on-minnesota-fraud-and-waste-major-actions-coming/",
+      "date": "Dec 12, 2026"
+    },
+    {
+      "title": "Trump administration announces expanded 'War on Fraud' initiative in Minnesota following raids, new federal charges",
+      "site": "WDAY Radio",
+      "href": "https://www.wdayradionow.com/news/regional-news/trump-administration-announces-expanded-war-on-fraud-initiative-in-minnesota-following-raids-new-federal-charges/"
+    },
+    {
+      "title": "Probing Trump's Verbal Attack on Somalis",
+      "site": "FactCheck.org",
+      "href": "https://www.factcheck.org/2025/12/probing-trumps-verbal-attack-on-somalis/",
+      "date": "Dec 9, 2025"
+    },
+    {
+      "title": "Trump's claim that Somalis 'took over' Minnesota is false; they are 1.9% of residents",
+      "site": "The Cross Check",
+      "href": "https://thecrosscheck.org/factcheck/2026-11-26-somalis-took-over-minnesota/",
+      "date": "Nov 26, 2026"
+    },
+    {
+      "title": "Somali Immigrants in Minnesota (CIS report)",
+      "site": "Center for Immigration Studies",
+      "href": "https://cis.org/Report/Somali-Immigrants-Minnesota"
+    },
+    {
+      "title": "Somali Student's Speech Sparks Immigration Debate in Minnesota (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132006998069711144",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@KatieMiller: '90% of Somalis in Minnesota are on government welfare.'",
+      "site": "X",
+      "href": "https://x.com/KatieMiller/status/2132109984662245493",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@LawTimesDaily: 'Some inconvenient facts, Katie: 95% are American citizens…'",
+      "site": "X",
+      "href": "https://x.com/LawTimesDaily/status/2132268228940341503",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@grok: CIS 81% and state demographer 84% figures; 'cash assistance alone is far lower'",
+      "site": "X",
+      "href": "https://x.com/grok/status/2132129571713544655",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Trump Signs Trade Deal With Vietnam After Trump Tower Approved In Hanoi",
+      "site": "Forbes",
+      "href": "https://www.forbes.com/sites/zacharyfolk/2026/12/14/trump-signs-trade-deal-with-vietnam-after-trump-tower-approved-in-hanoi/",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower",
+      "site": "Time",
+      "href": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/",
+      "date": "Dec 15, 2026"
+    },
+    {
+      "title": "Trump's Communist Trade Deal Comes With 2 New Towers and a Golf Resort",
+      "site": "Newsweek",
+      "href": "https://www.newsweek.com/trumps-communist-trade-deal-comes-with-2-new-towers-and-a-golf-resort-12823672"
+    },
+    {
+      "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+      "site": "The New York Times",
+      "href": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+      "date": "Dec 7, 2026"
+    },
+    {
+      "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade pact",
+      "site": "Reuters",
+      "href": "https://www.reuters.com/business/aerospace-defense/vietnam-announces-boeing-deals-approval-trump-tower-ahead-us-trade-agreement-2026-12-14/",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Vietnam Confirms Approval Of $920 Million Trump Tower Ahead Of U.S. Trade Deal Signing",
+      "site": "Forbes",
+      "href": "https://www.forbes.com/sites/siladityaray/2026/12/14/vietnam-confirms-approval-of-920-million-trump-tower-ahead-of-us-trade-deal-signing/",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "86-story Trump Tower project receives investment approval in Hanoi",
+      "site": "Tuoi Tre News",
+      "href": "https://news.tuoitre.vn/86-story-trump-tower-project-receives-investment-approval-in-hanoi-103261214110930969.htm",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Trump to sign Vietnam trade deal days after $919M Trump Tower unveiled in Hanoi",
+      "site": "New York Post",
+      "href": "https://nypost.com/2026/12/12/world-news/trump-to-sign-vietnam-trade-deal-at-miami-g20-summit-after-trump-tower-announcement/",
+      "date": "Dec 12, 2026"
+    },
+    {
+      "title": "Trump Set to Sign Vietnam Trade Deal at G20 in Miami (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132164941184446556",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@WUTangKids: 'prob just a coincidence… definitely nothing shady happening here'",
+      "site": "X",
+      "href": "https://x.com/WUTangKids/status/2132116595694883098",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "@highbrow_nobrow: 'Trump to Sign Vietnam Trade Deal Days After Hanoi Fast-Tracks $919M Trump Tower'",
+      "site": "X",
+      "href": "https://x.com/highbrow_nobrow/status/2132136626163753432",
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "US, Vietnam sign trade deal that ends nearly all tariffs on US goods",
+      "site": "The Boston Globe",
+      "href": "https://www.bostonglobe.com/2026/12/14/world/vietnam-trade-deal-trump-g20/",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@ag_hodl: '5 days ago, Vietnam fast-tracked approval for a $1B Trump tower… today, trump announces no tariffs'",
+      "site": "X",
+      "href": "https://x.com/ag_hodl/status/2132585217386811824",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Federal charges accusing James Comey of leaking to media are dismissed",
+      "site": "The Washington Post",
+      "href": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Judge tosses charges against James Comey over alleged classified info leak",
+      "site": "Politico",
+      "href": "https://www.politico.com/news/2026/12/14/james-comey-classified-information-case-charges-ruling",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+      "site": "ABC News",
+      "href": "https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Judge dismisses DOJ's latest attempt to charge James Comey",
+      "site": "CBS News",
+      "href": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
+      "site": "The New York Times",
+      "href": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Judge throws out charges accusing former FBI Director James Comey of leaking sensitive information",
+      "site": "CNN",
+      "href": "https://www.cnn.com/2026/12/14/politics/judge-throws-out-doj-charge-against-james-comey",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Court Dismisses Classified Document Case Against James Comey",
+      "site": "Reason (Volokh Conspiracy)",
+      "href": "https://reason.com/volokh/2026/12/14/court-dismisses-classified-document-case-against-james-comey/",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "Judge Trevor McFadden dismisses criminal case against James Comey (X News summary)",
+      "site": "X News",
+      "href": "https://x.com/i/trending/2132582010594173383",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@kyledcheney: 'BREAKING: Judge McFadden has dismissed the last-minute charges against James COMEY…'",
+      "site": "X",
+      "href": "https://x.com/kyledcheney/status/2132573353689145840",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "title": "@RPublic2: 'There is zero accountability…'",
+      "site": "X",
+      "href": "https://x.com/RPublic2/status/2132587786733756927",
+      "date": "Dec 14, 2026"
+    }
+  ],
+  "narratives": [
+    {
+      "id": "pretti-ochoa-murder-charge",
+      "title": "'A rogue prosecutor is charging an ICE agent' — DHS calls the Pretti murder charge 'retaliation' and Bovino calls the agent 'a hero'",
+      "side": "Right",
+      "momentum": 100,
+      "volumeIndex": 100,
+      "accelIndex": 100,
+      "coverageIndex": 100,
+      "posts24h": 67009,
+      "posts7d": 97141,
+      "priorDailyAvg": 5022,
+      "accel": 13.34,
+      "outlets": 11,
+      "trendingUS": true,
+      "query": "(Ochoa OR Pretti) (charged OR charges OR charge OR murder OR Moriarty OR \"Supremacy Clause\" OR immunity) lang:en",
+      "sentiment": "Polarized; the left celebrates the first charge, the Right calls it a political prosecution that the Supremacy Clause will kill",
+      "sentimentNote": "Relevancy samples of original posts from 7 AM to about 5 PM ET Tuesday, plus a narrower sample on 'Supremacy Clause', 'immunity', 'lawfare' and 'rogue'. Right-leaning posts call it 'political prosecution' and 'lawfare against ICE' and predict removal to federal court and immunity; left-leaning posts say 'finally, charges.' Many replies are Grok answering legal questions. This is a read of those samples, not a poll. Carried from the previous read; not re-sampled this morning.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 67,009 posts in the 24 hours to 5 PM ET Wednesday on this query, 13.34× its usual pace of about 5,022 a day, vs 77,781 in this morning's window (to 7 AM ET Wednesday); 19,311 of them came in the last ten hours (7 AM to 5 PM ET). 'Pretti' was still on the U.S. trends list at about 5:08 PM ET (134,786 posts). This afternoon a meme comparing the Kyle Rittenhouse and Pretti self-defense cases spread (X News), and 'Rittenhouse' trended (5,273 posts). CNN reports an arrest warrant has been issued for Ochoa, and The New York Times has an explainer on what comes next in the case. Background: Overnight the Right's response hardened: DHS called the charge 'politically motivated retaliation' and said federal officers 'can only be investigated and charged by other Federal agencies,' and retired Border Patrol commander Gregory Bovino called Ochoa 'a hero' and urged charging Minneapolis Mayor Jacob Frey (KTTC). X News reports Hennepin County Attorney Mary Moriarty walked off a press-conference stage when a reporter read Bovino's post. 'Pretti' (119,230 posts), 'Ochoa' (51,208), 'Bovino' (13,295) and 'Mary Moriarty' (9,548) were all on the U.S. trends list at about 7:15 AM ET. A judge set $1 million bail and issued an arrest warrant (Fox News). Background: On Tuesday, Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the Jan. 24 shooting of Alex Pretti, a Minneapolis VA ICU nurse, during the federal immigration surge in Minnesota (Reuters, Star Tribune, MPR News; the complaint is posted by The New York Times). X News reports a nationwide warrant because his whereabouts are unknown. 'Alex Pretti' (39,227 posts) and 'Jesus Ochoa' (12,060) were both on the U.S. trends list at about 5:15 PM ET, along with 'Mary Moriarty', 'Hennepin County', 'Border Patrol' and 'Supremacy Clause'. The broad query hit 30,131 posts in 24 hours, the biggest in the set. The Right's frame: a progressive county attorney is prosecuting a federal officer for doing his job, and the case will be moved to federal court and thrown out under Supremacy Clause immunity.",
+      "talkingPoints": [
+        "A rogue, Soros-backed prosecutor is putting a federal officer on trial for enforcing the law.",
+        "This is lawfare against ICE: Minnesota can't stop deportations, so it charges the agents.",
+        "The Supremacy Clause protects federal officers; the case will go to federal court and die there.",
+        "Pretti 'assaulted federal agents while carrying a gun', so the agent should walk.",
+        "'Only federal agencies can charge a federal officer' (DHS's line, which overstates the law).",
+        "'Charge Mayor Frey for inciting this' (Bovino)."
+      ],
+      "amplifiers": "Conservative legal and news accounts framing it as 'political prosecution' and 'lawfare' (for example a law-firm account calling it a Supremacy Clause test, and the Bubblebathgirl account), plus pro-ICE reply guys predicting immunity; The Daily Wire covered the charge.",
+      "whyItWorks": "It flips a murder charge into a story about a 'rogue' Democratic prosecutor, which supporters already distrust after the Minnesota fraud and Somali storylines. 'Supremacy Clause' sounds like a settled legal trump card, so it gives followers certainty that the case will collapse without anyone having to defend the shooting itself.",
+      "audience": "Pro-enforcement Republicans, law-enforcement supporters, and people already following the Minnesota fraud and FEMA stories.",
+      "counter": "Supremacy Clause immunity isn't automatic: it covers a federal officer only if what he did was authorized and necessary, and a court decides that on the evidence (Lawfare). The complaint cites video and statements that Pretti was disarmed and restrained when shots were fired. Let the court weigh it instead of declaring the result in advance.",
+      "factChecks": [
+        {
+          "claim": "Federal officers acting in their official duties can only be investigated and charged by other federal agencies (DHS).",
+          "rating": "False as stated",
+          "detail": "States can and do charge federal officers; the officer can then move the case to federal court and claim Supremacy Clause immunity, which applies only if a judge finds his actions were authorized by federal law and necessary and proper. Whether Ochoa qualifies is unresolved.",
+          "href": "https://www.lawfaremedia.org/article/minnesota-can-prosecute-jonathan-ross-but-it-may-not-be-easy",
+          "outlet": "Lawfare"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 2
+        },
+        {
+          "label": "Dec 10",
+          "value": 26
+        },
+        {
+          "label": "Dec 11",
+          "value": 29
+        },
+        {
+          "label": "Dec 12",
+          "value": 24
+        },
+        {
+          "label": "Dec 13",
+          "value": 17
+        },
+        {
+          "label": "Dec 14",
+          "value": 24
+        },
+        {
+          "label": "Dec 15",
+          "value": 47071
+        },
+        {
+          "label": "Dec 16*",
+          "value": 49948
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 9861
+        },
+        {
+          "label": "6 PM",
+          "value": 7200
+        },
+        {
+          "label": "7 PM",
+          "value": 6549
+        },
+        {
+          "label": "8 PM",
+          "value": 4920
+        },
+        {
+          "label": "9 PM",
+          "value": 3712
+        },
+        {
+          "label": "10 PM",
+          "value": 3008
+        },
+        {
+          "label": "11 PM",
+          "value": 2854
+        },
+        {
+          "label": "12 AM",
+          "value": 1948
+        },
+        {
+          "label": "1 AM",
+          "value": 1572
+        },
+        {
+          "label": "2 AM",
+          "value": 1221
+        },
+        {
+          "label": "3 AM",
+          "value": 1123
+        },
+        {
+          "label": "4 AM",
+          "value": 1095
+        },
+        {
+          "label": "5 AM",
+          "value": 1225
+        },
+        {
+          "label": "6 AM",
+          "value": 1410
+        },
+        {
+          "label": "7 AM",
+          "value": 1771
+        },
+        {
+          "label": "8 AM",
+          "value": 2050
+        },
+        {
+          "label": "9 AM",
+          "value": 2175
+        },
+        {
+          "label": "10 AM",
+          "value": 2293
+        },
+        {
+          "label": "11 AM",
+          "value": 2327
+        },
+        {
+          "label": "12 PM",
+          "value": 2227
+        },
+        {
+          "label": "1 PM",
+          "value": 1981
+        },
+        {
+          "label": "2 PM",
+          "value": 1691
+        },
+        {
+          "label": "3 PM",
+          "value": 1512
+        },
+        {
+          "label": "4 PM",
+          "value": 1284
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 5 PM Tuesday (9,861 posts).",
+      "sources": [
+        {
+          "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+          "site": "Reuters",
+          "date": "Dec 15, 2026",
+          "href": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/"
+        },
+        {
+          "title": "Read the Murder Charges Against the Border Patrol Agent Jesus Ochoa",
+          "site": "The New York Times",
+          "date": "Dec 15, 2026",
+          "href": "https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html"
+        },
+        {
+          "title": "Federal agent Jesus Ochoa charged with murder for killing Alex Pretti",
+          "site": "Minnesota Star Tribune",
+          "date": "Dec 15, 2026",
+          "href": "https://www.startribune.com/pretti-murder-charges/601945185/"
+        },
+        {
+          "title": "Border Patrol agent charged with murder in Alex Pretti killing during Minnesota ICE surge",
+          "site": "MPR News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+        },
+        {
+          "title": "Border Patrol Agent Who Fatally Shot Alex Pretti Charged",
+          "site": "The Daily Wire",
+          "date": "Dec 15, 2026",
+          "href": "https://www.dailywire.com/news/border-patrol-agent-who-fatally-shot-alex-pretti-charged"
+        },
+        {
+          "title": "So You CAN Charge a Federal Immigration Agent with Murder, Then",
+          "site": "Jezebel",
+          "date": "Dec 15, 2026",
+          "href": "https://www.jezebel.com/alex-pretti-shooting-killing-murder-charges-minnesota-ice-border-patrol-agent-jesus-ochoa-second-shooter-justice-department"
+        },
+        {
+          "title": "Minnesota Can Prosecute Jonathan Ross—But It May Not Be Easy",
+          "site": "Lawfare",
+          "href": "https://www.lawfaremedia.org/article/minnesota-can-prosecute-jonathan-ross-but-it-may-not-be-easy"
+        },
+        {
+          "title": "X News: Minnesota prosecutors charge Border Patrol agent Jesus Ochoa with second-degree murder",
+          "site": "X",
+          "date": "Dec 15, 2026",
+          "href": "https://x.com/i/trending/2132913603376279742"
+        },
+        {
+          "title": "DHS calls murder charge against Border Patrol agent 'politically motivated retaliation'; Bovino calls agent 'a hero'",
+          "site": "KTTC",
+          "date": "Dec 16, 2026",
+          "href": "https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/"
+        },
+        {
+          "title": "Border Patrol agent Jesus Ochoa charged with murder in Alex Pretti shooting",
+          "site": "Fox News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+        },
+        {
+          "title": "Gregory Bovino Slams MN Officials Who Charged CBP Agent With Murder in Alex Pretti Shooting",
+          "site": "Townhall",
+          "date": "Dec 16, 2026",
+          "href": "https://townhall.com/news/mattvespa/2026/12/16/gregory-bovino-slams-mn-officials-who-charged-cbp-agent-with-murder-in-alex-pretti-shooting-n2688163"
+        },
+        {
+          "title": "Arrest warrant issued for U.S. border agent charged in Alex Pretti killing",
+          "site": "CNN",
+          "date": "Dec 16, 2026",
+          "href": "https://www.cnn.com/2026/12/16/us/video/pretti-killing-legal-prokupecz-live-ctw-121609aseg1-cnni-us-fast"
+        },
+        {
+          "title": "The Local: What's next in Alex Pretti murder case",
+          "site": "The New York Times",
+          "date": "Dec 16, 2026",
+          "href": "https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html"
+        },
+        {
+          "title": "Meme Compares Rittenhouse and Pretti Self-Defense Cases",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133318604812849523"
+        }
+      ],
+      "defaultOpen": true
+    },
+    {
+      "id": "carroll-scotus-appeal",
+      "title": "'SCOTUS is going to wipe out the Carroll verdict'",
+      "side": "Right",
+      "volumeIndex": 82.8,
+      "accelIndex": 100,
+      "coverageIndex": 80,
+      "momentum": 87,
+      "posts24h": 9931,
+      "posts7d": 9995,
+      "priorDailyAvg": 10.7,
+      "accel": 928.13,
+      "outlets": 5,
+      "trendingUS": true,
+      "query": "(\"Jean Carroll\" OR \"E. Jean\") (\"Supreme Court\" OR SCOTUS OR appeal OR \"Westfall Act\") lang:en",
+      "sentiment": "Triumphant",
+      "sentimentNote": "From a relevancy-sorted sample of original posts since 7 AM ET Wednesday: mostly breaking-news posts, with pro-Trump accounts (for example Andrew Kolvet, about 1,300 likes) framing it as the first step to the verdict being dismissed; a few call Carroll names. Little visible Democratic pushback in the sample.",
+      "summary": "New this evening (Dec 16, 5 PM ET): 9,931 posts in the 24 hours to 5 PM ET Wednesday on this query, 928.13× its usual pace of about 10.7 a day; 9,913 of them came in the last ten hours (7 AM to 5 PM ET). The Supreme Court agreed Wednesday to hear the Justice Department's appeal of E. Jean Carroll's $83.3 million defamation verdict against Trump. The question is whether the Westfall Act lets the government substitute itself as defendant for Trump's 2019 statements as president, which could knock out that verdict (BBC, The New York Times, CNN, Axios). 'Jean Carroll' was on the U.S. trends list at about 5:08 PM ET (10,300 posts). Context the posts skip: the court only agreed to hear the case; nothing has been thrown out, and the separate 2023 sexual-abuse verdict is not part of this appeal (BBC).",
+      "talkingPoints": [
+        "The Supreme Court is about to toss the Carroll 'hoax' verdict.",
+        "Trump was acting as president when he spoke, so the government, not Trump, is the defendant (Westfall Act).",
+        "Lawfare against Trump is collapsing one case at a time (Comey, now Carroll).",
+        "Carroll will never see the $83 million."
+      ],
+      "amplifiers": "Pro-Trump media and influencer accounts (Andrew Kolvet, NewsSlingshot, LuckyStrikeRpt) and court-watcher accounts posting it as breaking news.",
+      "whyItWorks": "A cert grant sounds like a win, and 'the Supreme Court agrees with Trump' is easy to share before anyone reads that the court only took the case. It slots into the same week as the Comey dismissal, so it feeds a 'the cases against him are falling apart' story.",
+      "audience": "Trump supporters, people who followed the Carroll trials, and legal-news followers.",
+      "counter": "The court agreed to hear an argument, it didn't rule. The question is narrow: whether a president's personal insults about a woman he was found liable for sexually abusing count as part of his job. The 2023 verdict that he sexually abused her stands and isn't before the court.",
+      "factChecks": [
+        {
+          "claim": "The Supreme Court tossed or ruled for Trump on the Carroll verdict.",
+          "rating": "Misleading",
+          "detail": "On Dec. 16 the court only agreed to hear the Justice Department's Westfall Act appeal of the $83.3 million judgment; it has not ruled, and the verdict stands for now.",
+          "href": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+          "outlet": "BBC News"
+        }
+      ],
+      "sources": [
+        {
+          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "site": "BBC News",
+          "date": "Dec 16, 2026",
+          "href": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
+        },
+        {
+          "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+          "site": "The New York Times",
+          "date": "Dec 16, 2026",
+          "href": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+        },
+        {
+          "title": "Supreme Court to review Trump's appeal of $83M verdict for E. Jean Carroll",
+          "site": "CNN",
+          "date": "Dec 16, 2026",
+          "href": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court"
+        },
+        {
+          "title": "Supreme Court to hear Trump appeal of $83.3 million E. Jean Carroll verdict",
+          "site": "Axios",
+          "date": "Dec 16, 2026",
+          "href": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal"
+        },
+        {
+          "title": "SCOTUS to decide if Trump has to pay E. Jean Carroll $83M",
+          "site": "Law&Crime",
+          "date": "Dec 16, 2026",
+          "href": "https://lawandcrime.com/supreme-court/scotus-tees-up-major-case-that-may-save-trump-from-having-to-pay-larger-e-jean-carroll-penalty/"
+        },
+        {
+          "title": "Supreme Court Takes Up Trump E. Jean Carroll Defamation Appeal",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133214445698470276"
+        },
+        {
+          "title": "Post: Supreme Court agrees to hear DOJ's appeal in the Carroll case",
+          "site": "X",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/AndrewKolvet/status/2133228678418952311"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 2
+        },
+        {
+          "label": "Dec 10",
+          "value": 24
+        },
+        {
+          "label": "Dec 11",
+          "value": 11
+        },
+        {
+          "label": "Dec 12",
+          "value": 3
+        },
+        {
+          "label": "Dec 13",
+          "value": 6
+        },
+        {
+          "label": "Dec 14",
+          "value": 6
+        },
+        {
+          "label": "Dec 15",
+          "value": 15
+        },
+        {
+          "label": "Dec 16*",
+          "value": 9928
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 1
+        },
+        {
+          "label": "6 PM",
+          "value": 2
+        },
+        {
+          "label": "7 PM",
+          "value": 2
+        },
+        {
+          "label": "8 PM",
+          "value": 2
+        },
+        {
+          "label": "9 PM",
+          "value": 2
+        },
+        {
+          "label": "10 PM",
+          "value": 1
+        },
+        {
+          "label": "11 PM",
+          "value": 1
+        },
+        {
+          "label": "12 AM",
+          "value": 1
+        },
+        {
+          "label": "1 AM",
+          "value": 1
+        },
+        {
+          "label": "2 AM",
+          "value": 4
+        },
+        {
+          "label": "3 AM",
+          "value": 0
+        },
+        {
+          "label": "4 AM",
+          "value": 1
+        },
+        {
+          "label": "5 AM",
+          "value": 0
+        },
+        {
+          "label": "6 AM",
+          "value": 0
+        },
+        {
+          "label": "7 AM",
+          "value": 1
+        },
+        {
+          "label": "8 AM",
+          "value": 0
+        },
+        {
+          "label": "9 AM",
+          "value": 421
+        },
+        {
+          "label": "10 AM",
+          "value": 1739
+        },
+        {
+          "label": "11 AM",
+          "value": 1822
+        },
+        {
+          "label": "12 PM",
+          "value": 1616
+        },
+        {
+          "label": "1 PM",
+          "value": 1314
+        },
+        {
+          "label": "2 PM",
+          "value": 1102
+        },
+        {
+          "label": "3 PM",
+          "value": 989
+        },
+        {
+          "label": "4 PM",
+          "value": 909
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 11 AM Wednesday (1,822 posts)."
+    },
+    {
+      "id": "trump-asleep-g20",
+      "title": "'Sleepy Don' — the G20 nodding-off clips keep circulating as the summit closes",
+      "side": "Far Left",
+      "momentum": 86,
+      "volumeIndex": 84,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "posts24h": 11262,
+      "posts7d": 24942,
+      "priorDailyAvg": 2280,
+      "accel": 4.94,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "Trump (asleep OR sleeping OR dozing OR dozed OR drowsy OR \"Sleepy Don\" OR \"fell asleep\") (G20 OR summit OR Doral OR Miami) lang:en",
+      "sentiment": "Mocking and gleeful; memes and jokes dominate, with some age and fitness concern",
+      "sentimentNote": "Relevancy sample from about noon Monday to 7 AM ET Tuesday: memes (Erdoğan 'that was so fast bro,' a Chinese 'human alarm clock'), 'Sleepy Don returns' commentary, and a Bulwark video link. A satirical clip with a fake CNN graphic is also circulating (X News). This is a read of that sample, not a poll. Carried from this morning's read; not re-sampled this evening or this morning.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 11,262 posts in the 24 hours to 5 PM ET Wednesday on this query, 4.94× its usual pace of about 2,280 a day, vs 8,470 in this morning's window (to 7 AM ET Wednesday); 7,707 of them came in the last ten hours (7 AM to 5 PM ET). Hillary Clinton shared an AI cartoon jabbing Trump's G20 at Doral, saying it summed up the summit 'excluding the sleeping parts' (X News). Background: The summit wrapped Tuesday; posts kept coming overnight but below last evening's count. Background: Video from Monday's G20 plenary at Trump National Doral shows the 80-year-old president repeatedly closing his eyes and dipping his head (CNN, Newsweek, The Daily Beast, NDTV). 'Sleepy Don' turns his 'Sleepy Joe' attack back on him. One viral version is satire with a fake CNN graphic, so not every clip is real footage.",
+      "talkingPoints": [
+        "He called Biden 'Sleepy Joe' and then fell asleep at his own summit.",
+        "He's 80 and can't stay awake in front of world leaders.",
+        "Xi and Erdoğan watched the president of the United States doze off."
+      ],
+      "amplifiers": "Anti-Trump commentary accounts, meme pages, The Bulwark, and international outlets (NDTV); PinkNews ran the 'Sleepy Don' headline.",
+      "whyItWorks": "It's visual, funny and easy to share, and it flips Trump's own 'Sleepy Joe' attack on him. It also feeds an age and fitness storyline the left has wanted since 2024.",
+      "audience": "Progressives, anti-Trump independents, and international audiences watching the G20.",
+      "counter": "Use the real CNN footage, not the satirical edit with the fake CNN graphic, and keep the focus on what he did at the summit (the gold statue, his own resort) rather than on health claims we can't verify.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 0
+        },
+        {
+          "label": "Dec 10",
+          "value": 16
+        },
+        {
+          "label": "Dec 11",
+          "value": 8
+        },
+        {
+          "label": "Dec 12",
+          "value": 12
+        },
+        {
+          "label": "Dec 13",
+          "value": 9
+        },
+        {
+          "label": "Dec 14",
+          "value": 4837
+        },
+        {
+          "label": "Dec 15",
+          "value": 9977
+        },
+        {
+          "label": "Dec 16*",
+          "value": 10083
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 746
+        },
+        {
+          "label": "6 PM",
+          "value": 433
+        },
+        {
+          "label": "7 PM",
+          "value": 379
+        },
+        {
+          "label": "8 PM",
+          "value": 325
+        },
+        {
+          "label": "9 PM",
+          "value": 303
+        },
+        {
+          "label": "10 PM",
+          "value": 244
+        },
+        {
+          "label": "11 PM",
+          "value": 181
+        },
+        {
+          "label": "12 AM",
+          "value": 146
+        },
+        {
+          "label": "1 AM",
+          "value": 122
+        },
+        {
+          "label": "2 AM",
+          "value": 117
+        },
+        {
+          "label": "3 AM",
+          "value": 116
+        },
+        {
+          "label": "4 AM",
+          "value": 96
+        },
+        {
+          "label": "5 AM",
+          "value": 199
+        },
+        {
+          "label": "6 AM",
+          "value": 148
+        },
+        {
+          "label": "7 AM",
+          "value": 143
+        },
+        {
+          "label": "8 AM",
+          "value": 244
+        },
+        {
+          "label": "9 AM",
+          "value": 612
+        },
+        {
+          "label": "10 AM",
+          "value": 762
+        },
+        {
+          "label": "11 AM",
+          "value": 721
+        },
+        {
+          "label": "12 PM",
+          "value": 1239
+        },
+        {
+          "label": "1 PM",
+          "value": 1233
+        },
+        {
+          "label": "2 PM",
+          "value": 1016
+        },
+        {
+          "label": "3 PM",
+          "value": 905
+        },
+        {
+          "label": "4 PM",
+          "value": 832
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 12 PM Wednesday (1,239 posts).",
+      "sources": [
+        {
+          "title": "Trump drifts to sleep repeatedly during G20 meeting",
+          "site": "CNN",
+          "href": "https://www.cnn.com/2026/12/14/politics/video/trump-eyes-closing-g20-vrtc",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "Trump Accused of Falling Asleep Again at G20 Summit",
+          "site": "Newsweek",
+          "href": "https://www.newsweek.com/trump-accused-falling-asleep-again-g20-summit-12825506",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "'Sleepy Don': Trump appears to nod off at the G20 he's hosting at his own golf resort",
+          "site": "PinkNews",
+          "href": "https://www.thepinknews.com/2026/12/14/trump-g20-summit-2026/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Trump, 80, Struggles to Keep His Eyes Open at G20 Summit",
+          "site": "The Daily Beast",
+          "href": "https://www.thedailybeast.com/trump-80-struggles-to-keep-his-eyes-open-at-g20-summit-at-trump-national-doral-miami-florida",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Caught On Camera: Trump Nods Off At G20 As Erdogan Watches",
+          "site": "NDTV",
+          "href": "https://www.ndtv.com/world-news/caught-on-camera-trump-nods-off-at-g20-as-erdogan-watches-internet-explodes-12465439",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "Satirical Clip Shows Erdoğan Tampering with Trump's Toupee at G20 (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132672699868520667",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "Ted Lieu calls on President Donald Trump to 'stop sleeping' at G20 summit",
+          "site": "The Hill",
+          "date": "Dec 15, 2026",
+          "href": "https://thehill.com/homenews/house/6282640-lieu-criticizes-trump-g20/"
+        },
+        {
+          "title": "'Dozy Don': Trump appears to fall asleep at G20 summit, sparking online mockery",
+          "site": "France 24",
+          "date": "Dec 15, 2026",
+          "href": "https://www.france24.com/en/tv-shows/truth-or-fake/20261215-dozy-don-trump-appears-to-fall-asleep-at-g20-summit-sparking-online-mockery"
+        },
+        {
+          "title": "Clinton Shares AI Cartoon Jabbing Trump's G20 with Putin",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133188886398718292"
+        }
+      ]
+    },
+    {
+      "id": "mace-mcbride",
+      "title": "Nancy Mace's farewell: 'Tim McBride is a man'",
+      "side": "Right",
+      "volumeIndex": 80.5,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "momentum": 84,
+      "posts24h": 7710,
+      "posts7d": 7717,
+      "priorDailyAvg": 1.2,
+      "accel": 6425,
+      "outlets": 4,
+      "trendingUS": true,
+      "query": "Mace McBride lang:en",
+      "sentiment": "Celebratory, mocking",
+      "sentimentNote": "From a relevancy-sorted sample of original posts since 7 AM ET Wednesday: nearly all cheer Mace and repeat 'Tim McBride' (for example ThePatriotOasis, about 600 likes); many misgender McBride. Critical posts note the chamber was nearly empty during the speech.",
+      "summary": "New this evening (Dec 16, 5 PM ET): 7,710 posts in the 24 hours to 5 PM ET Wednesday on this query, 6425× its usual pace of about 1.2 a day; 7,684 of them came in the last ten hours (7 AM to 5 PM ET). Outgoing Rep. Nancy Mace (R-S.C.) used her House farewell speech to attack Rep. Sarah McBride (D-Del.), the first openly transgender member of Congress, calling her by her former name and saying 'Tim McBride is a man who will never know the struggle of real women' (Fox News, The Daily Wire). McBride had said on a Dec. 1 podcast that Mace belonged in 'the dustbin of history'; McBride responded to the speech (The Advocate). 'Nancy Mace' (11,798 posts) and 'Tim McBride' (8,210) were on the U.S. trends list at about 5:08 PM ET.",
+      "talkingPoints": [
+        "'Tim McBride is a man.'",
+        "A man will never know the struggle of real, biological women.",
+        "Mace went out swinging and said what Republicans won't.",
+        "Democrats elected a man to speak for women."
+      ],
+      "amplifiers": "Large pro-Trump aggregator accounts (ThePatriotOasis, ThePatriotTea, GOP_is_Gutless, sgtnewsnetwork), The Daily Wire and Fox News.",
+      "whyItWorks": "It turns a farewell speech into a clip with a single, repeatable line, and the deadname is the joke, so every share spreads it. Trans issues reliably rally the base, and it lets the Right punch at a sitting Democrat while the party is riding a midterm win.",
+      "audience": "Social conservatives, anti-trans activists, and Republicans who like Mace's combative style.",
+      "counter": "McBride won her seat; Mace is leaving hers. A farewell speech spent attacking a colleague's identity says more about the speaker than the target. Don't repeat the deadname to rebut it.",
+      "factChecks": [],
+      "sources": [
+        {
+          "title": "Mace takes parting jabs at Rep. Sarah McBride during farewell speech",
+          "site": "Fox News",
+          "date": "Dec 16, 2026",
+          "href": "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man"
+        },
+        {
+          "title": "Sarah McBride Fires Back at Nancy Mace's Farewell Rant",
+          "site": "The Advocate",
+          "date": "Dec 16, 2026",
+          "href": "https://www.advocate.com/politics/national/sarah-mcbride-nancy-mace-farewell"
+        },
+        {
+          "title": "Nancy Mace Fires Parting Shot At Trans-Identifying Dem",
+          "site": "The Daily Wire",
+          "date": "Dec 16, 2026",
+          "href": "https://www.dailywire.com/news/nancy-mace-fires-parting-shot-at-trans-identifying-dem-tim-mcbride-is-a-man"
+        },
+        {
+          "title": "Nancy Mace Uses Her Farewell Speech to Mock Someone Who Actually Won Their Election",
+          "site": "Jezebel",
+          "date": "Dec 16, 2026",
+          "href": "https://www.jezebel.com/nancy-mace-uses-her-farewell-speech-to-mock-someone-who-actually-won-their-election"
+        },
+        {
+          "title": "Nancy Mace Challenges Sarah McBride in Farewell Speech",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133056789101097222"
+        },
+        {
+          "title": "Post: Mace uses farewell speech to go at McBride",
+          "site": "X",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/ThePatriotOasis/status/2133238904681594907"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 0
+        },
+        {
+          "label": "Dec 10",
+          "value": 3
+        },
+        {
+          "label": "Dec 11",
+          "value": 4
+        },
+        {
+          "label": "Dec 12",
+          "value": 0
+        },
+        {
+          "label": "Dec 13",
+          "value": 0
+        },
+        {
+          "label": "Dec 14",
+          "value": 0
+        },
+        {
+          "label": "Dec 15",
+          "value": 0
+        },
+        {
+          "label": "Dec 16*",
+          "value": 7710
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 0
+        },
+        {
+          "label": "6 PM",
+          "value": 0
+        },
+        {
+          "label": "7 PM",
+          "value": 0
+        },
+        {
+          "label": "8 PM",
+          "value": 0
+        },
+        {
+          "label": "9 PM",
+          "value": 1
+        },
+        {
+          "label": "10 PM",
+          "value": 5
+        },
+        {
+          "label": "11 PM",
+          "value": 7
+        },
+        {
+          "label": "12 AM",
+          "value": 1
+        },
+        {
+          "label": "1 AM",
+          "value": 4
+        },
+        {
+          "label": "2 AM",
+          "value": 3
+        },
+        {
+          "label": "3 AM",
+          "value": 0
+        },
+        {
+          "label": "4 AM",
+          "value": 1
+        },
+        {
+          "label": "5 AM",
+          "value": 2
+        },
+        {
+          "label": "6 AM",
+          "value": 2
+        },
+        {
+          "label": "7 AM",
+          "value": 5
+        },
+        {
+          "label": "8 AM",
+          "value": 18
+        },
+        {
+          "label": "9 AM",
+          "value": 36
+        },
+        {
+          "label": "10 AM",
+          "value": 340
+        },
+        {
+          "label": "11 AM",
+          "value": 1232
+        },
+        {
+          "label": "12 PM",
+          "value": 1536
+        },
+        {
+          "label": "1 PM",
+          "value": 1387
+        },
+        {
+          "label": "2 PM",
+          "value": 1194
+        },
+        {
+          "label": "3 PM",
+          "value": 1038
+        },
+        {
+          "label": "4 PM",
+          "value": 898
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 12 PM Wednesday (1,536 posts)."
+    },
+    {
+      "id": "trump-collins-doral-corruption",
+      "title": "NEW: 'You're a corrupt person' — Trump turns on Kaitlan Collins when she asks about profiting from the G20 at Doral",
+      "side": "Far Left",
+      "momentum": 82,
+      "volumeIndex": 88.6,
+      "accelIndex": 100,
+      "coverageIndex": 40,
+      "posts24h": 18865,
+      "posts7d": 18918,
+      "priorDailyAvg": 8.8,
+      "accel": 2143.75,
+      "outlets": 4,
+      "trendingUS": false,
+      "query": "(Kaitlan OR Collins) Trump (Doral OR corruption OR \"fake news\" OR G20) lang:en",
+      "sentiment": "Polarized; the left calls it a meltdown that proves the corruption point, Trump supporters cheer him for 'putting her in her place'",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Tuesday to 7 AM ET Wednesday. The top post by far is Aaron Rupar's full clip ('completely losing his shit,' about 12,700 likes); next are pro-Trump accounts celebrating the exchange and many Grok replies confirming the transcript. This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 18,865 posts in the 24 hours to 5 PM ET Wednesday on this query, 2143.75× its usual pace of about 8.8 a day, vs 12,696 in this morning's window (to 7 AM ET Wednesday); 6,189 of them came in the last ten hours (7 AM to 5 PM ET). The query kept growing through Wednesday; we found no new development beyond the original exchange. 'Kaitlan' was not on the U.S. trends list at about 5:08 PM ET. Background: At Tuesday's closing G20 press conference at Trump National Doral, CNN's Kaitlan Collins cited a CNN poll in which 90% of midterm voters called corruption a major factor and asked about world leaders paying to stay at his resort. Trump answered, 'there's no corruption from me. I'm not a corrupt person; you're a corrupt person because you only do fake news,' and pointed to fraud in blue states (Newsweek). The White House says Doral hosted the summit 'at cost'; Newsweek reports four of the leaders stayed there. 'Kaitlan' was on the U.S. trends list at about 7:15 AM ET (29,900 posts).",
+      "talkingPoints": [
+        "He hosted the G20 at his own resort and calls the reporter corrupt for asking.",
+        "Ninety percent of voters said corruption mattered, and this is his answer.",
+        "'At cost' is the White House's word; nobody has shown the books.",
+        "Projection: every accusation is a confession."
+      ],
+      "amplifiers": "Aaron Rupar (@atrupar), whose full clip led the sample; @allenanalysis; CNN, Newsweek and The Daily Beast; on the other side, pro-Trump accounts such as @intheMatrixxx and @AsenjoX celebrating the exchange.",
+      "whyItWorks": "It ties the post-midterm corruption theme to a single viral clip with a clear villain line ('you're a corrupt person'), at a summit held at a Trump property, and lands on the same day as the gold-statue and Hanoi Trump Tower stories.",
+      "audience": "Anti-Trump Democrats and independents who voted on corruption in the midterms, media-freedom advocates, and CNN viewers.",
+      "counter": "Stick to what's documented: where the summit was held, who stayed there, and what 'at cost' means. Ask for the invoices rather than leaning on the outburst; the clip persuades only people already persuaded.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 0
+        },
+        {
+          "label": "Dec 10",
+          "value": 1
+        },
+        {
+          "label": "Dec 11",
+          "value": 4
+        },
+        {
+          "label": "Dec 12",
+          "value": 1
+        },
+        {
+          "label": "Dec 13",
+          "value": 3
+        },
+        {
+          "label": "Dec 14",
+          "value": 5
+        },
+        {
+          "label": "Dec 15",
+          "value": 1239
+        },
+        {
+          "label": "Dec 16*",
+          "value": 17665
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 71
+        },
+        {
+          "label": "6 PM",
+          "value": 1129
+        },
+        {
+          "label": "7 PM",
+          "value": 1542
+        },
+        {
+          "label": "8 PM",
+          "value": 1877
+        },
+        {
+          "label": "9 PM",
+          "value": 1463
+        },
+        {
+          "label": "10 PM",
+          "value": 1266
+        },
+        {
+          "label": "11 PM",
+          "value": 1032
+        },
+        {
+          "label": "12 AM",
+          "value": 777
+        },
+        {
+          "label": "1 AM",
+          "value": 617
+        },
+        {
+          "label": "2 AM",
+          "value": 568
+        },
+        {
+          "label": "3 AM",
+          "value": 528
+        },
+        {
+          "label": "4 AM",
+          "value": 532
+        },
+        {
+          "label": "5 AM",
+          "value": 564
+        },
+        {
+          "label": "6 AM",
+          "value": 710
+        },
+        {
+          "label": "7 AM",
+          "value": 742
+        },
+        {
+          "label": "8 AM",
+          "value": 792
+        },
+        {
+          "label": "9 AM",
+          "value": 859
+        },
+        {
+          "label": "10 AM",
+          "value": 808
+        },
+        {
+          "label": "11 AM",
+          "value": 713
+        },
+        {
+          "label": "12 PM",
+          "value": 580
+        },
+        {
+          "label": "1 PM",
+          "value": 504
+        },
+        {
+          "label": "2 PM",
+          "value": 397
+        },
+        {
+          "label": "3 PM",
+          "value": 363
+        },
+        {
+          "label": "4 PM",
+          "value": 431
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 8 PM Tuesday (1,877 posts).",
+      "sources": [
+        {
+          "title": "Trump rips into Kaitlan Collins over G20 question: 'You're a corrupt person'",
+          "site": "Newsweek",
+          "date": "Dec 15, 2026",
+          "href": "https://www.newsweek.com/trump-rips-into-kaitlan-collins-over-g20-corruption-question-12829144"
+        },
+        {
+          "title": "Trump Melts Down at Kaitlan Collins in Wild Corruption Rant",
+          "site": "The Daily Beast",
+          "href": "https://www.thedailybeast.com/trump-melts-down-at-kaitlan-collins-in-wild-corruption-rant"
+        },
+        {
+          "title": "Trump tells G20 press conference: 'I'm not a corrupt person'",
+          "site": "The Korea Times",
+          "date": "Dec 16, 2026",
+          "href": "https://www.koreatimes.co.kr/world/20261216/trump-tells-g20-press-conference-im-not-a-corrupt-person"
+        },
+        {
+          "title": "Trump says 'there's no corruption from me' when asked about hosting G20 at his resort",
+          "site": "Yahoo News",
+          "href": "https://ca.news.yahoo.com/trump-says-no-corruption-asked-013912765.html"
+        }
+      ]
+    },
+    {
+      "id": "babbitt-double-standard-ochoa",
+      "title": "NEW: 'They charge an ICE agent, but Ashli Babbitt's shooter walks free' — the Right's double-standard response to the Pretti charge",
+      "side": "Right",
+      "momentum": 82,
+      "volumeIndex": 80.7,
+      "accelIndex": 100,
+      "coverageIndex": 60,
+      "posts24h": 7870,
+      "posts7d": 10163,
+      "priorDailyAvg": 382.2,
+      "accel": 20.59,
+      "outlets": 3,
+      "trendingUS": true,
+      "query": "(\"Ashli Babbitt\" OR Babbitt) (Ochoa OR Pretti OR charged OR \"Michael Byrd\" OR Byrd) lang:en",
+      "sentiment": "Angry and aggrieved; many posts call it proof that Democrats protect their own and Republicans 'deliver nothing'",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Tuesday to 7 AM ET Wednesday. Top posts compare Ochoa's charge with Capitol Police Lt. Michael Byrd, who shot Ashli Babbitt on Jan. 6, 2021 (one with about 4,900 likes says 'Democrats aren't afraid to act. Republicans talk big and deliver nothing'). This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 7,870 posts in the 24 hours to 5 PM ET Wednesday on this query, 20.59× its usual pace of about 382.2 a day, vs 3,335 in this morning's window (to 7 AM ET Wednesday); 4,855 of them came in the last ten hours (7 AM to 5 PM ET). The comparison more than doubled since the morning, and 'Byrd' was on the U.S. trends list at about 5:08 PM ET (11,283 posts). Background: Within hours of the Pretti charge, right-leaning accounts began contrasting it with the Jan. 6 shooting of Ashli Babbitt by Capitol Police Lt. Michael Byrd. 'Ashli Babbitt' was on the U.S. trends list at about 7:15 AM ET (4,338 posts). Context the posts leave out: the Justice Department investigated Byrd and declined to prosecute in April 2021, saying there was insufficient evidence that he did not act in reasonable self-defense or defense of members of Congress (DOJ).",
+      "talkingPoints": [
+        "A state charges a Border Patrol agent, but Michael Byrd was never charged.",
+        "Two-tier justice: it depends on whose side the shooter is on.",
+        "Republicans have power and still won't charge Byrd.",
+        "'Charge Byrd' is the answer to 'charge Ochoa.'"
+      ],
+      "amplifiers": "Gun and Second Amendment influencer @Mrgunsngear, @PamelaHensley22, @lsferguson, and a long tail of reply-guys tagging Kash Patel and Jeanine Pirro's office.",
+      "whyItWorks": "It turns a story about a federal agent's conduct into a familiar 'two-tier justice' grievance with a martyr the base already knows, and it pressures Republican officials as well as Democrats.",
+      "audience": "Jan. 6 sympathizers, pro-ICE conservatives, and MAGA voters frustrated with their own party's leadership.",
+      "counter": "The cases were handled by different prosecutors under different facts: DOJ reviewed Byrd's shooting and declined charges in 2021; a state prosecutor brought this charge after reviewing video of Pretti's killing. Whether Ochoa's shooting was justified is for a court to decide.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 9
+        },
+        {
+          "label": "Dec 10",
+          "value": 318
+        },
+        {
+          "label": "Dec 11",
+          "value": 342
+        },
+        {
+          "label": "Dec 12",
+          "value": 437
+        },
+        {
+          "label": "Dec 13",
+          "value": 367
+        },
+        {
+          "label": "Dec 14",
+          "value": 387
+        },
+        {
+          "label": "Dec 15",
+          "value": 710
+        },
+        {
+          "label": "Dec 16*",
+          "value": 7593
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 84
+        },
+        {
+          "label": "6 PM",
+          "value": 193
+        },
+        {
+          "label": "7 PM",
+          "value": 409
+        },
+        {
+          "label": "8 PM",
+          "value": 363
+        },
+        {
+          "label": "9 PM",
+          "value": 315
+        },
+        {
+          "label": "10 PM",
+          "value": 285
+        },
+        {
+          "label": "11 PM",
+          "value": 260
+        },
+        {
+          "label": "12 AM",
+          "value": 212
+        },
+        {
+          "label": "1 AM",
+          "value": 143
+        },
+        {
+          "label": "2 AM",
+          "value": 114
+        },
+        {
+          "label": "3 AM",
+          "value": 82
+        },
+        {
+          "label": "4 AM",
+          "value": 91
+        },
+        {
+          "label": "5 AM",
+          "value": 175
+        },
+        {
+          "label": "6 AM",
+          "value": 289
+        },
+        {
+          "label": "7 AM",
+          "value": 364
+        },
+        {
+          "label": "8 AM",
+          "value": 415
+        },
+        {
+          "label": "9 AM",
+          "value": 481
+        },
+        {
+          "label": "10 AM",
+          "value": 502
+        },
+        {
+          "label": "11 AM",
+          "value": 598
+        },
+        {
+          "label": "12 PM",
+          "value": 602
+        },
+        {
+          "label": "1 PM",
+          "value": 580
+        },
+        {
+          "label": "2 PM",
+          "value": 515
+        },
+        {
+          "label": "3 PM",
+          "value": 437
+        },
+        {
+          "label": "4 PM",
+          "value": 361
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 12 PM Wednesday (602 posts).",
+      "sources": [
+        {
+          "title": "Department of Justice Closes Investigation into the Death of Ashli Babbitt",
+          "site": "U.S. Department of Justice",
+          "date": "Apr 14, 2021",
+          "href": "https://justice.gov/usao-dc/pr/department-justice-closes-investigation-death-ashli-babbitt"
+        },
+        {
+          "title": "Border Patrol agent Jesus Ochoa charged with murder in Alex Pretti shooting",
+          "site": "Fox News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+        },
+        {
+          "title": "Border Patrol agent charged with murdering Alex Pretti",
+          "site": "Sahan Journal",
+          "href": "https://sahanjournal.com/public-safety/border-patrol-agent-charged-murder-jesus-ochoa-alex-pretti/"
+        }
+      ]
+    },
+    {
+      "id": "kushner-witkoff-russia-invaded",
+      "title": "'Trump's envoys won't say Russia invaded Ukraine' — the Kushner–Witkoff dodge doubles overnight",
+      "side": "Far Left",
+      "momentum": 82,
+      "volumeIndex": 80.3,
+      "accelIndex": 100,
+      "coverageIndex": 60,
+      "posts24h": 7495,
+      "posts7d": 12040,
+      "priorDailyAvg": 757.5,
+      "accel": 9.89,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "(Kushner OR Witkoff) (Russia OR Ukraine) (invaded OR invasion OR illegally OR illegal) lang:en",
+      "sentiment": "Outraged and mocking on the left; some argue mediators shouldn't take sides in public",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM to about 5 PM ET Tuesday: news accounts (The Hill, NEXTA, Times Now) and commentators calling the answers evasive, GOP Sen. Pete Ricketts saying the invasion was illegal, a few posts defending the mediator stance, and repeated copy-paste posts from one account. This is a read of that sample, not a poll. Carried from the previous read; not re-sampled this morning.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 7,495 posts in the 24 hours to 5 PM ET Wednesday on this query, 9.89× its usual pace of about 757.5 a day, vs 9,618 in this morning's window (to 7 AM ET Wednesday); 2,334 of them came in the last ten hours (7 AM to 5 PM ET). Trump closed the G20 saying Putin wants a Ukraine deal and Zelenskyy does not, and called for Ukrainian elections (X News); critics folded that into the 'won't say Russia invaded' line. Background: The query more than doubled from last evening as the CNN clip spread and The Independent, The Jerusalem Post and The Wall Street Journal picked it up. 'Witkoff' was no longer on the U.S. trends list at about 7:15 AM ET. Background: In a CNN interview on the sidelines of the G20, special envoys Jared Kushner and Steve Witkoff declined to say whether Russia illegally invaded Ukraine, saying it wasn't their place while they mediate (CNN, CBS News). 'Witkoff' was on the U.S. trends list at about 5:15 PM ET (18,235 posts). The query hit 4,483 posts in 24 hours, almost all of it Tuesday. The left frames it as Trump's team taking Putin's side; even GOP Sen. Pete Ricketts said on CNN that the invasion was illegal.",
+      "talkingPoints": [
+        "Trump's envoys can't even say Russia invaded Ukraine: they're carrying Putin's line.",
+        "Kushner is a real-estate investor doing family business with autocrats, not a diplomat.",
+        "Even Republican senators say it was illegal; the envoys are out on their own.",
+        "This is what 'peace through strength' looks like: surrender in advance."
+      ],
+      "amplifiers": "Anti-Trump commentators and news accounts (NEXTA, The Hill, Raw Story), CNN's Inside Politics, and foreign-policy reporters quoting the exchange.",
+      "whyItWorks": "The question has an obvious answer, so the dodge looks like loyalty to Putin, which fits the left's long-running Trump–Russia story. It comes from a short video clip on the same day as the 'Sleepy Don' footage, so it lands as part of a 'Trump embarrasses America at the G20' package.",
+      "audience": "Democrats, pro-Ukraine voters, foreign-policy hawks across parties, and anti-Kushner audiences.",
+      "counter": "Mediators often avoid public blame while talks are live, and that is their stated reason. The better question is what the deal on the table gives Russia, and whether Congress gets a say before it's signed.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 1
+        },
+        {
+          "label": "Dec 10",
+          "value": 14
+        },
+        {
+          "label": "Dec 11",
+          "value": 18
+        },
+        {
+          "label": "Dec 12",
+          "value": 4
+        },
+        {
+          "label": "Dec 13",
+          "value": 13
+        },
+        {
+          "label": "Dec 14",
+          "value": 19
+        },
+        {
+          "label": "Dec 15",
+          "value": 5915
+        },
+        {
+          "label": "Dec 16*",
+          "value": 6056
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 845
+        },
+        {
+          "label": "6 PM",
+          "value": 594
+        },
+        {
+          "label": "7 PM",
+          "value": 399
+        },
+        {
+          "label": "8 PM",
+          "value": 367
+        },
+        {
+          "label": "9 PM",
+          "value": 317
+        },
+        {
+          "label": "10 PM",
+          "value": 311
+        },
+        {
+          "label": "11 PM",
+          "value": 257
+        },
+        {
+          "label": "12 AM",
+          "value": 272
+        },
+        {
+          "label": "1 AM",
+          "value": 303
+        },
+        {
+          "label": "2 AM",
+          "value": 328
+        },
+        {
+          "label": "3 AM",
+          "value": 286
+        },
+        {
+          "label": "4 AM",
+          "value": 268
+        },
+        {
+          "label": "5 AM",
+          "value": 309
+        },
+        {
+          "label": "6 AM",
+          "value": 305
+        },
+        {
+          "label": "7 AM",
+          "value": 300
+        },
+        {
+          "label": "8 AM",
+          "value": 275
+        },
+        {
+          "label": "9 AM",
+          "value": 307
+        },
+        {
+          "label": "10 AM",
+          "value": 268
+        },
+        {
+          "label": "11 AM",
+          "value": 310
+        },
+        {
+          "label": "12 PM",
+          "value": 234
+        },
+        {
+          "label": "1 PM",
+          "value": 201
+        },
+        {
+          "label": "2 PM",
+          "value": 156
+        },
+        {
+          "label": "3 PM",
+          "value": 140
+        },
+        {
+          "label": "4 PM",
+          "value": 143
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 5 PM Tuesday (845 posts).",
+      "sources": [
+        {
+          "title": "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine",
+          "site": "CNN",
+          "date": "Dec 15, 2026",
+          "href": "https://www.cnn.com/2026/12/15/politics/jared-kushner-steve-witkoff-russia-ukraine"
+        },
+        {
+          "title": "Kushner, Witkoff decline to say if Russia illegally invaded Ukraine",
+          "site": "CBS News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.cbsnews.com/news/kushner-witkoff-russia-ukraine-illegal-invasion/"
+        },
+        {
+          "title": "Trump's envoys stumble as CNN reporter corners them over Russia's war in Ukraine",
+          "site": "Raw Story",
+          "date": "Dec 15, 2026",
+          "href": "https://www.rawstory.com/cnn-russia-ukraine/"
+        },
+        {
+          "title": "Witkoff and Kushner refuse to say Russia's invasion of Ukraine is illegal",
+          "site": "The Independent",
+          "date": "Dec 16, 2026",
+          "href": "https://www.independent.co.uk/news/world/europe/witkoff-kushner-russia-ukraine-b3103756.html"
+        },
+        {
+          "title": "Donald Trump envoys Steve Witkoff, Jared Kushner refuse to say Russia invaded Ukraine",
+          "site": "The Jerusalem Post",
+          "href": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918348"
+        },
+        {
+          "title": "U.S. Envoys Decline to Call War in Ukraine an Invasion",
+          "site": "The Wall Street Journal",
+          "href": "https://www.wsj.com/world/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226"
+        },
+        {
+          "title": "Trump Says Putin Seeks Ukraine Peace Deal, Zelenskyy Does Not",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133161431889797428"
+        }
+      ]
+    },
+    {
+      "id": "whoopi-employee-deported",
+      "title": "'Whoopi admits she hired an illegal alien' — the deported-worker story more than doubles overnight",
+      "side": "Right",
+      "momentum": 78,
+      "volumeIndex": 75.7,
+      "accelIndex": 100,
+      "coverageIndex": 50,
+      "posts24h": 4485,
+      "posts7d": 6664,
+      "priorDailyAvg": 363.2,
+      "accel": 12.35,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Whoopi (employee OR deported OR deportation OR ICE OR illegal OR cash OR \"disappeared\") lang:en",
+      "sentiment": "Mocking and accusatory on the Right; defenders point to her saying he had a work permit",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM to about 5 PM ET Tuesday: the most-liked posts say she 'admitted' to employing an illegal alien paid in cash and call for an ICE investigation; a smaller set quotes Deadline that she said he was legal and 'not a criminal.' This is a read of that sample, not a poll. Carried from the previous read; not re-sampled this morning.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 4,485 posts in the 24 hours to 5 PM ET Wednesday on this query, 12.35× its usual pace of about 363.2 a day, vs 4,813 in this morning's window (to 7 AM ET Wednesday); 1,844 of them came in the last ten hours (7 AM to 5 PM ET). No new development found since the morning; volume eased. Background: The query more than doubled from last evening as Fox News and NewsBusters ran the 'admits' framing; 'Whoopi' was no longer on the U.S. trends list at about 7:15 AM ET. Goldberg has said the man had a legal work permit; we found no reporting that establishes his status. Background: On Tuesday's episode of ABC's The View, Whoopi Goldberg said a man who works for her 'disappeared' three weeks ago and turned out to have been detained and sent back to his home country; she later said he was there legally and 'was not a criminal' (Deadline, TheWrap, TV Insider). Right-leaning accounts clipped her remark that 'a lot of these guys, when they're picked up, they're working. They get paid in cash' and turned it into 'Whoopi admits she hires illegals.' 'Whoopi' was on the U.S. trends list at about 5:15 PM ET (2,905 posts), and the query hit 2,177 posts in 24 hours.",
+      "talkingPoints": [
+        "If he was deported, he was illegal: Whoopi just admitted she employs illegal aliens.",
+        "She pays them in cash, so ICE should investigate her.",
+        "'Disappeared' is just the left's word for 'deported'.",
+        "Hollywood liberals preach open borders and profit from cheap illegal labor."
+      ],
+      "amplifiers": "Conservative influencer and news accounts (for example DefiantLs, jackunheard, Bubblebathgirl, Townhall and Overton News) and NewsBusters.",
+      "whyItWorks": "It is a clean hypocrisy story about a celebrity the Right already dislikes, built on her own words on camera. The cash line sounds like a confession, so the clip spreads faster than her clarification that he had a work permit.",
+      "audience": "Republican base voters, The View's critics, and pro-deportation audiences.",
+      "counter": "She said on air that he had a work permit and wasn't a criminal, and no outlet we found has reported his status otherwise. Legal workers can be detained and removed by mistake, which is the point she was making. Ask DHS to say who he was and why he was removed before calling it a confession.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 0
+        },
+        {
+          "label": "Dec 10",
+          "value": 2
+        },
+        {
+          "label": "Dec 11",
+          "value": 3
+        },
+        {
+          "label": "Dec 12",
+          "value": 2
+        },
+        {
+          "label": "Dec 13",
+          "value": 0
+        },
+        {
+          "label": "Dec 14",
+          "value": 3
+        },
+        {
+          "label": "Dec 15",
+          "value": 2925
+        },
+        {
+          "label": "Dec 16*",
+          "value": 3729
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 412
+        },
+        {
+          "label": "6 PM",
+          "value": 344
+        },
+        {
+          "label": "7 PM",
+          "value": 291
+        },
+        {
+          "label": "8 PM",
+          "value": 260
+        },
+        {
+          "label": "9 PM",
+          "value": 280
+        },
+        {
+          "label": "10 PM",
+          "value": 205
+        },
+        {
+          "label": "11 PM",
+          "value": 164
+        },
+        {
+          "label": "12 AM",
+          "value": 109
+        },
+        {
+          "label": "1 AM",
+          "value": 89
+        },
+        {
+          "label": "2 AM",
+          "value": 90
+        },
+        {
+          "label": "3 AM",
+          "value": 66
+        },
+        {
+          "label": "4 AM",
+          "value": 86
+        },
+        {
+          "label": "5 AM",
+          "value": 111
+        },
+        {
+          "label": "6 AM",
+          "value": 134
+        },
+        {
+          "label": "7 AM",
+          "value": 150
+        },
+        {
+          "label": "8 AM",
+          "value": 231
+        },
+        {
+          "label": "9 AM",
+          "value": 243
+        },
+        {
+          "label": "10 AM",
+          "value": 238
+        },
+        {
+          "label": "11 AM",
+          "value": 212
+        },
+        {
+          "label": "12 PM",
+          "value": 228
+        },
+        {
+          "label": "1 PM",
+          "value": 194
+        },
+        {
+          "label": "2 PM",
+          "value": 156
+        },
+        {
+          "label": "3 PM",
+          "value": 103
+        },
+        {
+          "label": "4 PM",
+          "value": 89
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 5 PM Tuesday (412 posts).",
+      "sources": [
+        {
+          "title": "Whoopi Goldberg Says Legal Employee \"Disappeared\" After Deportation",
+          "site": "Deadline",
+          "date": "Dec 15, 2026",
+          "href": "https://deadline.com/2026/12/whoopi-goldberg-employee-disappeared-ice-1237250689/"
+        },
+        {
+          "title": "The View: Whoopi Reveals One of Her Employees 'Was Disappeared' by ICE",
+          "site": "TheWrap",
+          "date": "Dec 15, 2026",
+          "href": "https://www.thewrap.com/creative-content/tv-shows/whoopi-goldberg-employee-disappeared-by-ice/"
+        },
+        {
+          "title": "Whoopi Goldberg Reveals Her Employee Was 'Disappeared' by ICE",
+          "site": "TV Insider",
+          "date": "Dec 15, 2026",
+          "href": "https://www.tvinsider.com/1326460/the-view-whoopi-goldberg-employee-detained-ice/"
+        },
+        {
+          "title": "Whoopi Goldberg Admits Employee Was Deported, Addresses Immigration Controversy",
+          "site": "NewsBusters",
+          "date": "Dec 15, 2026",
+          "href": "https://newsbusters.org/blogs/nb/siena-do/2026/12/15/did-whoopi-hire-illegal-immigrant-admits-employee-was-deported"
+        },
+        {
+          "title": "Whoopi Goldberg says on 'The View' she knew a worker disappeared by ICE",
+          "site": "Fox News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.foxnews.com/media/whoopi-goldberg-admits-hiring-immigrant-worker-claims-he-disappeared-trump-admin"
+        }
+      ]
+    },
+    {
+      "id": "sudan-tps-temporary",
+      "title": "'Temporary means temporary': Sudan TPS ended",
+      "side": "Right",
+      "volumeIndex": 74.7,
+      "accelIndex": 100,
+      "coverageIndex": 50,
+      "momentum": 77,
+      "posts24h": 4006,
+      "posts7d": 4193,
+      "priorDailyAvg": 31.2,
+      "accel": 128.4,
+      "outlets": 2,
+      "trendingUS": true,
+      "query": "(Sudan OR Sudanese) (TPS OR \"Temporary Protected Status\" OR temporary) lang:en",
+      "sentiment": "Approving",
+      "sentimentNote": "From a relevancy-sorted sample of original posts since 7 AM ET Wednesday: mostly breaking-news posts from pro-enforcement accounts (Bill Melugin, about 3,800 likes; Breanna Morello; Bubblebathgirl: 'Temporary is finally temporary'), with a minority of critics pointing to Sudan's civil war.",
+      "summary": "New this evening (Dec 16, 5 PM ET): 4,006 posts in the 24 hours to 5 PM ET Wednesday on this query, 128.4× its usual pace of about 31.2 a day; 3,994 of them came in the last ten hours (7 AM to 5 PM ET). DHS announced it is terminating Temporary Protected Status for Sudan after 29 years, effective Feb. 16, 2027, 60 days after the Federal Register notice (DHS, USCIS, Reuters). Secretary Markwayne Mullin said Sudan no longer meets the legal requirements and called TPS 'a de facto amnesty program' (Fox News). 'Sudanese' was on the U.S. trends list at about 5:08 PM ET (6,100 posts). Context: Sudan is in a civil war, and X News reports nearly 20 million people face acute hunger.",
+      "talkingPoints": [
+        "Temporary Protected Status was always meant to be temporary, not amnesty.",
+        "29 years is not temporary.",
+        "End TPS for every country that is stable enough.",
+        "Trump is keeping his promise on immigration."
+      ],
+      "amplifiers": "Fox News' Bill Melugin, Breanna Morello, Bubblebathgirl, and DHS's own statement.",
+      "whyItWorks": "'Temporary' is in the program's name, so 'temporary means temporary' sounds like common sense and needs no knowledge of Sudan. It follows the Somali and Minnesota storylines, so supporters read it as the same promise being kept.",
+      "audience": "Immigration hawks and Trump supporters following the deportation push.",
+      "counter": "TPS is tied to conditions on the ground, not a calendar. Sudan is in a civil war with a hunger crisis (X News). Ask what changed in Sudan that makes return safe, since DHS's own reason is legal eligibility, not improved safety.",
+      "factChecks": [],
+      "sources": [
+        {
+          "title": "DHS Terminates Temporary Protected Status for Sudan",
+          "site": "U.S. Department of Homeland Security",
+          "date": "Dec 16, 2026",
+          "href": "https://www.dhs.gov/news/2026/12/16/dhs-terminates-temporary-protected-status-sudan"
+        },
+        {
+          "title": "DHS Terminates Temporary Protected Status for Sudan",
+          "site": "USCIS",
+          "date": "Dec 16, 2026",
+          "href": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan"
+        },
+        {
+          "title": "US terminating deportation protections for Sudanese migrants",
+          "site": "Reuters",
+          "date": "Dec 16, 2026",
+          "href": "https://www.reuters.com/world/us-ends-temporary-protected-status-sudanese-migrants-2026-12-16/"
+        },
+        {
+          "title": "DHS ends Sudan temporary protected status after 29 years, 60-day delay",
+          "site": "Fox News",
+          "date": "Dec 16, 2026",
+          "href": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years"
+        },
+        {
+          "title": "Trump Administration Ends TPS for Sudanese Nationals After 29 Years",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133246089356878263"
+        },
+        {
+          "title": "Post: DHS terminating TPS for Sudanese nationals",
+          "site": "X",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/BillMelugin_/status/2133234830502510918"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 0
+        },
+        {
+          "label": "Dec 10",
+          "value": 21
+        },
+        {
+          "label": "Dec 11",
+          "value": 83
+        },
+        {
+          "label": "Dec 12",
+          "value": 30
+        },
+        {
+          "label": "Dec 13",
+          "value": 11
+        },
+        {
+          "label": "Dec 14",
+          "value": 33
+        },
+        {
+          "label": "Dec 15",
+          "value": 10
+        },
+        {
+          "label": "Dec 16*",
+          "value": 4005
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 1
+        },
+        {
+          "label": "6 PM",
+          "value": 0
+        },
+        {
+          "label": "7 PM",
+          "value": 0
+        },
+        {
+          "label": "8 PM",
+          "value": 0
+        },
+        {
+          "label": "9 PM",
+          "value": 0
+        },
+        {
+          "label": "10 PM",
+          "value": 1
+        },
+        {
+          "label": "11 PM",
+          "value": 0
+        },
+        {
+          "label": "12 AM",
+          "value": 0
+        },
+        {
+          "label": "1 AM",
+          "value": 0
+        },
+        {
+          "label": "2 AM",
+          "value": 0
+        },
+        {
+          "label": "3 AM",
+          "value": 0
+        },
+        {
+          "label": "4 AM",
+          "value": 5
+        },
+        {
+          "label": "5 AM",
+          "value": 4
+        },
+        {
+          "label": "6 AM",
+          "value": 1
+        },
+        {
+          "label": "7 AM",
+          "value": 0
+        },
+        {
+          "label": "8 AM",
+          "value": 0
+        },
+        {
+          "label": "9 AM",
+          "value": 1
+        },
+        {
+          "label": "10 AM",
+          "value": 0
+        },
+        {
+          "label": "11 AM",
+          "value": 471
+        },
+        {
+          "label": "12 PM",
+          "value": 945
+        },
+        {
+          "label": "1 PM",
+          "value": 868
+        },
+        {
+          "label": "2 PM",
+          "value": 691
+        },
+        {
+          "label": "3 PM",
+          "value": 579
+        },
+        {
+          "label": "4 PM",
+          "value": 439
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 12 PM Wednesday (945 posts)."
+    },
+    {
+      "id": "schiff-dalilahs-law-cdl",
+      "title": "'Schiff keeps illegal truckers on the road'",
+      "side": "Right",
+      "volumeIndex": 70.5,
+      "accelIndex": 100,
+      "coverageIndex": 60,
+      "momentum": 77,
+      "posts24h": 2534,
+      "posts7d": 2594,
+      "priorDailyAvg": 10,
+      "accel": 253.4,
+      "outlets": 3,
+      "trendingUS": true,
+      "query": "(\"Dalilah's Law\" OR \"Dalilahs Law\" OR (Schiff (CDL OR CDLs OR trucker OR truckers OR \"commercial driver\"))) lang:en",
+      "sentiment": "Angry",
+      "sentimentNote": "From a relevancy-sorted sample of original posts since 7 AM ET Wednesday: almost all angry at Schiff and Senate Democrats, led by Bill Melugin's post (about 4,200 likes) and copies of the Townhall headline.",
+      "summary": "New this evening (Dec 16, 5 PM ET): 2,534 posts in the 24 hours to 5 PM ET Wednesday on this query, 253.4× its usual pace of about 10 a day; 2,532 of them came in the last ten hours (7 AM to 5 PM ET). Sen. Jim Banks (R-Ind.) tried to pass Dalilah's Law by unanimous consent: it would bar states from issuing commercial driver's licenses to people in the country illegally, revoke existing ones and require the CDL test in English. Sen. Adam Schiff (D-Calif.) objected, saying it would cost thousands of truckers their livelihoods, target the Sikh community and raise costs (Townhall, X News). 'Schiff' was on the U.S. trends list at about 5:08 PM ET (9,115 posts, a figure that also includes posts about investor Peter Schiff).",
+      "talkingPoints": [
+        "Democrats just voted to keep illegal aliens driving 80,000-pound trucks.",
+        "Schiff blocked a bill named for a child killed in a crash.",
+        "Truckers who can't read English can't read road signs.",
+        "California hands out CDLs to illegals."
+      ],
+      "amplifiers": "Bill Melugin (Fox News), Sen. Banks, Townhall, California Globe and pro-Trump accounts.",
+      "whyItWorks": "One senator's objection is easy to frame as 'Democrats blocked it,' and big trucks plus a named victim make the stakes feel physical. It ties Schiff, a long-time target, to the immigration issue the Right wants to keep in the news.",
+      "audience": "Pro-enforcement voters, truckers and drivers, and Californians angry at state policy.",
+      "counter": "A unanimous-consent request skips hearings and amendments; one objection sends a bill back to regular order, it doesn't kill it. FreightWaves' breakdown says the bill doesn't contain everything that was promised. Ask why it couldn't go through committee.",
+      "factChecks": [],
+      "sources": [
+        {
+          "title": "Adam Schiff Kills Jim Banks' Dalilah's Law and Keeps Illegal Truckers Rolling",
+          "site": "Townhall",
+          "date": "Dec 16, 2026",
+          "href": "https://townhall.com/news/jeff-charles/2026/12/16/adam-schiff-kills-jim-banks-dalilahs-law-and-keeps-illegal-truckers-rolling-n2688197"
+        },
+        {
+          "title": "Schiff Blocks Dalilah's Law Aimed at Removing Illegal Alien CDL Holders from California Roads",
+          "site": "California Globe",
+          "date": "Dec 16, 2026",
+          "href": "https://californiaglobe.com/fr/schiff-blocks-dalilahs-law-aimed-at-removing-illegal-alien-cdl-holders-from-california-roads/"
+        },
+        {
+          "title": "Dalilah's Law Is Moving Through Congress: what is actually in it",
+          "site": "FreightWaves",
+          "href": "https://www.freightwaves.com/news/dalilahs-law-is-moving-through-congress-here-is-everything-that-is-actually-in-it-everything-that-was-promised-but-is-not-and-the-parts-nobody-is-talking-about"
+        },
+        {
+          "title": "Senator Banks Introduces the Dalilah Law to Get Illegal Truckers Off America's Roads",
+          "site": "Office of Sen. Jim Banks",
+          "href": "https://www.banks.senate.gov/news/press-releases/senator-banks-introduces-the-dalilah-law-to-get-illegal-truckers-off-americas-roads/"
+        },
+        {
+          "title": "Senate Democrats Block Bill to Bar Illegal Immigrants from Truck Licenses",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133285251762036888"
+        },
+        {
+          "title": "Post: Senate Democrats blocked Sen. Banks' CDL bill",
+          "site": "X",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/BillMelugin_/status/2133273204181639586"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 0
+        },
+        {
+          "label": "Dec 10",
+          "value": 8
+        },
+        {
+          "label": "Dec 11",
+          "value": 1
+        },
+        {
+          "label": "Dec 12",
+          "value": 19
+        },
+        {
+          "label": "Dec 13",
+          "value": 22
+        },
+        {
+          "label": "Dec 14",
+          "value": 0
+        },
+        {
+          "label": "Dec 15",
+          "value": 11
+        },
+        {
+          "label": "Dec 16*",
+          "value": 2533
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 1
+        },
+        {
+          "label": "6 PM",
+          "value": 0
+        },
+        {
+          "label": "7 PM",
+          "value": 0
+        },
+        {
+          "label": "8 PM",
+          "value": 1
+        },
+        {
+          "label": "9 PM",
+          "value": 0
+        },
+        {
+          "label": "10 PM",
+          "value": 0
+        },
+        {
+          "label": "11 PM",
+          "value": 0
+        },
+        {
+          "label": "12 AM",
+          "value": 0
+        },
+        {
+          "label": "1 AM",
+          "value": 0
+        },
+        {
+          "label": "2 AM",
+          "value": 0
+        },
+        {
+          "label": "3 AM",
+          "value": 0
+        },
+        {
+          "label": "4 AM",
+          "value": 0
+        },
+        {
+          "label": "5 AM",
+          "value": 0
+        },
+        {
+          "label": "6 AM",
+          "value": 0
+        },
+        {
+          "label": "7 AM",
+          "value": 0
+        },
+        {
+          "label": "8 AM",
+          "value": 0
+        },
+        {
+          "label": "9 AM",
+          "value": 0
+        },
+        {
+          "label": "10 AM",
+          "value": 0
+        },
+        {
+          "label": "11 AM",
+          "value": 0
+        },
+        {
+          "label": "12 PM",
+          "value": 0
+        },
+        {
+          "label": "1 PM",
+          "value": 108
+        },
+        {
+          "label": "2 PM",
+          "value": 986
+        },
+        {
+          "label": "3 PM",
+          "value": 888
+        },
+        {
+          "label": "4 PM",
+          "value": 550
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 2 PM Wednesday (986 posts)."
+    },
+    {
+      "id": "fema-minnesota-aid-freeze",
+      "title": "'Minnesota tolerates fraud, so no more FEMA money' — the aid freeze holds steady",
+      "side": "Right",
+      "momentum": 77,
+      "volumeIndex": 70.1,
+      "accelIndex": 100,
+      "coverageIndex": 60,
+      "posts24h": 2421,
+      "posts7d": 6542,
+      "priorDailyAvg": 686.8,
+      "accel": 3.53,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "FEMA Minnesota lang:en",
+      "sentiment": "Polarized; Democrats call it cruel collective punishment, supporters call it a fraud crackdown",
+      "sentimentNote": "Relevancy sample from about noon Monday to 7 AM ET Tuesday: breaking-news posts citing The New York Times and CNN, a widely liked post calling the freeze 'a cruel abuse of power,' a post framing it as a 'fraud crackdown,' and posts asking why aid was also denied to other states. This is a read of that sample, not a poll. Carried from this morning's read; not re-sampled this evening or this morning.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 2,421 posts in the 24 hours to 5 PM ET Wednesday on this query, 3.53× its usual pace of about 686.8 a day, vs 3,692 in this morning's window (to 7 AM ET Wednesday); 1,276 of them came in the last ten hours (7 AM to 5 PM ET). No new development found since the morning; volume eased. Background: Volume held near last evening's level; KSTP reports more questions than answers about what the freeze covers. Background: The administration froze all FEMA disaster funding for Minnesota and told staff to stop paying out aid, after months of accusations that the Democratic-led state tolerates fraud in federal programs (The New York Times, CNN). Gov. Tim Walz denounced the move (Star Tribune). Almost all the volume came after 7 PM ET Monday, when the story broke; the busiest hour was 8 PM ET.",
+      "talkingPoints": [
+        "Minnesota let fraud run wild, so taxpayers shouldn't keep paying.",
+        "Walz and the Somali fraud rings are why the state lost its aid.",
+        "No more blank checks for Democratic states that won't police their own programs."
+      ],
+      "amplifiers": "Administration officials and pro-administration news accounts framing it as a fraud crackdown; critics include Minnesota Democrats and Gov. Walz.",
+      "whyItWorks": "It ties a dry funding decision to the existing 'Minnesota fraud' and Somali storylines, so supporters already have the frame. 'Stop paying fraudsters' sounds like common sense, and it hides that the people cut off are disaster survivors.",
+      "audience": "Republican base voters, fiscal conservatives, and people already following the Minnesota fraud and Somali stories.",
+      "counter": "Disaster survivors aren't fraud suspects. Prosecute the fraud you can prove, and don't punish a whole state for it. Ask which other states have lost aid this way, and who decides.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 0
+        },
+        {
+          "label": "Dec 10",
+          "value": 0
+        },
+        {
+          "label": "Dec 11",
+          "value": 1
+        },
+        {
+          "label": "Dec 12",
+          "value": 1
+        },
+        {
+          "label": "Dec 13",
+          "value": 0
+        },
+        {
+          "label": "Dec 14",
+          "value": 177
+        },
+        {
+          "label": "Dec 15",
+          "value": 4298
+        },
+        {
+          "label": "Dec 16*",
+          "value": 2065
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 190
+        },
+        {
+          "label": "6 PM",
+          "value": 166
+        },
+        {
+          "label": "7 PM",
+          "value": 147
+        },
+        {
+          "label": "8 PM",
+          "value": 127
+        },
+        {
+          "label": "9 PM",
+          "value": 97
+        },
+        {
+          "label": "10 PM",
+          "value": 104
+        },
+        {
+          "label": "11 PM",
+          "value": 69
+        },
+        {
+          "label": "12 AM",
+          "value": 42
+        },
+        {
+          "label": "1 AM",
+          "value": 40
+        },
+        {
+          "label": "2 AM",
+          "value": 25
+        },
+        {
+          "label": "3 AM",
+          "value": 25
+        },
+        {
+          "label": "4 AM",
+          "value": 32
+        },
+        {
+          "label": "5 AM",
+          "value": 29
+        },
+        {
+          "label": "6 AM",
+          "value": 52
+        },
+        {
+          "label": "7 AM",
+          "value": 54
+        },
+        {
+          "label": "8 AM",
+          "value": 59
+        },
+        {
+          "label": "9 AM",
+          "value": 60
+        },
+        {
+          "label": "10 AM",
+          "value": 71
+        },
+        {
+          "label": "11 AM",
+          "value": 194
+        },
+        {
+          "label": "12 PM",
+          "value": 205
+        },
+        {
+          "label": "1 PM",
+          "value": 190
+        },
+        {
+          "label": "2 PM",
+          "value": 186
+        },
+        {
+          "label": "3 PM",
+          "value": 142
+        },
+        {
+          "label": "4 PM",
+          "value": 115
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 12 PM Wednesday (205 posts).",
+      "sources": [
+        {
+          "title": "Trump Administration Halts Disaster Aid to Minnesota",
+          "site": "The New York Times",
+          "href": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Trump administration cuts off disaster aid to Minnesota",
+          "site": "CNN",
+          "href": "https://www.cnn.com/2026/12/14/politics/trump-administration-halts-disaster-aid-minnesota",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Walz denounces the withholding of disaster funds to Minnesota",
+          "site": "Star Tribune",
+          "href": "https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "FEMA Halts Disaster Aid to Minnesota Amid Fraud Probe (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132656955453772163",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "Federal Emergency Management Agency halts disaster aid to Minnesota",
+          "site": "MPR News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.mprnews.org/story/2026/12/15/federal-emergency-management-agency-halts-disaster-aid-to-minnesota"
+        },
+        {
+          "title": "Tim Walz Slams Trump Admin Over Reports Minnesota Disaster Aid Halted",
+          "site": "Newsweek",
+          "date": "Dec 15, 2026",
+          "href": "https://www.newsweek.com/tim-walz-slams-trump-admin-over-reports-minnesota-disaster-aid-halted-12826662"
+        },
+        {
+          "title": "More questions than answers as FEMA freezes funds to Minnesota",
+          "site": "KSTP",
+          "href": "https://kstp.com/kstp-news/top-news/more-questions-than-answers-as-fema-freezes-funds-to-minnesota/"
+        }
+      ]
+    },
+    {
+      "id": "epstein-files-act-ii",
+      "title": "'He won't sign it' — Epstein Files Act II hits Trump's deadline today, and Massie says it becomes law without his signature",
+      "side": "Far Left",
+      "momentum": 62,
+      "volumeIndex": 81.4,
+      "accelIndex": 25,
+      "coverageIndex": 70,
+      "posts24h": 8495,
+      "posts7d": 76095,
+      "priorDailyAvg": 11266.7,
+      "accel": 0.75,
+      "outlets": 10,
+      "trendingUS": false,
+      "query": "Epstein (\"Transparency Act\" OR \"Files Act\" OR veto OR \"sign the bill\" OR \"signing\") (Trump OR Johnson OR House OR Senate) lang:en",
+      "sentiment": "Angry and accusatory toward Trump, with bipartisan frustration and 'pocket veto' speculation",
+      "sentimentNote": "Carried from last night's read and not re-sampled this morning: Relevancy sample of posts from 7:30 AM to 5 PM ET Monday: countdown posts, 'he has nothing to hide' sarcasm, and betting questions on whether he signs. A few MAGA-side posts repeat Trump's line that it is 'a Democrat problem.' This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 8,495 posts in the 24 hours to 5 PM ET Wednesday on this query, 0.75× its usual pace of about 11,266.7 a day, vs 7,045 in this morning's window (to 7 AM ET Wednesday); 6,098 of them came in the last ten hours (7 AM to 5 PM ET). Reuters and CNN report the Epstein Files Transparency Act II takes effect at midnight tonight without Trump's signature or veto; X News says Trump called the bill unnecessary. Volume rose again after the morning lull. Background: Today, Dec 16, is the last day for Trump to sign or veto the bill (USA Today). Rep. Thomas Massie told NewsNation Tuesday that he expects Trump not to sign and the bill to become law at the end of Wednesday, then be litigated; 'Trump's in CHECKMATE,' he posted. Background: The second Epstein files bill passed the Senate unanimously (CNN), and Trump still won't say whether he will sign or veto it before the Dec 16 deadline (USA Today, Newsweek). Volume is steady near its weekly pace and picked up again in the last eight hours.",
+      "talkingPoints": [
+        "It passed 419–4 and 100–0; Trump should sign it now.",
+        "Trump is hiding to avoid signing, and a veto or pocket veto would be a cover-up.",
+        "'A lot of time wasted' — Trump called survivors' access to files a waste of time.",
+        "If it becomes law without his signature, Democrats will subpoena Trump's Epstein ties.",
+        "Even Marjorie Taylor Greene says he is protecting his 'friends.'"
+      ],
+      "amplifiers": "Democratic and progressive accounts: @DemWomenCaucus, @MiDiamondDave, @aintscarylarry, @Andie00471; Rep. Robert Garcia; plus Republicans Rep. Thomas Massie (the bill's lead Republican voice) and Rep. Marjorie Taylor Greene. YouTube-title reposts ('Trump VANISHES to Avoid Signing…') from aggregators.",
+      "whyItWorks": "A deadline, a unanimous vote, and a president who will not answer a yes-or-no question give every post an easy frame: 'why won't he sign?' The 419–4 and 100–0 numbers make the pressure feel non-partisan, so the left can push it without looking partisan.",
+      "audience": "Democrats and independents focused on Epstein accountability, survivors and their advocates, and Massie-aligned Republicans and populist-right accounts who want the files out.",
+      "counter": "Stay accurate about the process: unsigned, the bill becomes law on Dec 17, so claims that a veto is certain are premature. Don't call a pocket veto a certainty until Congress's adjournment plans are clear. The strongest argument is the vote count and Trump's own earlier signature on the 2025 law.",
+      "factChecks": [
+        {
+          "claim": "Trump must sign Epstein Files Transparency Act II or it dies / he is vetoing it.",
+          "rating": "Not what the process says (Newsweek)",
+          "detail": "Trump has not said whether he will sign or veto. Presidents have 10 days, excluding Sundays; because the bill was delivered Dec 4, Dec 16 is the last day to act, and if he does nothing it becomes law Dec 17 (Newsweek). Posts raising a pocket veto depend on Congress adjourning before the window closes, which we have not seen confirmed.",
+          "href": "https://www.newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030",
+          "outlet": "Newsweek"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 604
+        },
+        {
+          "label": "Dec 10",
+          "value": 18435
+        },
+        {
+          "label": "Dec 11",
+          "value": 10133
+        },
+        {
+          "label": "Dec 12",
+          "value": 7821
+        },
+        {
+          "label": "Dec 13",
+          "value": 8047
+        },
+        {
+          "label": "Dec 14",
+          "value": 13072
+        },
+        {
+          "label": "Dec 15",
+          "value": 10134
+        },
+        {
+          "label": "Dec 16*",
+          "value": 7849
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 370
+        },
+        {
+          "label": "6 PM",
+          "value": 276
+        },
+        {
+          "label": "7 PM",
+          "value": 267
+        },
+        {
+          "label": "8 PM",
+          "value": 199
+        },
+        {
+          "label": "9 PM",
+          "value": 247
+        },
+        {
+          "label": "10 PM",
+          "value": 187
+        },
+        {
+          "label": "11 PM",
+          "value": 169
+        },
+        {
+          "label": "12 AM",
+          "value": 152
+        },
+        {
+          "label": "1 AM",
+          "value": 112
+        },
+        {
+          "label": "2 AM",
+          "value": 75
+        },
+        {
+          "label": "3 AM",
+          "value": 80
+        },
+        {
+          "label": "4 AM",
+          "value": 66
+        },
+        {
+          "label": "5 AM",
+          "value": 81
+        },
+        {
+          "label": "6 AM",
+          "value": 116
+        },
+        {
+          "label": "7 AM",
+          "value": 157
+        },
+        {
+          "label": "8 AM",
+          "value": 206
+        },
+        {
+          "label": "9 AM",
+          "value": 210
+        },
+        {
+          "label": "10 AM",
+          "value": 254
+        },
+        {
+          "label": "11 AM",
+          "value": 379
+        },
+        {
+          "label": "12 PM",
+          "value": 740
+        },
+        {
+          "label": "1 PM",
+          "value": 905
+        },
+        {
+          "label": "2 PM",
+          "value": 874
+        },
+        {
+          "label": "3 PM",
+          "value": 896
+        },
+        {
+          "label": "4 PM",
+          "value": 1477
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 4 PM Wednesday (1,477 posts).",
+      "sources": [
+        {
+          "title": "Epstein Files Update: Everything Trump Has Said as Signature Deadline Looms",
+          "site": "Newsweek",
+          "href": "https://www.newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030"
+        },
+        {
+          "title": "Trump won't say whether he will sign or veto second Epstein files bill",
+          "site": "USA Today",
+          "href": "https://www.usatoday.com/story/news/politics/2026/12/04/epstein-files-bill-trump/93085147007/",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "title": "Trump faces December 16 deadline on Epstein files bill",
+          "site": "Periskopi",
+          "href": "https://periskopi.com/en/2026/12/trump-faces-december-16-deadline-epstein-files-bill-1419fd"
+        },
+        {
+          "title": "Trump Delays Signing Bipartisan Epstein Files Transparency Act II (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2131151156625678645",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "Trump Delays Signing Epstein Files Transparency Act II Amid Clock Ticking (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132147128789283208",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Greene suggests Trump is withholding signature on Epstein bill to protect 'friends'",
+          "site": "The Hill",
+          "href": "https://thehill.com/homenews/house/6277703-greene-claims-trump-protecting-friends/",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "Trump Brushes Off Signing New Epstein Files Bill: 'Time Wasted'",
+          "site": "Rolling Stone",
+          "href": "https://www.rollingstone.com/politics/politics-news/trump-brushes-off-signing-epstein-transparency-act-1235673408/",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "title": "Trump Has Not Signed Epstein Files Transparency Act II as Dec. 16 Veto Window Nears",
+          "site": "Wisevoter",
+          "href": "https://wisevoter.com/world/us/2026/12/14/trump-epstein-files-transparency-act-unsigned",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "H.R.185 — Epstein Files Transparency Act II",
+          "site": "Congress.gov",
+          "href": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        {
+          "title": "@DemWomenCaucus: 'Listen to the people for once, Trump. Sign the bill…'",
+          "site": "X",
+          "href": "https://x.com/DemWomenCaucus/status/2132151061494534158",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@MiDiamondDave: 'If he does nothing, it becomes law anyway. So why not sign it and own the win?'",
+          "site": "X",
+          "href": "https://x.com/MiDiamondDave/status/2132183940978909270",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@aintscarylarry: 'flees to Mar-a-Lago for 23 DAYS without signing…' (accusation)",
+          "site": "X",
+          "href": "https://x.com/aintscarylarry/status/2132169547361005896",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@ROOZVA: 'Trump has until December 16 to sign or veto it.'",
+          "site": "X",
+          "href": "https://x.com/ROOZVA/status/2132499483800076363",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@ArtCandee on the Epstein Files Transparency Act II 10-day clock",
+          "site": "X",
+          "href": "https://x.com/ArtCandee/status/2132460336792183118",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Trump says he is looking at Epstein files enforcement bill",
+          "site": "Reuters",
+          "date": "Dec 10, 2026",
+          "href": "https://www.reuters.com/world/us/trump-says-he-is-looking-epstein-files-enforcement-bill-2026-12-10/"
+        },
+        {
+          "title": "Today marks final chance for Trump to sign or veto Epstein files bill",
+          "site": "USA Today",
+          "date": "Dec 16, 2026",
+          "href": "https://www.usatoday.com/story/news/politics/2026/12/16/donald-trump-epstein-files-transparency-act-ii-deadline/93242978007/"
+        },
+        {
+          "title": "Epstein files legislation will pass without Trump's signature: Massie",
+          "site": "NewsNation",
+          "date": "Dec 15, 2026",
+          "href": "https://www.newsnationnow.com/us-news/epstein-files-bill-pass-without-trump-massie/"
+        },
+        {
+          "title": "Law requiring release of Epstein files takes effect at midnight without Trump action",
+          "site": "Reuters",
+          "date": "Dec 16, 2026",
+          "href": "https://www.reuters.com/legal/government/new-epstein-files-law-set-take-effect-midnight-without-trump-action-2026-12-16/"
+        },
+        {
+          "title": "New Epstein files bill will become law if Trump doesn't act by midnight, Massie says",
+          "site": "CNN",
+          "date": "Dec 16, 2026",
+          "href": "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump"
+        },
+        {
+          "title": "Epstein Files Transparency Act II Set to Become Law Without Trump's Signature",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2132863955060355338"
+        }
+      ]
+    },
+    {
+      "id": "trump-somalis-thrown-out",
+      "title": "'Somalis should be thrown out' — the Minnesota attack line holds near its weekly pace",
+      "side": "Right",
+      "momentum": 53,
+      "volumeIndex": 70.2,
+      "accelIndex": 18.7,
+      "coverageIndex": 60,
+      "posts24h": 2442,
+      "posts7d": 28721,
+      "priorDailyAvg": 4379.8,
+      "accel": 0.56,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "(Somali OR Somalis) (Minnesota OR \"thrown out\" OR welfare OR \"public assistance\") lang:en",
+      "sentiment": "Hostile toward Somali Minnesotans among the Right's top posts, with a large counter-stream of corrections and Grok replies",
+      "sentimentNote": "Carried from last night's read and not re-sampled this morning: Relevancy sample of posts from 7 AM ET Sunday to 7 AM ET Monday: most of the sample sits under a @KatieMiller post from 8:46 AM ET Sunday ('90% of Somalis in Minnesota are on government welfare,' about 8,600 likes and 860 replies when we read it). Right-leaning replies call it a 'Somali mafia (80% on public assistance)' that Democrats protect (@frlarson). Pushback cites the state demographer's 8% cash-assistance figure ('95% are American citizens… you're counting children's health insurance as welfare,' @LawTimesDaily; @BeebleBoxer; @xtrae23). Roughly half the sample is Grok replies giving the CIS 81% (Medicaid, SNAP or cash) and state-demographer 84% figures and noting that cash aid alone is far lower. This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 2,442 posts in the 24 hours to 5 PM ET Wednesday on this query, 0.56× its usual pace of about 4,379.8 a day, vs 3,012 in this morning's window (to 7 AM ET Wednesday); 1,098 of them came in the last ten hours (7 AM to 5 PM ET). Cooling: well under its weekly pace with no new development found. Background: Slightly down from last evening; the FEMA freeze and the Pretti charge keep Minnesota in the Right's frame. Background: Posts on Trump's attack on Somali Minnesotans are down from the weekend but still above the weekly pace. The administration's freeze on FEMA disaster aid to Minnesota, citing fraud (separate card), gives the 'Minnesota fraud' frame a new hook. Earlier fact-checks still apply (FactCheck.org on the welfare figures).",
+      "talkingPoints": [
+        "Ninety percent of Somalis in Minnesota are on government welfare (Katie Miller's post).",
+        "Minnesota's fraud cases show a Somali 'mafia' stealing billions while Democrats provide cover.",
+        "Stop all public assistance to Somalis and deport the ones who committed fraud.",
+        "The federal government should freeze or cut Minnesota's funding — Vought says 'major actions' are coming.",
+        "On the other side: most Somali Minnesotans are citizens, and the high figures count Medicaid and SNAP, not cash welfare."
+      ],
+      "amplifiers": "Right-wing and populist: @KatieMiller (the post drawing most of the replies), @frlarson, and OMB Director Russ Vought (Saturday post on Minnesota). Counter-voices: @LawTimesDaily, @BeebleBoxer and @xtrae23 citing the state demographer. Grok replies make up a large share of matched posts.",
+      "whyItWorks": "A big, round, easily repeated number ('90%') is attached to a real, charged story: Minnesota's federal fraud prosecutions. The numbers are contested in a way that keeps both sides posting, because the CIS figure counts Medicaid and SNAP while the state demographer's 8% counts only cash public-assistance income. Vought's threat of 'major actions' gives it a federal news peg.",
+      "audience": "Immigration-restriction and anti-fraud Republicans, MAGA-aligned accounts, and Minnesotans angry about the fraud cases. The correcting side is Minnesota Democrats, Somali Americans, and fact-checking accounts.",
+      "counter": "Separate the fraud prosecutions from an entire community: most Somali Minnesotans are U.S. citizens, and the figures in circulation measure different things. Hold the administration to naming what 'major actions' means before they touch benefits for people who are not accused of anything. Point to the actual fraud cases and who was charged, not to ancestry.",
+      "factChecks": [
+        {
+          "claim": "'80% of Somalis in Minnesota are on welfare.'",
+          "rating": "Depends on the definition (FactCheck.org, Dec. 2025)",
+          "detail": "The Center for Immigration Studies said 81% of Somali immigrant households in Minnesota use some welfare (cash, SNAP or Medicaid). Minnesota's state demographer told FactCheck.org that about 8% of people with Somali ancestry reported certain public-assistance income in 2019–2023 data, while 84% used cash assistance, SNAP, Medicaid, or a mix, mostly Medicaid. The 80% figure counts Medicaid; it is not the share on cash welfare.",
+          "href": "https://www.factcheck.org/2025/12/probing-trumps-verbal-attack-on-somalis/",
+          "outlet": "FactCheck.org"
+        },
+        {
+          "claim": "Somalis have 'completely taken over' Minnesota.",
+          "rating": "False (The Cross Check, Nov. 26, 2026)",
+          "detail": "The Cross Check's fact-check of Trump's claim says Somalis are about 1.9% of Minnesota residents.",
+          "href": "https://thecrosscheck.org/factcheck/2026-11-26-somalis-took-over-minnesota/",
+          "outlet": "The Cross Check"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 115
+        },
+        {
+          "label": "Dec 10",
+          "value": 1237
+        },
+        {
+          "label": "Dec 11",
+          "value": 1306
+        },
+        {
+          "label": "Dec 12",
+          "value": 807
+        },
+        {
+          "label": "Dec 13",
+          "value": 11977
+        },
+        {
+          "label": "Dec 14",
+          "value": 7858
+        },
+        {
+          "label": "Dec 15",
+          "value": 3293
+        },
+        {
+          "label": "Dec 16*",
+          "value": 2128
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 131
+        },
+        {
+          "label": "6 PM",
+          "value": 183
+        },
+        {
+          "label": "7 PM",
+          "value": 178
+        },
+        {
+          "label": "8 PM",
+          "value": 178
+        },
+        {
+          "label": "9 PM",
+          "value": 145
+        },
+        {
+          "label": "10 PM",
+          "value": 118
+        },
+        {
+          "label": "11 PM",
+          "value": 88
+        },
+        {
+          "label": "12 AM",
+          "value": 63
+        },
+        {
+          "label": "1 AM",
+          "value": 56
+        },
+        {
+          "label": "2 AM",
+          "value": 28
+        },
+        {
+          "label": "3 AM",
+          "value": 30
+        },
+        {
+          "label": "4 AM",
+          "value": 43
+        },
+        {
+          "label": "5 AM",
+          "value": 45
+        },
+        {
+          "label": "6 AM",
+          "value": 58
+        },
+        {
+          "label": "7 AM",
+          "value": 88
+        },
+        {
+          "label": "8 AM",
+          "value": 118
+        },
+        {
+          "label": "9 AM",
+          "value": 92
+        },
+        {
+          "label": "10 AM",
+          "value": 92
+        },
+        {
+          "label": "11 AM",
+          "value": 102
+        },
+        {
+          "label": "12 PM",
+          "value": 108
+        },
+        {
+          "label": "1 PM",
+          "value": 89
+        },
+        {
+          "label": "2 PM",
+          "value": 125
+        },
+        {
+          "label": "3 PM",
+          "value": 123
+        },
+        {
+          "label": "4 PM",
+          "value": 161
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 6 PM Tuesday (183 posts).",
+      "sources": [
+        {
+          "title": "Russ Vought vows 'major actions' in Minnesota",
+          "site": "Newsweek",
+          "href": "https://www.newsweek.com/russ-vought-vows-minnesota-crackdown-major-actions-will-be-announced-12820554",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "OMB Director Russ Vought Teases Big Crackdown on Minnesota Fraud and Waste: 'Major Actions Coming!'",
+          "site": "WLT Report",
+          "href": "https://wltreport.com/2026/12/12/omb-director-russ-vought-teases-big-crackdown-on-minnesota-fraud-and-waste-major-actions-coming/",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "title": "Trump administration announces expanded 'War on Fraud' initiative in Minnesota following raids, new federal charges",
+          "site": "WDAY Radio",
+          "href": "https://www.wdayradionow.com/news/regional-news/trump-administration-announces-expanded-war-on-fraud-initiative-in-minnesota-following-raids-new-federal-charges/"
+        },
+        {
+          "title": "Probing Trump's Verbal Attack on Somalis",
+          "site": "FactCheck.org",
+          "href": "https://www.factcheck.org/2025/12/probing-trumps-verbal-attack-on-somalis/",
+          "date": "Dec 9, 2025"
+        },
+        {
+          "title": "Trump's claim that Somalis 'took over' Minnesota is false; they are 1.9% of residents",
+          "site": "The Cross Check",
+          "href": "https://thecrosscheck.org/factcheck/2026-11-26-somalis-took-over-minnesota/",
+          "date": "Nov 26, 2026"
+        },
+        {
+          "title": "Somali Immigrants in Minnesota (CIS report)",
+          "site": "Center for Immigration Studies",
+          "href": "https://cis.org/Report/Somali-Immigrants-Minnesota"
+        },
+        {
+          "title": "Somali Student's Speech Sparks Immigration Debate in Minnesota (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132006998069711144",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@KatieMiller: '90% of Somalis in Minnesota are on government welfare.'",
+          "site": "X",
+          "href": "https://x.com/KatieMiller/status/2132109984662245493",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@LawTimesDaily: 'Some inconvenient facts, Katie: 95% are American citizens…'",
+          "site": "X",
+          "href": "https://x.com/LawTimesDaily/status/2132268228940341503",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@grok: CIS 81% and state demographer 84% figures; 'cash assistance alone is far lower'",
+          "site": "X",
+          "href": "https://x.com/grok/status/2132129571713544655",
+          "date": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "id": "trump-tower-hanoi-trade-deal",
+      "title": "'Trump Tower first, trade deal second' — the Hanoi story keeps easing",
+      "side": "Far Left",
+      "momentum": 53,
+      "volumeIndex": 60.7,
+      "accelIndex": 29.7,
+      "coverageIndex": 70,
+      "posts24h": 850,
+      "posts7d": 6557,
+      "priorDailyAvg": 951.2,
+      "accel": 0.89,
+      "outlets": 8,
+      "trendingUS": false,
+      "query": "(\"Trump Tower\" Hanoi) OR (Vietnam (\"trade deal\" OR tariffs) (\"Trump Tower\" OR corruption OR conflict)) lang:en",
+      "sentiment": "Sarcastic and accusatory ('nothing shady happening here'), focused on corruption",
+      "sentimentNote": "Carried from last night's read and not re-sampled this morning: Relevancy sample of posts from 7:30 AM to 5 PM ET Monday: mostly 'corruption and self-dealing' framing from anti-Trump accounts, plus neutral trade-deal news. One reply says Vietnam's leader met Eric Trump to approve the tower; we did not verify that. This is a read of that sample, not a poll.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 850 posts in the 24 hours to 5 PM ET Wednesday on this query, 0.89× its usual pace of about 951.2 a day, vs 996 in this morning's window (to 7 AM ET Wednesday); 445 of them came in the last ten hours (7 AM to 5 PM ET). Cooling: below its weekly pace with no new development found. Background: Down again from last evening; the corruption frame is moving to the Doral/G20 exchange with Kaitlan Collins (separate card). Background: The U.S. and Vietnam signed a trade deal after Vietnam approved a roughly $920 million Trump Tower in Hanoi (Forbes, Time, AP). Newsweek reports the deal comes with two towers and a golf resort. The left frames it as open corruption; this query's busiest hour was 4 PM ET Monday, as the signing was reported.",
+      "talkingPoints": [
+        "Raise tariffs, get a Trump Tower, then sign the deal — that's the pattern.",
+        "Vietnam handed over the tower approval in Miami the day before the trade deal signing, at Trump's own resort.",
+        "The G20 at Doral is a Trump family business event.",
+        "Democrats should investigate foreign deals that enrich the president's family when they take Congress in January."
+      ],
+      "amplifiers": "Left and anti-Trump accounts: @WUTangKids (309K followers), @highbrow_nobrow / The Intellectualist (291K), @sethbannon (41K), @Penny9569, @karolcummins. Mainstream coverage from the NYT, Reuters, Forbes and the AP.",
+      "whyItWorks": "The sequence is documented by mainstream outlets and easy to tell in one sentence: tariffs, tower, deal. It needs no insider knowledge, and the G20 being held at Trump's own resort adds a visual of self-dealing.",
+      "audience": "Democrats and independents worried about corruption, good-government voters, and progressives pushing for investigations in the new Congress.",
+      "counter": "This one is well sourced — keep it that way. Stick to the documented timeline (NYT Dec 7, approval handed over Dec 13, signing at Doral) and avoid claiming a proven quid pro quo. Ask for the trade deal's text and the Trump Organization's licensing terms, and frame it as a test for the incoming Democratic committees.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 75
+        },
+        {
+          "label": "Dec 10",
+          "value": 112
+        },
+        {
+          "label": "Dec 11",
+          "value": 31
+        },
+        {
+          "label": "Dec 12",
+          "value": 84
+        },
+        {
+          "label": "Dec 13",
+          "value": 701
+        },
+        {
+          "label": "Dec 14",
+          "value": 3097
+        },
+        {
+          "label": "Dec 15",
+          "value": 1669
+        },
+        {
+          "label": "Dec 16*",
+          "value": 788
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 37
+        },
+        {
+          "label": "6 PM",
+          "value": 25
+        },
+        {
+          "label": "7 PM",
+          "value": 26
+        },
+        {
+          "label": "8 PM",
+          "value": 30
+        },
+        {
+          "label": "9 PM",
+          "value": 34
+        },
+        {
+          "label": "10 PM",
+          "value": 22
+        },
+        {
+          "label": "11 PM",
+          "value": 36
+        },
+        {
+          "label": "12 AM",
+          "value": 34
+        },
+        {
+          "label": "1 AM",
+          "value": 30
+        },
+        {
+          "label": "2 AM",
+          "value": 31
+        },
+        {
+          "label": "3 AM",
+          "value": 24
+        },
+        {
+          "label": "4 AM",
+          "value": 18
+        },
+        {
+          "label": "5 AM",
+          "value": 18
+        },
+        {
+          "label": "6 AM",
+          "value": 40
+        },
+        {
+          "label": "7 AM",
+          "value": 52
+        },
+        {
+          "label": "8 AM",
+          "value": 62
+        },
+        {
+          "label": "9 AM",
+          "value": 54
+        },
+        {
+          "label": "10 AM",
+          "value": 50
+        },
+        {
+          "label": "11 AM",
+          "value": 46
+        },
+        {
+          "label": "12 PM",
+          "value": 40
+        },
+        {
+          "label": "1 PM",
+          "value": 34
+        },
+        {
+          "label": "2 PM",
+          "value": 32
+        },
+        {
+          "label": "3 PM",
+          "value": 51
+        },
+        {
+          "label": "4 PM",
+          "value": 24
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 8 AM Wednesday (62 posts).",
+      "sources": [
+        {
+          "title": "Trump Signs Trade Deal With Vietnam After Trump Tower Approved In Hanoi",
+          "site": "Forbes",
+          "href": "https://www.forbes.com/sites/zacharyfolk/2026/12/14/trump-signs-trade-deal-with-vietnam-after-trump-tower-approved-in-hanoi/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower",
+          "site": "Time",
+          "href": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "Trump's Communist Trade Deal Comes With 2 New Towers and a Golf Resort",
+          "site": "Newsweek",
+          "href": "https://www.newsweek.com/trumps-communist-trade-deal-comes-with-2-new-towers-and-a-golf-resort-12823672"
+        },
+        {
+          "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+          "site": "The New York Times",
+          "href": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade pact",
+          "site": "Reuters",
+          "href": "https://www.reuters.com/business/aerospace-defense/vietnam-announces-boeing-deals-approval-trump-tower-ahead-us-trade-agreement-2026-12-14/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Vietnam Confirms Approval Of $920 Million Trump Tower Ahead Of U.S. Trade Deal Signing",
+          "site": "Forbes",
+          "href": "https://www.forbes.com/sites/siladityaray/2026/12/14/vietnam-confirms-approval-of-920-million-trump-tower-ahead-of-us-trade-deal-signing/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "86-story Trump Tower project receives investment approval in Hanoi",
+          "site": "Tuoi Tre News",
+          "href": "https://news.tuoitre.vn/86-story-trump-tower-project-receives-investment-approval-in-hanoi-103261214110930969.htm",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Trump to sign Vietnam trade deal days after $919M Trump Tower unveiled in Hanoi",
+          "site": "New York Post",
+          "href": "https://nypost.com/2026/12/12/world-news/trump-to-sign-vietnam-trade-deal-at-miami-g20-summit-after-trump-tower-announcement/",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "title": "Trump Set to Sign Vietnam Trade Deal at G20 in Miami (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132164941184446556",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@WUTangKids: 'prob just a coincidence… definitely nothing shady happening here'",
+          "site": "X",
+          "href": "https://x.com/WUTangKids/status/2132116595694883098",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "@highbrow_nobrow: 'Trump to Sign Vietnam Trade Deal Days After Hanoi Fast-Tracks $919M Trump Tower'",
+          "site": "X",
+          "href": "https://x.com/highbrow_nobrow/status/2132136626163753432",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "title": "US, Vietnam sign trade deal that ends nearly all tariffs on US goods",
+          "site": "The Boston Globe",
+          "href": "https://www.bostonglobe.com/2026/12/14/world/vietnam-trade-deal-trump-g20/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@ag_hodl: '5 days ago, Vietnam fast-tracked approval for a $1B Trump tower… today, trump announces no tariffs'",
+          "site": "X",
+          "href": "https://x.com/ag_hodl/status/2132585217386811824",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "id": "comey-case-dismissed",
+      "title": "'Comey walks again — two-tier justice' — the dismissal cools fast as the Pretti charge takes over",
+      "side": "Right",
+      "momentum": 52,
+      "volumeIndex": 66.5,
+      "accelIndex": 16.3,
+      "coverageIndex": 70,
+      "posts24h": 1618,
+      "posts7d": 21435,
+      "priorDailyAvg": 3302.8,
+      "accel": 0.49,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "Comey (dismissed OR dismisses OR dismissal OR McFadden OR \"statute of limitations\" OR \"two-tiered\" OR \"two tier\") lang:en",
+      "sentiment": "Angry and cynical on the right ('two-tier justice'); relieved or mocking on the left; much of it straight breaking news",
+      "sentimentNote": "Relevancy sample of original posts from about noon Monday to 7 AM ET Tuesday: breaking-news posts on the McFadden ruling, a post saying 'you can't convince me the system wasn't designed like this,' a Libs of TikTok repost, and posts noting that Trump says the fight isn't over. This is a read of that sample, not a poll. Carried from this morning's read; not re-sampled this evening or this morning.",
+      "summary": "Evening update (Dec 16, 5 PM ET): 1,618 posts in the 24 hours to 5 PM ET Wednesday on this query, 0.49× its usual pace of about 3,302.8 a day, vs 5,404 in this morning's window (to 7 AM ET Wednesday); 340 of them came in the last ten hours (7 AM to 5 PM ET). Cooling: well under its weekly pace with no new development found. Background: Volume fell by about two-thirds from last evening's window as the story aged; no new court action was reported overnight. Background: Judge Trevor McFadden dismissed the leak case Monday because the five-year statute of limitations had run (Politico, CBS News, The Washington Post, ABC News). The busiest hour was 4 PM ET Monday as the ruling broke. Right-wing accounts frame it as proof of a rigged 'two-tier' system and note that Trump says the fight isn't over; most of the volume is breaking-news reposts.",
+      "talkingPoints": [
+        "Comey leaked classified information and got off on a technicality.",
+        "Two-tier justice: Trump's enemies are never held accountable.",
+        "The system was designed to run out the clock on the deep state's crimes.",
+        "The fight isn't over — DOJ should appeal or bring new charges."
+      ],
+      "amplifiers": "Right-leaning news aggregators and accounts (@ConstitustionX, @realBruceSnyder, @ElectionWiz, @WatchSalemNews), Libs of TikTok (per a post citing it), and legal reporters such as Politico's Kyle Cheney whose posts are quoted on both sides.",
+      "whyItWorks": "Comey is the Right's best-known symbol of the 'weaponized' FBI, and a dismissal on a deadline rather than the facts lets supporters say he was never cleared. It plugs straight into the 'two-tier justice' story, and it lands while the White House keeps releasing declassified Crossfire Hurricane documents (X News).",
+      "audience": "Trump supporters who followed the Russia-investigation fight, and conservatives who distrust the FBI and DOJ.",
+      "counter": "The judge is a Trump appointee, and the ruling is about time limits the department chose to run up against, not a finding that the system protected Comey. It is the third failed attempt to charge him. Point to the ruling itself rather than arguing about what Comey did.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 9*",
+          "value": 2
+        },
+        {
+          "label": "Dec 10",
+          "value": 13
+        },
+        {
+          "label": "Dec 11",
+          "value": 6
+        },
+        {
+          "label": "Dec 12",
+          "value": 17
+        },
+        {
+          "label": "Dec 13",
+          "value": 6
+        },
+        {
+          "label": "Dec 14",
+          "value": 8274
+        },
+        {
+          "label": "Dec 15",
+          "value": 11946
+        },
+        {
+          "label": "Dec 16*",
+          "value": 1171
+        }
+      ],
+      "hourly": [
+        {
+          "label": "5 PM",
+          "value": 252
+        },
+        {
+          "label": "6 PM",
+          "value": 195
+        },
+        {
+          "label": "7 PM",
+          "value": 170
+        },
+        {
+          "label": "8 PM",
+          "value": 123
+        },
+        {
+          "label": "9 PM",
+          "value": 115
+        },
+        {
+          "label": "10 PM",
+          "value": 90
+        },
+        {
+          "label": "11 PM",
+          "value": 75
+        },
+        {
+          "label": "12 AM",
+          "value": 57
+        },
+        {
+          "label": "1 AM",
+          "value": 43
+        },
+        {
+          "label": "2 AM",
+          "value": 32
+        },
+        {
+          "label": "3 AM",
+          "value": 28
+        },
+        {
+          "label": "4 AM",
+          "value": 23
+        },
+        {
+          "label": "5 AM",
+          "value": 35
+        },
+        {
+          "label": "6 AM",
+          "value": 40
+        },
+        {
+          "label": "7 AM",
+          "value": 48
+        },
+        {
+          "label": "8 AM",
+          "value": 44
+        },
+        {
+          "label": "9 AM",
+          "value": 50
+        },
+        {
+          "label": "10 AM",
+          "value": 40
+        },
+        {
+          "label": "11 AM",
+          "value": 27
+        },
+        {
+          "label": "12 PM",
+          "value": 25
+        },
+        {
+          "label": "1 PM",
+          "value": 24
+        },
+        {
+          "label": "2 PM",
+          "value": 17
+        },
+        {
+          "label": "3 PM",
+          "value": 46
+        },
+        {
+          "label": "4 PM",
+          "value": 19
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 5:00 PM ET Tuesday, Dec 15, through 5:00 PM ET Wednesday, Dec 16. The first '5 PM' bar is Tuesday; the last '4 PM' bar is Wednesday. The busiest hour was 5 PM Tuesday (252 posts).",
+      "sources": [
+        {
+          "title": "Federal charges accusing James Comey of leaking to media are dismissed",
+          "site": "The Washington Post",
+          "href": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Judge tosses charges against James Comey over alleged classified info leak",
+          "site": "Politico",
+          "href": "https://www.politico.com/news/2026/12/14/james-comey-classified-information-case-charges-ruling",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+          "site": "ABC News",
+          "href": "https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Judge dismisses DOJ's latest attempt to charge James Comey",
+          "site": "CBS News",
+          "href": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
+          "site": "The New York Times",
+          "href": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Judge throws out charges accusing former FBI Director James Comey of leaking sensitive information",
+          "site": "CNN",
+          "href": "https://www.cnn.com/2026/12/14/politics/judge-throws-out-doj-charge-against-james-comey",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Court Dismisses Classified Document Case Against James Comey",
+          "site": "Reason (Volokh Conspiracy)",
+          "href": "https://reason.com/volokh/2026/12/14/court-dismisses-classified-document-case-against-james-comey/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Judge Trevor McFadden dismisses criminal case against James Comey (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132582010594173383",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@kyledcheney: 'BREAKING: Judge McFadden has dismissed the last-minute charges against James COMEY…'",
+          "site": "X",
+          "href": "https://x.com/kyledcheney/status/2132573353689145840",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "@RPublic2: 'There is zero accountability…'",
+          "site": "X",
+          "href": "https://x.com/RPublic2/status/2132587786733756927",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    }
+  ]
+}
