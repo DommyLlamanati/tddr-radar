@@ -1,0 +1,3393 @@
+{
+  "id": "2026-12-18",
+  "updatedAt": "2026-12-18T07:20:00-05:00",
+  "updatedLabel": "Friday, Dec 18, 2026, 7:20 AM ET",
+  "timezone": "America/New_York",
+  "title": "TDDR Rising Narratives — Friday morning, Dec 18",
+  "summary": "A snapshot of opposition narratives from the Right and the Far Left as of 7:20 AM ET Friday, Dec 18, 2026. Built for TDDR (Too Dumb Didn't Read). Comparisons are against Thursday evening's snapshot (Dec 17, 5:30 PM ET); the two 24-hour windows overlap by 10 hours. The set is 16 narratives (9 Right, 7 Far Left): thirteen carried and re-counted with the same queries, three new ones (Rep. Thomas Massie and critics using Trump's own Laken Riley Act to undercut his Epstein veto defense, former DNI Tulsi Gabbard breaking with Trump over the Epstein override, and the Right's attack on 197 House Democrats over the H.Res. 1696 staff background-check vote), and two dropped as they faded below 900 posts (#TrumpIsARussianAsset at 677 and Trump vs. Kaitlan Collins at 477). The dominant story remains the Epstein Files Transparency Act II (322,379 posts), now shifting from Congress's 415–5 / 98–1 override into federal court as survivors sue and Deputy AG Todd Blanche threatens a constitutional challenge. Overnight surges hit Howard Lutnick's Nvidia hearing (52,379, up 41%), Tommy Tuberville's lone 'no' vote (27,572, more than doubled), Pete Hegseth's Atlantic Pentagon report (10,066, nearly tripled), and Minnesota's FEMA aid freeze (2,883, more than doubled after FEMA officials told the Washington Post there is 'no known fraud').",
+  "trends": {
+    "pulledAtLabel": "Friday, Dec 18, 2026, about 7:13 AM ET",
+    "names": [
+      "AmFest",
+      "Tulsi",
+      "Laken Riley Act",
+      "RED Friday",
+      "Dennis Prager"
+    ],
+    "detail": "U.S. trends were pulled at about 7:13 AM ET with x.get_trends_by_woeid (WOEID 23424977, max 50; 50 returned). Marvel's Avengers: Doomsday flooded more than half the morning list ('#AvengersDoomsday' at 252,586, 'Thor' at 151,701, 'Loki' at 149,212, 'Secret Wars' at 141,642, 'Steve Rogers' at 109,848), pushing Thursday's Epstein terms off the top 50. Political and near-political entries still holding spots were 'AmFest' (9,552), 'Tulsi' (5,135), 'Laken Riley Act' (4,805), 'RED Friday' (2,134), 'Dennis Prager' (2,080), and 'Remember Everyone Deployed' (no count shown)."
+  },
+  "countsPulledLabel": "Post counts pulled at about 7:13–7:15 AM ET Friday; post samples, X News summaries and web coverage read at about 7:13–7:18 AM ET",
+  "hottestQueryDetail": "the Epstein Files Act II query (322,379 posts in the last 24 hours, edging above last evening's 317,018 as survivors filed suit and DOJ threatened a court challenge); next were Howard Lutnick's Senate hearing (52,379, up 41%), Tommy Tuberville's lone 'no' vote (27,572, more than doubled), Pete Hegseth's Atlantic Pentagon report (10,066, nearly tripled), and the Laken Riley Act Epstein-precedent debate (4,901).",
+  "factCheckOutletsDetail": "New this morning: The Washington Post's report that FEMA officials found 'no known fraud' in Minnesota disaster aid (contradicting the freeze rationale) and Congress.gov's roll-call context on H.Res. 1696 (the bill won a 220–202 majority but failed the two-thirds suspension threshold). Earlier items stay on their carried cards (PolitiFact on Trump's Epstein veto memo, 18 U.S.C. § 611 on noncitizen voting, Lawfare on the Pretti charge, DOJ's 2021 Byrd decision, BBC on the Carroll appeal).",
+  "oppositionNote": {
+    "lead": "What 'opposition' means here",
+    "body": "Right = narratives the Right is pushing against Democrats, immigrants, Democratic-run places and Trump's perceived enemies after the Democratic midterm wave. Far Left = pressure and attacks from the party's left on Trump, his Cabinet and Democratic leaders. New this evening: three on the anti-Trump/left side (Howard Lutnick's Nvidia chip hearing, Tommy Tuberville's lone 'no' vote on the Epstein override, and The Atlantic's report on Pete Hegseth) and one on the Right (173 House Democrats voting against the H.J.Res. 152 citizen-only voting amendment). The Epstein override and Lutnick queries are broad and include bipartisan voices and news, so volume is not agreement with either frame."
+  },
+  "methodology": [
+    "Last updated Friday, Dec 18, 2026, 7:20 AM ET. This is a research snapshot for TDDR, not a live API, and it will go stale. U.S. X trends were pulled at about 7:13 AM ET. The previous snapshot is Thursday evening's (Dec 17, 5:30 PM ET), kept in the archive and not overwritten, so all 'vs previous' comparisons on the site are against Dec 17 PM. Its 24-hour window ran 5 PM ET Wednesday to 5 PM ET Thursday; this one runs 7 AM ET Thursday to 7 AM ET Friday, so the windows share 10 hours. Thirteen cards were carried and re-counted with their earlier queries so momentum compares like with like; three are new; #TrumpIsARussianAsset (677) and Trump vs. Kaitlan Collins (477) were dropped as they faded below 900 posts.",
+    "Score = 50% volume index + 30% acceleration index + 20% coverage index. Volume index is 100 × log10(1 + last-24h posts) / log10(1 + the highest last-24h count in this set); the highest this morning is the Epstein query at 322,379, so volume indices are scaled to that ceiling. Acceleration index is 100 × min(last-24h / prior daily average, 3) / 3. Prior daily average is (seven-day total − last 24h) / 6. Coverage index is 70 × min(outlets, 7) / 7, plus 30 if the topic was on the U.S. X trends list when we pulled it; 'outlets' counts the distinct news and fact-check outlets we linked or confirmed for the card (official pages and X are not counted).",
+    "Counts are query matches from X recent-search counts, not unique posts or unique users, and queries can overlap (the Epstein, Tuberville, Laken Riley Act, and Tulsi queries share posts; the Babbitt and Pretti queries share posts). Replies are included. Sentiment is a qualitative label from relevancy-sorted samples of original posts for the three new cards plus Epstein, Hegseth, and FEMA Minnesota (7 AM ET Thursday to 7 AM ET Friday); other carried cards keep their earlier read. No metric in this snapshot is estimated: every count comes from X's counts endpoint."
+  ],
+  "formula": {
+    "volumeWeight": 0.5,
+    "accelWeight": 0.3,
+    "coverageWeight": 0.2,
+    "volumeCeilingPosts": 322379,
+    "accelCap": 3,
+    "coverageOutletCap": 7,
+    "coverageOutletPoints": 70,
+    "trendBonus": 30,
+    "last24hWindow": "7:00 AM ET Dec 17, 2026 through 7:00 AM ET Dec 18, 2026 (exactly 24 hours)",
+    "sevenDayWindow": "a 167-hour window from 8:00 AM ET Dec 11, 2026, through 7:00 AM ET Dec 18, 2026"
+  },
+  "chartCaption": "Scores are the composite described in the methodology. Compare with the last-24-hour volume chart.",
+  "volumeChartCaption": "X query matches from 5:00 PM ET Dec 16 through 5:00 PM ET Dec 17 (not unique across narratives).",
+  "dailyChartCaption": "Daily bar charts use UTC days (a UTC day starts at 7:00 PM ET the previous evening). Bars marked * are partial windows. Dec 10* covers 6:00 PM ET to 7:00 PM ET Thursday, Dec 10. Dec 17* runs from 7:00 PM ET Dec 16 to 5:00 PM ET Dec 17.",
+  "noFactCheckNote": "If a card has no fact-check row, we did not find a rated fact-check for the core claim in this snapshot — not that the claim is true.",
+  "feedCaption": "Fifteen narratives, scored within this Thursday evening set. Changes are shown against this morning's snapshot (Dec 17, 7:30 AM ET). Open a card for talking points, amplifiers, and sources.",
+  "disinfo": {
+    "caption": "Fact-checks and primary-record context tied to active narratives in this snapshot.",
+    "caveatLead": "A fact-check is not a volume score.",
+    "caveatBody": "Several claims in this set are false, misleading or missing context. Trump's threat to 'VETO again and again' the Epstein Files Transparency Act II is impossible once Congress overrides (415–5 House, 98–1 Senate), and his veto memo's claim that the bill forces public release of victims' sensitive data over their objections is missing context because public victim-privacy redactions remain (PolitiFact). Posts claiming 173 House Democrats voted to let noncitizens vote in federal elections leave out that federal law (18 U.S.C. § 611) already bans noncitizen voting in federal races; H.J.Res. 152 was a proposed constitutional amendment requiring a two-thirds vote (Congress.gov). DHS's line that federal officers 'can only be investigated and charged by other Federal agencies' is wrong as stated (Lawfare). Posts saying Ashli Babbitt's shooter 'was never held to account' leave out that DOJ investigated Lt. Michael Byrd and declined charges in April 2021. Posts saying the Supreme Court 'tossed' the Carroll verdict are wrong: it only agreed to hear the appeal (BBC). 'Trump is a Russian asset' is an accusation, not an established fact.",
+    "links": [
+      {
+        "title": "No known fraud in Minnesota, FEMA officials say after Trump halts aid",
+        "site": "The Washington Post",
+        "date": "Dec 17, 2026",
+        "href": "https://www.washingtonpost.com/climate-environment/2026/12/17/no-known-fraud-minnesota-fema-officials-say-after-trump-halts-aid/"
+      },
+      {
+        "title": "H.Res. 1696 roll-call and suspension threshold record (220–202)",
+        "site": "Congress.gov",
+        "date": "Dec 15, 2026",
+        "href": "https://www.congress.gov/bill/119th-congress/house-resolution/1696/all-info"
+      },
+      {
+        "title": "Trump can 'VETO again and again' the Epstein bill / it forces public victim disclosure.",
+        "site": "PolitiFact",
+        "href": "https://politifact.com/article/2026/dec/17/trump-veto-letter-jeffrey-epstein-congress/"
+      },
+      {
+        "title": "Democrats' 'no' votes on H.J.Res. 152 allow noncitizens to vote in federal elections.",
+        "site": "Congress.gov",
+        "href": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152/all-actions"
+      }
+    ]
+  },
+  "sourceListIntro": "Every outlet and post linked from a narrative card, plus the fact-checks, in one list.",
+  "sourceList": [
+    {
+      "title": "New Epstein law immediately tests DOJ",
+      "site": "Politico",
+      "date": "Dec 18, 2026",
+      "href": "https://www.politico.com/news/2026/12/18/jeffrey-epstein-files-law-lawsuit-justice-department-01220211"
+    },
+    {
+      "title": "Blanche says DOJ will challenge new Epstein files law in court",
+      "site": "CBS News",
+      "date": "Dec 17, 2026",
+      "href": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
+    },
+    {
+      "title": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein",
+      "site": "Reuters",
+      "date": "Dec 17, 2026",
+      "href": "https://www.reuters.com/legal/government/four-takeaways-commerce-secretary-lutnicks-testimony-nvidia-2026-12-17/"
+    },
+    {
+      "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+      "site": "The Hill",
+      "date": "Dec 18, 2026",
+      "href": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/"
+    },
+    {
+      "title": "No known fraud in Minnesota, FEMA officials say after Trump halts aid",
+      "site": "The Washington Post",
+      "date": "Dec 17, 2026",
+      "href": "https://www.washingtonpost.com/climate-environment/2026/12/17/no-known-fraud-minnesota-fema-officials-say-after-trump-halts-aid/"
+    },
+    {
+      "title": "Indefensible: Pete Hegseth's War on America's Armed Forces",
+      "site": "The Atlantic",
+      "date": "Dec 17, 2026",
+      "href": "https://www.theatlantic.com/magazine/2027/02/pentagon-defense-generals-firings-iran/689774/"
+    },
+    {
+      "title": "Pentagon Hits Back After Pete Hegseth Accused of 'Generational Damage'",
+      "site": "Newsweek",
+      "date": "Dec 18, 2026",
+      "href": "https://www.newsweek.com/pentagon-hits-back-after-pete-hegseth-accused-of-generational-damage-12837538"
+    },
+    {
+      "title": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files",
+      "site": "The Seattle Times",
+      "date": "Dec 17, 2026",
+      "href": "https://www.seattletimes.com/nation-world/nation/former-intelligence-official-tulsi-gabbard-breaks-with-trump-over-his-veto-of-epstein-files/"
+    },
+    {
+      "title": "H.Res. 1696 — Amending the Rules of the House for criminal background checks of employees",
+      "site": "Congress.gov",
+      "date": "Dec 15, 2026",
+      "href": "https://www.congress.gov/bill/119th-congress/house-resolution/1696/text"
+    },
+    {
+      "title": "Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override",
+      "site": "NPR",
+      "date": "Dec 18, 2026",
+      "href": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing"
+    },
+    {
+      "title": "Epstein files fight shifts to courts after Congress overrides Trump's veto",
+      "site": "Axios",
+      "date": "Dec 17, 2026",
+      "href": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims"
+    },
+    {
+      "title": "Trump's FEMA Freezes $125 Million in Disaster Aid to Minnesota",
+      "site": "Bloomberg",
+      "date": "Dec 17, 2026",
+      "href": "https://www.bloomberg.com/news/articles/2026/12/17/trump-s-fema-freezes-125-million-in-disaster-aid-to-minnesota"
+    }
+  ],
+  "narratives": [
+    {
+      "id": "epstein-files-act-ii",
+      "title": "'Not how this works' — DOJ threatens to fight the overridden Epstein files law in court as survivors sue",
+      "side": "Far Left",
+      "momentum": 94,
+      "volumeIndex": 100,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "posts24h": 322379,
+      "posts7d": 456627,
+      "priorDailyAvg": 22374.7,
+      "accel": 14.41,
+      "outlets": 16,
+      "trendingUS": false,
+      "query": "Epstein (\"Transparency Act\" OR \"Files Act\" OR veto OR \"sign the bill\" OR \"signing\") (Trump OR Johnson OR House OR Senate) lang:en",
+      "sentiment": "Fiercely defiant and accusatory toward Trump and DOJ over resistance to the new law",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday, shifting from celebration of the 415–5 / 98–1 veto overrides to outrage after Deputy Attorney General Todd Blanche signaled DOJ will challenge the law in court and survivors filed the first lawsuit. This is a read, not a poll.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 322,379 posts in the 24 hours to 7 AM ET Friday on this query — 14.41× its prior daily average of 22,374.7 and slightly above last evening's 317,018. While Marvel's Avengers: Doomsday flooded Friday morning's U.S. X trends list, the Epstein fight immediately moved from Congress to the courts: after Thursday's 415–5 House and 98–1 Senate overrides enacted H.R. 185 into law, Deputy AG Todd Blanche said DOJ will challenge the statute's constitutionality in court, and Epstein survivors filed the first lawsuit under the new law (Reuters, CBS News, Axios, Politico, Forbes). PolitiFact's Thursday fact-check of Trump's veto memo remains attached below.",
+      "talkingPoints": [
+        "Congress overrode the veto 415–5 and 98–1 — it is federal law, and DOJ does not get to ignore a statute passed over a presidential veto.",
+        "Deputy AG Todd Blanche threatening to challenge the law in court looks like a stall tactic to protect powerful names.",
+        "Epstein survivors wasted zero time filing the first lawsuit under the new enforcement provision.",
+        "Trump's veto memo claimed the bill endangered victims, but survivors and PolitiFact noted public releases still preserve victim-privacy redactions.",
+        "Even Trump's own former DNI Tulsi Gabbard broke ranks to say Congress 'did the right thing.'"
+      ],
+      "amplifiers": "Democratic and progressive accounts, mainstream political reporters (@CBSMATTGUTMAN, @yashar, @burgessev), Rep. Thomas Massie, populist-right Epstein-transparency accounts, and viral breakdown threads tallying the 415–5 and 98–1 votes.",
+      "whyItWorks": "A veto override by a president's own party is extraordinarily rare, and 98–1 / 415–5 margins strip away any partisan excuse. The numbers tell the entire story in one line, turning a legislative fight into an undeniable political humiliation and a live legal deadline for DOJ.",
+      "audience": "Democrats and independents focused on Epstein accountability, survivors and their advocates, and Massie-aligned and populist-right accounts who want the files out.",
+      "counter": "Stick to the verified text and vote counts: Congress overrode the veto 415–5 and 98–1, so H.R. 185 is now law and cannot be re-vetoed (PolitiFact). Don't overstate what is in the remaining 2.5+ million unreleased documents or claim the law strips victim redactions; it removes DOJ's ability to lean on privileges like attorney-client privilege while keeping public victim-privacy protections.",
+      "factChecks": [
+        {
+          "claim": "Trump can 'VETO again and again' if the Epstein bill comes back, and the bill forces public disclosure of victims' sensitive data over their objections.",
+          "rating": "False / Missing context (PolitiFact)",
+          "detail": "Once two-thirds of both chambers override a veto (415–5 in the House, 98–1 in the Senate), the bill becomes law and cannot be vetoed again. PolitiFact also found Trump's veto memo is missing context: the law removes certain DOJ withholding privileges and lets state investigators request unredacted files, but it does not require DOJ to publish victim-identifying information publicly.",
+          "href": "https://politifact.com/article/2026/dec/17/trump-veto-letter-jeffrey-epstein-congress/",
+          "outlet": "PolitiFact"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 6743
+        },
+        {
+          "label": "Dec 12",
+          "value": 7658
+        },
+        {
+          "label": "Dec 13",
+          "value": 9382
+        },
+        {
+          "label": "Dec 14",
+          "value": 13304
+        },
+        {
+          "label": "Dec 15",
+          "value": 8362
+        },
+        {
+          "label": "Dec 16",
+          "value": 19726
+        },
+        {
+          "label": "Dec 17",
+          "value": 368810
+        },
+        {
+          "label": "Dec 18*",
+          "value": 22642
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 10428
+        },
+        {
+          "label": "8 AM",
+          "value": 12383
+        },
+        {
+          "label": "9 AM",
+          "value": 13145
+        },
+        {
+          "label": "10 AM",
+          "value": 20986
+        },
+        {
+          "label": "11 AM",
+          "value": 38630
+        },
+        {
+          "label": "12 PM",
+          "value": 27798
+        },
+        {
+          "label": "1 PM",
+          "value": 23964
+        },
+        {
+          "label": "2 PM",
+          "value": 39883
+        },
+        {
+          "label": "3 PM",
+          "value": 28061
+        },
+        {
+          "label": "4 PM",
+          "value": 19140
+        },
+        {
+          "label": "5 PM",
+          "value": 15641
+        },
+        {
+          "label": "6 PM",
+          "value": 12389
+        },
+        {
+          "label": "7 PM",
+          "value": 9450
+        },
+        {
+          "label": "8 PM",
+          "value": 8189
+        },
+        {
+          "label": "9 PM",
+          "value": 7053
+        },
+        {
+          "label": "10 PM",
+          "value": 6887
+        },
+        {
+          "label": "11 PM",
+          "value": 5710
+        },
+        {
+          "label": "12 AM",
+          "value": 4521
+        },
+        {
+          "label": "1 AM",
+          "value": 3794
+        },
+        {
+          "label": "2 AM",
+          "value": 3211
+        },
+        {
+          "label": "3 AM",
+          "value": 2844
+        },
+        {
+          "label": "4 AM",
+          "value": 2566
+        },
+        {
+          "label": "5 AM",
+          "value": 2610
+        },
+        {
+          "label": "6 AM",
+          "value": 3096
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "New Epstein law immediately tests DOJ",
+          "site": "Politico",
+          "date": "Dec 18, 2026",
+          "href": "https://www.politico.com/news/2026/12/18/jeffrey-epstein-files-law-lawsuit-justice-department-01220211"
+        },
+        {
+          "title": "Blanche says DOJ will challenge new Epstein files law in court",
+          "site": "CBS News",
+          "date": "Dec 17, 2026",
+          "href": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
+        },
+        {
+          "title": "Epstein files fight shifts to courts after Congress overrides Trump's veto",
+          "site": "Axios",
+          "date": "Dec 17, 2026",
+          "href": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims"
+        },
+        {
+          "title": "DOJ threatens to challenge Epstein files law, backing Trump",
+          "site": "Reuters",
+          "date": "Dec 17, 2026",
+          "href": "https://www.reuters.com/world/us-justice-dept-may-challenge-new-epstein-bill-blanche-says-2026-12-17/"
+        },
+        {
+          "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
+          "site": "Reuters",
+          "date": "Dec 17, 2026",
+          "href": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
+        },
+        {
+          "title": "GOP-Led Senate Joins House to Override Trump's Veto of Epstein Files Bill",
+          "site": "The Wall Street Journal",
+          "date": "Dec 17, 2026",
+          "href": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1"
+        },
+        {
+          "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+          "site": "ABC News",
+          "date": "Dec 17, 2026",
+          "href": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        }
+      ],
+      "defaultOpen": true
+    },
+    {
+      "id": "lutnick-nvidia-hearing",
+      "title": "'Points fingers everywhere except himself' — Howard Lutnick's fiery Senate hearing over Nvidia chip smuggling to China",
+      "side": "Far Left",
+      "momentum": 87,
+      "volumeIndex": 86,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "posts24h": 52379,
+      "posts7d": 75067,
+      "priorDailyAvg": 3781.3,
+      "accel": 13.85,
+      "outlets": 8,
+      "trendingUS": false,
+      "query": "Lutnick (hearing OR Nvidia OR chips OR Bessent OR resign OR Epstein OR Nutlick) lang:en",
+      "sentiment": "Mocking, indignant, and calling for resignation over perceived incompetence and buck-passing",
+      "sentimentNote": "Relevancy sample of original posts from 5 PM ET Wednesday to 5 PM ET Thursday. Clips of Lutnick blaming Treasury Secretary Scott Bessent, dodging reporters after the hearing, and predicting imminent indictments for Alice Huang drew pile-ons from Democrats, critics, and even some Republicans. This is a read, not a poll.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 52,379 posts in the 24 hours to 7 AM ET Friday — up 41% from last evening's 37,228 and 13.85× its prior daily average of 3,781.3. Overnight clips and morning rundowns (Reuters, NPR Up First) kept amplifying Commerce Secretary Howard Lutnick's combative Senate testimony over Nvidia AI chip smuggling to China, where Republicans openly broke with Trump's longtime ally as he tried to shift blame onto Treasury and other agencies.",
+      "talkingPoints": [
+        "Lutnick spent the whole hearing blaming Scott Bessent and Jamieson Greer instead of his own Commerce Department.",
+        "Even Senate Republicans called out 'inconsistencies' in his testimony and said he's hurting the administration.",
+        "He claimed Alice Huang would be indicted 'very soon,' and hours later DOJ said it had no knowledge of imminent charges.",
+        "He literally ran away from reporters in the hallway after the hearing (The New Republic).",
+        "Between the chip-smuggling mess and his Cabinet infighting with Bessent, he needs to resign."
+      ],
+      "amplifiers": "Democratic senators and progressive commentary accounts (@NationalMemo, The New Republic), Capitol Hill reporters (@mychaelschnell), and financial/tech news accounts covering Nvidia export controls.",
+      "whyItWorks": "Cabinet officials blaming each other under oath is catnip for political media, and hallway video of a secretary ducking reporters makes the story visual and shareable. Because Republicans on the committee also pushed back, critics can frame it as bipartisan incompetence rather than a partisan ambush.",
+      "audience": "Democrats and anti-Trump independents tracking Cabinet dysfunction, national-security hawks focused on China tech controls, and finance/tech observers watching Nvidia.",
+      "counter": "Separate the confirmed hearing record from online piling-on: Lutnick did deflect blame onto Bessent and Greer and faced bipartisan pushback over export-control delays (AP, WSJ, CNBC), and Bessent pushed back privately. Keep focus on the policy failure — how restricted AI chips reached China — rather than nicknames or unverified side claims.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 5499
+        },
+        {
+          "label": "Dec 12",
+          "value": 4544
+        },
+        {
+          "label": "Dec 13",
+          "value": 2752
+        },
+        {
+          "label": "Dec 14",
+          "value": 2254
+        },
+        {
+          "label": "Dec 15",
+          "value": 1421
+        },
+        {
+          "label": "Dec 16",
+          "value": 4469
+        },
+        {
+          "label": "Dec 17",
+          "value": 48915
+        },
+        {
+          "label": "Dec 18*",
+          "value": 5213
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 497
+        },
+        {
+          "label": "8 AM",
+          "value": 715
+        },
+        {
+          "label": "9 AM",
+          "value": 2789
+        },
+        {
+          "label": "10 AM",
+          "value": 4104
+        },
+        {
+          "label": "11 AM",
+          "value": 4895
+        },
+        {
+          "label": "12 PM",
+          "value": 5468
+        },
+        {
+          "label": "1 PM",
+          "value": 4424
+        },
+        {
+          "label": "2 PM",
+          "value": 3696
+        },
+        {
+          "label": "3 PM",
+          "value": 3328
+        },
+        {
+          "label": "4 PM",
+          "value": 2858
+        },
+        {
+          "label": "5 PM",
+          "value": 2553
+        },
+        {
+          "label": "6 PM",
+          "value": 2334
+        },
+        {
+          "label": "7 PM",
+          "value": 2186
+        },
+        {
+          "label": "8 PM",
+          "value": 2097
+        },
+        {
+          "label": "9 PM",
+          "value": 2004
+        },
+        {
+          "label": "10 PM",
+          "value": 1814
+        },
+        {
+          "label": "11 PM",
+          "value": 1404
+        },
+        {
+          "label": "12 AM",
+          "value": 1061
+        },
+        {
+          "label": "1 AM",
+          "value": 850
+        },
+        {
+          "label": "2 AM",
+          "value": 689
+        },
+        {
+          "label": "3 AM",
+          "value": 571
+        },
+        {
+          "label": "4 AM",
+          "value": 566
+        },
+        {
+          "label": "5 AM",
+          "value": 650
+        },
+        {
+          "label": "6 AM",
+          "value": 826
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein",
+          "site": "Reuters",
+          "date": "Dec 17, 2026",
+          "href": "https://www.reuters.com/legal/government/four-takeaways-commerce-secretary-lutnicks-testimony-nvidia-2026-12-17/"
+        },
+        {
+          "title": "Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override",
+          "site": "NPR",
+          "date": "Dec 18, 2026",
+          "href": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing"
+        },
+        {
+          "title": "Howard Lutnick shifts blame in testimony over Nvidia AI chip scandal",
+          "site": "AP News",
+          "date": "Dec 17, 2026",
+          "href": "https://apnews.com/live/trump-lutnick-nvidia-politics-updates-12-17-2026"
+        },
+        {
+          "title": "Lutnick Hearing Live Updates: Commerce Secretary Deflects Blame on Nvidia Chip-Ban Delays in Senate Testimony",
+          "site": "The Wall Street Journal",
+          "date": "Dec 17, 2026",
+          "href": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony"
+        },
+        {
+          "title": "Howard Lutnick goes on defense in testimony before Senate panel",
+          "site": "CNBC",
+          "date": "Dec 17, 2026",
+          "href": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+        }
+      ],
+      "defaultOpen": false
+    },
+    {
+      "id": "tuberville-epstein-lone-no",
+      "title": "'The lone vote' — Sen. Tommy Tuberville stands alone (98–1) defending Trump's Epstein veto",
+      "side": "Far Left",
+      "momentum": 81,
+      "volumeIndex": 81,
+      "accelIndex": 100,
+      "coverageIndex": 50,
+      "posts24h": 27572,
+      "posts7d": 27575,
+      "priorDailyAvg": 0.5,
+      "accel": 55144,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Tuberville (Epstein OR veto OR override OR \"98-1\" OR \"lone\" OR \"only senator\") lang:en",
+      "sentiment": "Scornful and incredulous, targeting Tuberville as the sole senator willing to protect the veto",
+      "sentimentNote": "Relevancy sample of original posts from 5 PM ET Wednesday to 5 PM ET Thursday, almost all posted in the afternoon hours right after the 98–1 roll call. Posts single out Tuberville by name and tie the vote to his run for Alabama governor. This is a read, not a poll.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 27,572 posts in the 24 hours to 7 AM ET Friday — more than double last evening's 12,204 as overnight outrage and Alabama governor's race attacks piled onto Sen. Tommy Tuberville's lone 'no' vote in the Senate's 98–1 override of Trump's Epstein veto. Because the query had near-zero volume before Thursday (prior daily average 0.5), acceleration remains pinned at the 3× cap.",
+      "talkingPoints": [
+        "Ninety-eight senators voted to release the Epstein files; Tommy Tuberville was the only one who voted no.",
+        "Even Trump's closest Senate allies abandoned the veto, leaving Tuberville as the lone shield.",
+        "This is the guy running to be Governor of Alabama — voters will see that 98–1 vote in every ad.",
+        "Standing alone on an Epstein transparency override is pure fealty to Trump over survivors."
+      ],
+      "amplifiers": "Political journalists breaking the roll call (@yashar, @burgessev), progressive and Democratic accounts, Alabama political watchers, and anti-Trump accounts turning '98–1 (Tuberville)' into a viral one-liner.",
+      "whyItWorks": "A 98–1 vote creates a single, unmistakable villain. Unlike a party-line vote where blame diffuses across 50 senators, being the lone holdout on an Epstein bill guarantees instant name-recognition backlash and a ready-made attack line for his governor's race.",
+      "audience": "Democrats, Alabama voters and political observers, and general-audience X users reacting to the Epstein override roll call.",
+      "counter": "Keep it factual: Tuberville cast the lone 'no' vote in the 98–1 Senate override. Avoid inventing personal motives or linking him to Epstein; the bare fact of a 98–1 vote speaks for itself.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 1
+        },
+        {
+          "label": "Dec 12",
+          "value": 2
+        },
+        {
+          "label": "Dec 13",
+          "value": 0
+        },
+        {
+          "label": "Dec 14",
+          "value": 0
+        },
+        {
+          "label": "Dec 15",
+          "value": 0
+        },
+        {
+          "label": "Dec 16",
+          "value": 0
+        },
+        {
+          "label": "Dec 17",
+          "value": 24088
+        },
+        {
+          "label": "Dec 18*",
+          "value": 3484
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 0
+        },
+        {
+          "label": "8 AM",
+          "value": 1
+        },
+        {
+          "label": "9 AM",
+          "value": 4
+        },
+        {
+          "label": "10 AM",
+          "value": 1
+        },
+        {
+          "label": "11 AM",
+          "value": 1
+        },
+        {
+          "label": "12 PM",
+          "value": 1
+        },
+        {
+          "label": "1 PM",
+          "value": 408
+        },
+        {
+          "label": "2 PM",
+          "value": 5393
+        },
+        {
+          "label": "3 PM",
+          "value": 3669
+        },
+        {
+          "label": "4 PM",
+          "value": 2710
+        },
+        {
+          "label": "5 PM",
+          "value": 2232
+        },
+        {
+          "label": "6 PM",
+          "value": 2090
+        },
+        {
+          "label": "7 PM",
+          "value": 2067
+        },
+        {
+          "label": "8 PM",
+          "value": 1783
+        },
+        {
+          "label": "9 PM",
+          "value": 1411
+        },
+        {
+          "label": "10 PM",
+          "value": 1339
+        },
+        {
+          "label": "11 PM",
+          "value": 978
+        },
+        {
+          "label": "12 AM",
+          "value": 697
+        },
+        {
+          "label": "1 AM",
+          "value": 506
+        },
+        {
+          "label": "2 AM",
+          "value": 516
+        },
+        {
+          "label": "3 AM",
+          "value": 460
+        },
+        {
+          "label": "4 AM",
+          "value": 418
+        },
+        {
+          "label": "5 AM",
+          "value": 419
+        },
+        {
+          "label": "6 AM",
+          "value": 468
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "Tuberville only senator to vote no on overriding Trump's Epstein files veto",
+          "site": "Alabama Daily News",
+          "date": "Dec 17, 2026",
+          "href": "https://aldailynews.com/tuberville-is-lone-u-s-senator-to-vote-to-sustain-trumps-veto-on-releasing-more-of-the-epstein-files/"
+        },
+        {
+          "title": "Epstein Files Bill Will Become Law As Senate Overrides Trump's Veto In 98-1 Vote",
+          "site": "Forbes",
+          "date": "Dec 17, 2026",
+          "href": "https://www.forbes.com/sites/alisondurkee/2026/12/17/house-rebukes-trumps-veto-of-epstein-bill-now-goes-to-senate/"
+        },
+        {
+          "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
+          "site": "Reuters",
+          "date": "Dec 17, 2026",
+          "href": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
+        },
+        {
+          "title": "GOP-Led Senate Joins House to Override Trump's Veto of Epstein Files Bill",
+          "site": "The Wall Street Journal",
+          "date": "Dec 17, 2026",
+          "href": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1"
+        },
+        {
+          "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+          "site": "ABC News",
+          "date": "Dec 17, 2026",
+          "href": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        }
+      ],
+      "defaultOpen": false
+    },
+    {
+      "id": "laken-riley-epstein-precedent",
+      "title": "NEW: 'Trump signed the Laken Riley Act' — Massie and critics use Trump's own law to torch his Epstein veto defense",
+      "side": "Far Left",
+      "momentum": 76,
+      "volumeIndex": 67,
+      "accelIndex": 100,
+      "coverageIndex": 60,
+      "posts24h": 4901,
+      "posts7d": 5652,
+      "priorDailyAvg": 125.2,
+      "accel": 39.15,
+      "outlets": 3,
+      "trendingUS": true,
+      "query": "\"Laken Riley Act\" lang:en",
+      "sentiment": "Mocking and legally pointed, turning Trump's signature immigration law against his Epstein veto memo",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday shows bipartisan and anti-Trump accounts quoting Rep. Thomas Massie to argue that if state-AG standing in the Epstein Files Act II is unconstitutional, then the Laken Riley Act Trump signed is too. This is a read, not a poll.",
+      "summary": "New this morning (Dec 18, 7:15 AM ET): 4,901 posts in the 24 hours to 7 AM ET Friday — 39.15× its prior daily average of 125.2 — and 'Laken Riley Act' was on the U.S. X trends list at 7:13 AM ET (4,805 posts). After Trump's veto memo and Deputy AG Todd Blanche argued that letting state attorneys general sue DOJ over Epstein files is unconstitutional, Rep. Thomas Massie pointed out that H.R. 185's enforcement mechanism was modeled directly on the Laken Riley Act, which Trump championed and signed into law (The Hill, The Guardian, CBS News).",
+      "talkingPoints": [
+        "The Epstein Files Transparency Act II uses the exact same state-AG standing mechanism as the Laken Riley Act.",
+        "Trump proudly signed the Laken Riley Act — so calling the same legal framework 'patently unconstitutional' now is pure hypocrisy.",
+        "If DOJ wins a court ruling striking down state-AG standing here, it blows a hole in Trump's own signature immigration law.",
+        "The constitutional argument isn't principled; it's a pretext to keep Epstein documents under wraps."
+      ],
+      "amplifiers": "Rep. Thomas Massie, progressive and anti-Trump reply threads, legal commentators, and populist-right accounts mocking loyalist influencers defending Trump's veto memo.",
+      "whyItWorks": "It weaponizes Trump's own legislative trophy against his legal defense. Supporters cannot easily argue the mechanism is unconstitutional without indicting the Laken Riley Act they celebrated.",
+      "audience": "Democrats, independents, legal-Twitter watchers, and Massie-aligned conservatives pushing back on MAGA loyalists.",
+      "counter": "Separate the political hypocrisy point from the actual constitutional question: federal courts still scrutinize Article III standing for state attorneys general regardless of whether Congress copied a prior statute, so DOJ's court challenge will turn on precedent, not consistency.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 112
+        },
+        {
+          "label": "Dec 12",
+          "value": 78
+        },
+        {
+          "label": "Dec 13",
+          "value": 76
+        },
+        {
+          "label": "Dec 14",
+          "value": 128
+        },
+        {
+          "label": "Dec 15",
+          "value": 137
+        },
+        {
+          "label": "Dec 16",
+          "value": 136
+        },
+        {
+          "label": "Dec 17",
+          "value": 4408
+        },
+        {
+          "label": "Dec 18*",
+          "value": 577
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 6
+        },
+        {
+          "label": "8 AM",
+          "value": 9
+        },
+        {
+          "label": "9 AM",
+          "value": 86
+        },
+        {
+          "label": "10 AM",
+          "value": 313
+        },
+        {
+          "label": "11 AM",
+          "value": 365
+        },
+        {
+          "label": "12 PM",
+          "value": 327
+        },
+        {
+          "label": "1 PM",
+          "value": 298
+        },
+        {
+          "label": "2 PM",
+          "value": 405
+        },
+        {
+          "label": "3 PM",
+          "value": 374
+        },
+        {
+          "label": "4 PM",
+          "value": 360
+        },
+        {
+          "label": "5 PM",
+          "value": 283
+        },
+        {
+          "label": "6 PM",
+          "value": 256
+        },
+        {
+          "label": "7 PM",
+          "value": 357
+        },
+        {
+          "label": "8 PM",
+          "value": 321
+        },
+        {
+          "label": "9 PM",
+          "value": 246
+        },
+        {
+          "label": "10 PM",
+          "value": 153
+        },
+        {
+          "label": "11 PM",
+          "value": 165
+        },
+        {
+          "label": "12 AM",
+          "value": 106
+        },
+        {
+          "label": "1 AM",
+          "value": 84
+        },
+        {
+          "label": "2 AM",
+          "value": 57
+        },
+        {
+          "label": "3 AM",
+          "value": 69
+        },
+        {
+          "label": "4 AM",
+          "value": 61
+        },
+        {
+          "label": "5 AM",
+          "value": 67
+        },
+        {
+          "label": "6 AM",
+          "value": 133
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+          "site": "The Hill",
+          "date": "Dec 18, 2026",
+          "href": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/"
+        },
+        {
+          "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law",
+          "site": "The Guardian",
+          "date": "Dec 17, 2026",
+          "href": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates?page=with%3Ablock-6b2431b08f08de297189f47b"
+        },
+        {
+          "title": "Blanche says DOJ will challenge new Epstein files law in court",
+          "site": "CBS News",
+          "date": "Dec 17, 2026",
+          "href": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
+        }
+      ]
+    },
+    {
+      "id": "hegseth-atlantic-pentagon",
+      "title": "'Generational damage' — The Atlantic's Pentagon report sparks a new wave of attacks on Pete Hegseth",
+      "side": "Far Left",
+      "momentum": 69,
+      "volumeIndex": 73,
+      "accelIndex": 76,
+      "coverageIndex": 50,
+      "posts24h": 10066,
+      "posts7d": 36531,
+      "priorDailyAvg": 4410.8,
+      "accel": 2.28,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Hegseth (Atlantic OR Pentagon OR \"generational damage\" OR generals OR military OR purges) lang:en",
+      "sentiment": "Sharply critical from Democrats and defense watchers; defensive pushback from Pentagon and Right",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday, mixing progressive/centrist shares of The Atlantic's 'generational damage' cover story with Pentagon pushback and conservative counter-posts defending Hegseth's shakeup. This is a read, not a poll.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 10,066 posts in the 24 hours to 7 AM ET Friday — nearly triple last evening's 3,475 (2.28× its prior daily average of 4,410.8). The Atlantic's cover story by Missy Ryan and Nancy Youssef quoting dozens of current and former officers on a 'culture of fear' and 'generational damage' at the Pentagon picked up fresh velocity overnight after the Pentagon publicly hit back (The Atlantic, Newsweek, HuffPost).",
+      "talkingPoints": [
+        "Over 40 current and former officers told The Atlantic Hegseth has done 'generational damage' to the military.",
+        "Firing senior officers and imposing loyalty tests creates a culture of fear that weakens combat readiness.",
+        "Politically purging nonpartisan military leadership turns the Pentagon into a personal patronage shop.",
+        "Even officers who served across both parties are warning that talent is walking out the door."
+      ],
+      "amplifiers": "The Atlantic reporters (@missy_ryan, @nancyayoussef), progressive and national-security commentary accounts, HuffPost aggregation, and veteran critics of the Pentagon purges.",
+      "whyItWorks": "Sourcing from more than 40 current and former officers gives critics institutional credibility that partisan tweets lack. The phrase 'generational damage' is short, stark, and easy to quote alongside prior Hegseth controversies.",
+      "audience": "Democrats, moderate national-security voters, military families, and defense-policy observers concerned about civil-military norms.",
+      "counter": "Stick to what the reporting actually shows: 40+ current and former officers raised concerns about firings, loyalty tests, and morale (The Atlantic). Acknowledge that Hegseth's supporters argue the shake-up is intentional reform of Pentagon bureaucracy, and focus on concrete readiness and retention metrics rather than sweeping predictions.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 3158
+        },
+        {
+          "label": "Dec 12",
+          "value": 8246
+        },
+        {
+          "label": "Dec 13",
+          "value": 7388
+        },
+        {
+          "label": "Dec 14",
+          "value": 2532
+        },
+        {
+          "label": "Dec 15",
+          "value": 1060
+        },
+        {
+          "label": "Dec 16",
+          "value": 3699
+        },
+        {
+          "label": "Dec 17",
+          "value": 7547
+        },
+        {
+          "label": "Dec 18*",
+          "value": 2901
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 61
+        },
+        {
+          "label": "8 AM",
+          "value": 89
+        },
+        {
+          "label": "9 AM",
+          "value": 116
+        },
+        {
+          "label": "10 AM",
+          "value": 277
+        },
+        {
+          "label": "11 AM",
+          "value": 352
+        },
+        {
+          "label": "12 PM",
+          "value": 305
+        },
+        {
+          "label": "1 PM",
+          "value": 244
+        },
+        {
+          "label": "2 PM",
+          "value": 220
+        },
+        {
+          "label": "3 PM",
+          "value": 223
+        },
+        {
+          "label": "4 PM",
+          "value": 188
+        },
+        {
+          "label": "5 PM",
+          "value": 171
+        },
+        {
+          "label": "6 PM",
+          "value": 250
+        },
+        {
+          "label": "7 PM",
+          "value": 274
+        },
+        {
+          "label": "8 PM",
+          "value": 735
+        },
+        {
+          "label": "9 PM",
+          "value": 1379
+        },
+        {
+          "label": "10 PM",
+          "value": 1341
+        },
+        {
+          "label": "11 PM",
+          "value": 940
+        },
+        {
+          "label": "12 AM",
+          "value": 660
+        },
+        {
+          "label": "1 AM",
+          "value": 454
+        },
+        {
+          "label": "2 AM",
+          "value": 320
+        },
+        {
+          "label": "3 AM",
+          "value": 274
+        },
+        {
+          "label": "4 AM",
+          "value": 288
+        },
+        {
+          "label": "5 AM",
+          "value": 420
+        },
+        {
+          "label": "6 AM",
+          "value": 485
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "Indefensible: Pete Hegseth's War on America's Armed Forces",
+          "site": "The Atlantic",
+          "date": "Dec 17, 2026",
+          "href": "https://www.theatlantic.com/magazine/2027/02/pentagon-defense-generals-firings-iran/689774/"
+        },
+        {
+          "title": "Pentagon Hits Back After Pete Hegseth Accused of 'Generational Damage'",
+          "site": "Newsweek",
+          "date": "Dec 18, 2026",
+          "href": "https://www.newsweek.com/pentagon-hits-back-after-pete-hegseth-accused-of-generational-damage-12837538"
+        },
+        {
+          "title": "Hegseth Has Wrought 'Generational Damage' On U.S. Military",
+          "site": "HuffPost",
+          "date": "Dec 17, 2026",
+          "href": "https://www.huffpost.com/entry/live-updates_n_6b1fb1b9e4b0a3b641e8db85/liveblog_6b22c810e4b06df78a83ecfa"
+        }
+      ],
+      "defaultOpen": false
+    },
+    {
+      "id": "fema-minnesota-aid-freeze",
+      "title": "'Minnesota tolerates fraud, so no more FEMA money' — the aid freeze holds steady",
+      "side": "Right",
+      "momentum": 69,
+      "volumeIndex": 63,
+      "accelIndex": 79,
+      "coverageIndex": 70,
+      "posts24h": 2883,
+      "posts7d": 10198,
+      "priorDailyAvg": 1219.2,
+      "accel": 2.36,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "FEMA Minnesota lang:en",
+      "sentiment": "Polarized: Right frames freeze as fraud accountability while critics cite FEMA officials' own rebuttal",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday shows a sharp counter-wave after The Washington Post reported FEMA officials found no known fraud in Minnesota disaster aid, colliding with Right-wing posts defending the freeze. This is a read, not a poll.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 2,883 posts in the 24 hours to 7 AM ET Friday — more than double last evening's 1,242 (2.36× its prior daily average of 1,219.2). The story surged back into the feed after The Washington Post reported that FEMA's own officials say there is 'no known fraud' in Minnesota's federal disaster aid, directly undercutting the administration's rationale for freezing $125 million in aid while flood-hit towns like New Richland await relief (Washington Post, Bloomberg, Seattle Times).",
+      "talkingPoints": [
+        "Minnesota let fraud run wild, so taxpayers shouldn't keep paying.",
+        "Walz and the Somali fraud rings are why the state lost its aid.",
+        "No more blank checks for Democratic states that won't police their own programs."
+      ],
+      "amplifiers": "Administration officials and pro-administration news accounts framing it as a fraud crackdown; critics include Minnesota Democrats and Gov. Walz.",
+      "whyItWorks": "It ties a dry funding decision to the existing 'Minnesota fraud' and Somali storylines, so supporters already have the frame. 'Stop paying fraudsters' sounds like common sense, and it hides that the people cut off are disaster survivors.",
+      "audience": "Republican base voters, fiscal conservatives, and people already following the Minnesota fraud and Somali stories.",
+      "counter": "Disaster survivors aren't fraud suspects. Prosecute the fraud you can prove, and don't punish a whole state for it. Ask which other states have lost aid this way, and who decides.",
+      "factChecks": [
+        {
+          "claim": "FEMA halted $125 million in Minnesota disaster aid because of rampant fraud in the state's FEMA programs.",
+          "rating": "Contradicted by FEMA officials",
+          "detail": "The Washington Post reported Dec. 17 that FEMA officials say there is no known fraud or documented misuse of federal disaster aid in Minnesota, undermining the administration's stated justification for the freeze.",
+          "href": "https://www.washingtonpost.com/climate-environment/2026/12/17/no-known-fraud-minnesota-fema-officials-say-after-trump-halts-aid/",
+          "outlet": "The Washington Post"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 2
+        },
+        {
+          "label": "Dec 12",
+          "value": 0
+        },
+        {
+          "label": "Dec 13",
+          "value": 0
+        },
+        {
+          "label": "Dec 14",
+          "value": 1035
+        },
+        {
+          "label": "Dec 15",
+          "value": 3950
+        },
+        {
+          "label": "Dec 16",
+          "value": 2095
+        },
+        {
+          "label": "Dec 17",
+          "value": 2655
+        },
+        {
+          "label": "Dec 18*",
+          "value": 461
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 47
+        },
+        {
+          "label": "8 AM",
+          "value": 55
+        },
+        {
+          "label": "9 AM",
+          "value": 49
+        },
+        {
+          "label": "10 AM",
+          "value": 60
+        },
+        {
+          "label": "11 AM",
+          "value": 24
+        },
+        {
+          "label": "12 PM",
+          "value": 19
+        },
+        {
+          "label": "1 PM",
+          "value": 34
+        },
+        {
+          "label": "2 PM",
+          "value": 41
+        },
+        {
+          "label": "3 PM",
+          "value": 44
+        },
+        {
+          "label": "4 PM",
+          "value": 30
+        },
+        {
+          "label": "5 PM",
+          "value": 73
+        },
+        {
+          "label": "6 PM",
+          "value": 370
+        },
+        {
+          "label": "7 PM",
+          "value": 376
+        },
+        {
+          "label": "8 PM",
+          "value": 532
+        },
+        {
+          "label": "9 PM",
+          "value": 308
+        },
+        {
+          "label": "10 PM",
+          "value": 208
+        },
+        {
+          "label": "11 PM",
+          "value": 152
+        },
+        {
+          "label": "12 AM",
+          "value": 106
+        },
+        {
+          "label": "1 AM",
+          "value": 79
+        },
+        {
+          "label": "2 AM",
+          "value": 58
+        },
+        {
+          "label": "3 AM",
+          "value": 53
+        },
+        {
+          "label": "4 AM",
+          "value": 51
+        },
+        {
+          "label": "5 AM",
+          "value": 48
+        },
+        {
+          "label": "6 AM",
+          "value": 66
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "No known fraud in Minnesota, FEMA officials say after Trump halts aid",
+          "site": "The Washington Post",
+          "date": "Dec 17, 2026",
+          "href": "https://www.washingtonpost.com/climate-environment/2026/12/17/no-known-fraud-minnesota-fema-officials-say-after-trump-halts-aid/"
+        },
+        {
+          "title": "Trump's FEMA Freezes $125 Million in Disaster Aid to Minnesota",
+          "site": "Bloomberg",
+          "date": "Dec 17, 2026",
+          "href": "https://www.bloomberg.com/news/articles/2026/12/17/trump-s-fema-freezes-125-million-in-disaster-aid-to-minnesota"
+        },
+        {
+          "title": "Trump Administration Halts Disaster Aid to Minnesota",
+          "site": "The New York Times",
+          "href": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Trump administration cuts off disaster aid to Minnesota",
+          "site": "CNN",
+          "href": "https://www.cnn.com/2026/12/14/politics/trump-administration-halts-disaster-aid-minnesota",
+          "date": "Dec 14, 2026"
+        }
+      ],
+      "defaultOpen": false
+    },
+    {
+      "id": "tulsi-gabbard-epstein-break",
+      "title": "NEW: 'Congress did the right thing' — former DNI Tulsi Gabbard breaks with Trump over Epstein veto",
+      "side": "Far Left",
+      "momentum": 66,
+      "volumeIndex": 60,
+      "accelIndex": 74,
+      "coverageIndex": 70,
+      "posts24h": 1966,
+      "posts7d": 7311,
+      "priorDailyAvg": 890.8,
+      "accel": 2.21,
+      "outlets": 4,
+      "trendingUS": true,
+      "query": "(Tulsi OR Gabbard) (Trump OR DNI OR intelligence OR Iran OR Syria OR Russia OR Epstein OR AmFest) lang:en",
+      "sentiment": "Opportunistic amplification of a high-profile MAGA-world defection",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday highlights Gabbard's first Substack post in two years backing the Epstein veto override and alleging internal resistance from powerful elites. This is a read, not a poll.",
+      "summary": "New this morning (Dec 18, 7:15 AM ET): 1,966 posts in the 24 hours to 7 AM ET Friday — 2.21× its prior daily average of 890.8 — and 'Tulsi' was on the U.S. X trends list at 7:13 AM ET (5,135 posts). Former Director of National Intelligence Tulsi Gabbard, who resigned in June, published her first Substack post in more than two years backing Congress's override of Trump's Epstein veto and recounting resistance she says she faced trying to release government records (The Seattle Times, The Independent, The Daily Beast, Telegraph India).",
+      "talkingPoints": [
+        "Even Trump's former intelligence chief says Congress 'did the right thing' overriding his Epstein veto.",
+        "Gabbard says she saw firsthand how powerful elites inside government resist releasing sensitive files.",
+        "The defection shows Trump's Epstein veto isn't just angering Democrats — it is fracturing his own former cabinet.",
+        "Every former insider who breaks ranks makes the White House's 'hoax' and 'unconstitutional' talking points harder to hold."
+      ],
+      "amplifiers": "Mainstream news aggregators, anti-Trump political accounts, populist-right Epstein-transparency accounts, and Gabbard's own Substack/X audience.",
+      "whyItWorks": "A defection from a former Trump cabinet official carries far more persuasion weight than Democratic criticism, turning an institutional vote into a visible crack in Trump's inner circle.",
+      "audience": "Democrats and independents tracking GOP fractures, plus populist and anti-establishment voters who distrust intelligence secrecy.",
+      "counter": "Note the context clearly: Gabbard left the administration in June, so her Substack post reflects an outside former official staking out an independent populist lane rather than an active cabinet revolt.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 870
+        },
+        {
+          "label": "Dec 12",
+          "value": 583
+        },
+        {
+          "label": "Dec 13",
+          "value": 1240
+        },
+        {
+          "label": "Dec 14",
+          "value": 1101
+        },
+        {
+          "label": "Dec 15",
+          "value": 357
+        },
+        {
+          "label": "Dec 16",
+          "value": 1048
+        },
+        {
+          "label": "Dec 17",
+          "value": 1183
+        },
+        {
+          "label": "Dec 18*",
+          "value": 929
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 36
+        },
+        {
+          "label": "8 AM",
+          "value": 29
+        },
+        {
+          "label": "9 AM",
+          "value": 39
+        },
+        {
+          "label": "10 AM",
+          "value": 31
+        },
+        {
+          "label": "11 AM",
+          "value": 26
+        },
+        {
+          "label": "12 PM",
+          "value": 26
+        },
+        {
+          "label": "1 PM",
+          "value": 24
+        },
+        {
+          "label": "2 PM",
+          "value": 32
+        },
+        {
+          "label": "3 PM",
+          "value": 50
+        },
+        {
+          "label": "4 PM",
+          "value": 48
+        },
+        {
+          "label": "5 PM",
+          "value": 40
+        },
+        {
+          "label": "6 PM",
+          "value": 36
+        },
+        {
+          "label": "7 PM",
+          "value": 76
+        },
+        {
+          "label": "8 PM",
+          "value": 103
+        },
+        {
+          "label": "9 PM",
+          "value": 83
+        },
+        {
+          "label": "10 PM",
+          "value": 83
+        },
+        {
+          "label": "11 PM",
+          "value": 275
+        },
+        {
+          "label": "12 AM",
+          "value": 238
+        },
+        {
+          "label": "1 AM",
+          "value": 159
+        },
+        {
+          "label": "2 AM",
+          "value": 138
+        },
+        {
+          "label": "3 AM",
+          "value": 100
+        },
+        {
+          "label": "4 AM",
+          "value": 96
+        },
+        {
+          "label": "5 AM",
+          "value": 80
+        },
+        {
+          "label": "6 AM",
+          "value": 118
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files",
+          "site": "The Seattle Times",
+          "date": "Dec 17, 2026",
+          "href": "https://www.seattletimes.com/nation-world/nation/former-intelligence-official-tulsi-gabbard-breaks-with-trump-over-his-veto-of-epstein-files/"
+        },
+        {
+          "title": "Tulsi Gabbard breaks with Trump to expose how 'powerful' elites hide Epstein files",
+          "site": "The Independent",
+          "date": "Dec 18, 2026",
+          "href": "https://www.independent.co.uk/news/world/americas/us-politics/tulsi-gabbard-trump-epstein-files-substack-veto-b3105030.html"
+        },
+        {
+          "title": "Tulsi Gabbard Twists the Knife After Trump's Epstein Fiasco",
+          "site": "The Daily Beast",
+          "date": "Dec 17, 2026",
+          "href": "https://www.thedailybeast.com/tulsi-gabbard-twists-the-knife-after-trumps-epstein-fiasco"
+        },
+        {
+          "title": "Tulsi Gabbard says Congress 'did the right thing' by overriding Trump's Epstein veto",
+          "site": "The Telegraph India",
+          "date": "Dec 18, 2026",
+          "href": "https://www.telegraphindia.com/world/tulsi-gabbard-says-congress-did-the-right-thing-by-overriding-donald-trumps-epstein-files-veto/cid/2194943"
+        }
+      ]
+    },
+    {
+      "id": "noncitizen-voting-amendment",
+      "title": "'173 Democrats proved they want illegals to vote' — House falls short on citizen-only voting amendment (H.J.Res. 152)",
+      "side": "Right",
+      "momentum": 65,
+      "volumeIndex": 57,
+      "accelIndex": 100,
+      "coverageIndex": 30,
+      "posts24h": 1316,
+      "posts7d": 3013,
+      "priorDailyAvg": 282.8,
+      "accel": 4.65,
+      "outlets": 3,
+      "trendingUS": false,
+      "query": "(noncitizens OR \"non-citizens\" OR citizens) voting (amendment OR \"H.J.Res\" OR Democrats OR House) lang:en",
+      "sentiment": "Indignant and accusatory toward House Democrats, with fact-checking replies citing existing federal law",
+      "sentimentNote": "Relevancy sample of original posts from 5 PM ET Wednesday to 5 PM ET Thursday. Right-wing accounts frame the 250–173 failure as proof Democrats want noncitizens voting in federal elections; Democrats and explainers reply that federal law already bans it and 34 Democrats voted yes. This is a read, not a poll.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 1,316 posts in the 24 hours to 7 AM ET Friday — up 60% from last evening's 821 and running 4.65× its prior daily average of 282.8 as Right-wing accounts continue circulating the roll call of 173 House Democrats who voted against H.J.Res. 152 (noncitizen voting in federal elections is already illegal under 18 U.S.C. § 611).",
+      "talkingPoints": [
+        "173 House Democrats just voted against a constitutional amendment saying only U.S. citizens can vote for president and Congress.",
+        "If Democrats really oppose noncitizen voting, why block putting it into the Constitution?",
+        "Statutes can be repealed by a simple majority; only an amendment locks the rule in permanently.",
+        "Name and shame every Democrat in swing districts who voted no on H.J.Res. 152."
+      ],
+      "amplifiers": "Conservative media (The Federalist, Washington Examiner), House Republican accounts, and right-wing election-integrity pages (@ConstitustionX) listing local Democrats who voted no.",
+      "whyItWorks": "Messaging votes on constitutional amendments are engineered to produce a simple 'they voted no on X' headline. Most voters do not know the two-thirds threshold or existing federal statute, so '173 Democrats sank citizen-only voting' lands fast and cleanly.",
+      "audience": "Conservative voters, election-integrity activists, and swing-district audiences targeted by GOP messaging.",
+      "counter": "Lead with the statutory fact: noncitizens are already barred from voting in federal elections under federal law (18 U.S.C. § 611), and 34 Democrats voted yes on H.J.Res. 152 anyway. Opponents led by Rep. Jamie Raskin called a constitutional amendment redundant political messaging rather than a policy change.",
+      "factChecks": [
+        {
+          "claim": "Democrats' 'no' votes on H.J.Res. 152 allow noncitizens to vote in federal elections.",
+          "rating": "Misleading (Congress.gov / federal statute)",
+          "detail": "Noncitizen voting in federal elections is already illegal under federal law (the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, 18 U.S.C. § 611). H.J.Res. 152 sought to add explicit citizen-only language to the Constitution; it received a 250–173 majority (including 34 Democrats) but fell short of the two-thirds threshold required for a constitutional amendment.",
+          "href": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152/all-actions",
+          "outlet": "Congress.gov"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 98
+        },
+        {
+          "label": "Dec 12",
+          "value": 255
+        },
+        {
+          "label": "Dec 13",
+          "value": 204
+        },
+        {
+          "label": "Dec 14",
+          "value": 798
+        },
+        {
+          "label": "Dec 15",
+          "value": 175
+        },
+        {
+          "label": "Dec 16",
+          "value": 147
+        },
+        {
+          "label": "Dec 17",
+          "value": 1148
+        },
+        {
+          "label": "Dec 18*",
+          "value": 188
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 5
+        },
+        {
+          "label": "8 AM",
+          "value": 20
+        },
+        {
+          "label": "9 AM",
+          "value": 33
+        },
+        {
+          "label": "10 AM",
+          "value": 32
+        },
+        {
+          "label": "11 AM",
+          "value": 77
+        },
+        {
+          "label": "12 PM",
+          "value": 124
+        },
+        {
+          "label": "1 PM",
+          "value": 150
+        },
+        {
+          "label": "2 PM",
+          "value": 109
+        },
+        {
+          "label": "3 PM",
+          "value": 92
+        },
+        {
+          "label": "4 PM",
+          "value": 90
+        },
+        {
+          "label": "5 PM",
+          "value": 79
+        },
+        {
+          "label": "6 PM",
+          "value": 52
+        },
+        {
+          "label": "7 PM",
+          "value": 66
+        },
+        {
+          "label": "8 PM",
+          "value": 54
+        },
+        {
+          "label": "9 PM",
+          "value": 44
+        },
+        {
+          "label": "10 PM",
+          "value": 56
+        },
+        {
+          "label": "11 PM",
+          "value": 45
+        },
+        {
+          "label": "12 AM",
+          "value": 33
+        },
+        {
+          "label": "1 AM",
+          "value": 22
+        },
+        {
+          "label": "2 AM",
+          "value": 23
+        },
+        {
+          "label": "3 AM",
+          "value": 22
+        },
+        {
+          "label": "4 AM",
+          "value": 27
+        },
+        {
+          "label": "5 AM",
+          "value": 22
+        },
+        {
+          "label": "6 AM",
+          "value": 39
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "H.J.Res.152 — Proposing an amendment to the Constitution to ensure only citizens are eligible to vote in Federal elections",
+          "site": "Congress.gov",
+          "date": "Dec 17, 2026",
+          "href": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152/all-actions"
+        },
+        {
+          "title": "173 Dems vote to sink constitutional amendment barring noncitizen voting",
+          "site": "Washington Examiner",
+          "date": "Dec 17, 2026",
+          "href": "https://www.washingtonexaminer.com/news/house/4836146/democrats-sink-constitutional-amendment-noncitizen-voting/"
+        },
+        {
+          "title": "Democrats Sink Citizen-Only Voting Amendment",
+          "site": "The Federalist",
+          "date": "Dec 17, 2026",
+          "href": "https://thefederalist.com/2026/12/17/democrats-continually-prove-that-they-hate-the-idea-that-only-citizens-should-vote/"
+        },
+        {
+          "title": "House Falls Short on Amendment to Bar Noncitizens from Federal Voting (X News summary)",
+          "site": "X News",
+          "date": "Dec 17, 2026",
+          "href": "https://x.com/i/trending/2133610550978322828"
+        },
+        {
+          "title": "Rep. Raskin Calls Non-Citizen Voting Ban Unnecessary in Hearing (X News summary)",
+          "site": "X News",
+          "date": "Dec 17, 2026",
+          "href": "https://x.com/i/trending/2133399933117976831"
+        }
+      ],
+      "defaultOpen": false
+    },
+    {
+      "id": "schiff-dalilahs-law-cdl",
+      "title": "'Schiff keeps illegal truckers on the road'",
+      "side": "Right",
+      "volumeIndex": 62,
+      "accelIndex": 85,
+      "coverageIndex": 30,
+      "momentum": 63,
+      "posts24h": 2623,
+      "posts7d": 8777,
+      "priorDailyAvg": 1025.7,
+      "accel": 2.56,
+      "outlets": 3,
+      "trendingUS": false,
+      "query": "(\"Dalilah's Law\" OR \"Dalilahs Law\" OR (Schiff (CDL OR CDLs OR trucker OR truckers OR \"commercial driver\"))) lang:en",
+      "sentiment": "Angry",
+      "sentimentNote": "Carried from an earlier read and not re-sampled this morning: From a relevancy-sorted sample of original posts since 7 AM ET Wednesday: almost all angry at Schiff and Senate Democrats, led by Bill Melugin's post (about 4,200 likes) and copies of the Townhall headline.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 2,623 posts in the 24 hours to 7 AM ET Friday — down from last evening's 5,631, though still running 2.56× its prior daily average of 1,025.7 as conservative accounts keep attacking Sen. Adam Schiff over 'Dalilah's Law' and commercial driver's licenses.",
+      "talkingPoints": [
+        "Democrats just voted to keep illegal aliens driving 80,000-pound trucks.",
+        "Schiff blocked a bill named for a child killed in a crash.",
+        "Truckers who can't read English can't read road signs.",
+        "California hands out CDLs to illegals."
+      ],
+      "amplifiers": "Bill Melugin (Fox News), Sen. Banks, Townhall, California Globe and pro-Trump accounts.",
+      "whyItWorks": "One senator's objection is easy to frame as 'Democrats blocked it,' and big trucks plus a named victim make the stakes feel physical. It ties Schiff, a long-time target, to the immigration issue the Right wants to keep in the news.",
+      "audience": "Pro-enforcement voters, truckers and drivers, and Californians angry at state policy.",
+      "counter": "A unanimous-consent request skips hearings and amendments; one objection sends a bill back to regular order, it doesn't kill it. FreightWaves' breakdown says the bill doesn't contain everything that was promised. Ask why it couldn't go through committee.",
+      "factChecks": [],
+      "sources": [
+        {
+          "title": "Adam Schiff Kills Jim Banks' Dalilah's Law and Keeps Illegal Truckers Rolling",
+          "site": "Townhall",
+          "date": "Dec 16, 2026",
+          "href": "https://townhall.com/news/jeff-charles/2026/12/16/adam-schiff-kills-jim-banks-dalilahs-law-and-keeps-illegal-truckers-rolling-n2688197"
+        },
+        {
+          "title": "Schiff Blocks Dalilah's Law Aimed at Removing Illegal Alien CDL Holders from California Roads",
+          "site": "California Globe",
+          "date": "Dec 16, 2026",
+          "href": "https://californiaglobe.com/fr/schiff-blocks-dalilahs-law-aimed-at-removing-illegal-alien-cdl-holders-from-california-roads/"
+        },
+        {
+          "title": "Dalilah's Law Is Moving Through Congress: what is actually in it",
+          "site": "FreightWaves",
+          "href": "https://www.freightwaves.com/news/dalilahs-law-is-moving-through-congress-here-is-everything-that-is-actually-in-it-everything-that-was-promised-but-is-not-and-the-parts-nobody-is-talking-about"
+        },
+        {
+          "title": "Senator Banks Introduces the Dalilah Law to Get Illegal Truckers Off America's Roads",
+          "site": "Office of Sen. Jim Banks",
+          "href": "https://www.banks.senate.gov/news/press-releases/senator-banks-introduces-the-dalilah-law-to-get-illegal-truckers-off-americas-roads/"
+        },
+        {
+          "title": "Senate Democrats Block Bill to Bar Illegal Immigrants from Truck Licenses",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133285251762036888"
+        },
+        {
+          "title": "Post: Senate Democrats blocked Sen. Banks' CDL bill",
+          "site": "X",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/BillMelugin_/status/2133273204181639586"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 0
+        },
+        {
+          "label": "Dec 12",
+          "value": 26
+        },
+        {
+          "label": "Dec 13",
+          "value": 15
+        },
+        {
+          "label": "Dec 14",
+          "value": 0
+        },
+        {
+          "label": "Dec 15",
+          "value": 12
+        },
+        {
+          "label": "Dec 16",
+          "value": 5330
+        },
+        {
+          "label": "Dec 17",
+          "value": 3305
+        },
+        {
+          "label": "Dec 18*",
+          "value": 89
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 231
+        },
+        {
+          "label": "8 AM",
+          "value": 257
+        },
+        {
+          "label": "9 AM",
+          "value": 261
+        },
+        {
+          "label": "10 AM",
+          "value": 264
+        },
+        {
+          "label": "11 AM",
+          "value": 216
+        },
+        {
+          "label": "12 PM",
+          "value": 206
+        },
+        {
+          "label": "1 PM",
+          "value": 163
+        },
+        {
+          "label": "2 PM",
+          "value": 201
+        },
+        {
+          "label": "3 PM",
+          "value": 121
+        },
+        {
+          "label": "4 PM",
+          "value": 138
+        },
+        {
+          "label": "5 PM",
+          "value": 125
+        },
+        {
+          "label": "6 PM",
+          "value": 100
+        },
+        {
+          "label": "7 PM",
+          "value": 64
+        },
+        {
+          "label": "8 PM",
+          "value": 46
+        },
+        {
+          "label": "9 PM",
+          "value": 60
+        },
+        {
+          "label": "10 PM",
+          "value": 51
+        },
+        {
+          "label": "11 PM",
+          "value": 30
+        },
+        {
+          "label": "12 AM",
+          "value": 19
+        },
+        {
+          "label": "1 AM",
+          "value": 9
+        },
+        {
+          "label": "2 AM",
+          "value": 11
+        },
+        {
+          "label": "3 AM",
+          "value": 4
+        },
+        {
+          "label": "4 AM",
+          "value": 14
+        },
+        {
+          "label": "5 AM",
+          "value": 13
+        },
+        {
+          "label": "6 AM",
+          "value": 19
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "defaultOpen": false
+    },
+    {
+      "id": "mace-mcbride",
+      "title": "Nancy Mace's farewell: 'Tim McBride is a man'",
+      "side": "Right",
+      "volumeIndex": 64,
+      "accelIndex": 50,
+      "coverageIndex": 40,
+      "momentum": 55,
+      "posts24h": 3300,
+      "posts7d": 16402,
+      "priorDailyAvg": 2183.7,
+      "accel": 1.51,
+      "outlets": 4,
+      "trendingUS": false,
+      "query": "Mace McBride lang:en",
+      "sentiment": "Celebratory, mocking",
+      "sentimentNote": "Carried from an earlier read and not re-sampled this morning: From a relevancy-sorted sample of original posts since 7 AM ET Wednesday: nearly all cheer Mace and repeat 'Tim McBride' (for example ThePatriotOasis, about 600 likes); many misgender McBride. Critical posts note the chamber was nearly empty during the speech.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 3,300 posts in the 24 hours to 7 AM ET Friday — down from last evening's 7,612, still running 1.51× its prior daily average of 2,183.7 as clips of Rep. Nancy Mace's farewell floor remarks continue circulating on Right-wing feeds.",
+      "talkingPoints": [
+        "'Tim McBride is a man.'",
+        "A man will never know the struggle of real, biological women.",
+        "Mace went out swinging and said what Republicans won't.",
+        "Democrats elected a man to speak for women."
+      ],
+      "amplifiers": "Large pro-Trump aggregator accounts (ThePatriotOasis, ThePatriotTea, GOP_is_Gutless, sgtnewsnetwork), The Daily Wire and Fox News.",
+      "whyItWorks": "It turns a farewell speech into a clip with a single, repeatable line, and the deadname is the joke, so every share spreads it. Trans issues reliably rally the base, and it lets the Right punch at a sitting Democrat while the party is riding a midterm win.",
+      "audience": "Social conservatives, anti-trans activists, and Republicans who like Mace's combative style.",
+      "counter": "McBride won her seat; Mace is leaving hers. A farewell speech spent attacking a colleague's identity says more about the speaker than the target. Don't repeat the deadname to rebut it.",
+      "factChecks": [],
+      "sources": [
+        {
+          "title": "Mace takes parting jabs at Rep. Sarah McBride during farewell speech",
+          "site": "Fox News",
+          "date": "Dec 16, 2026",
+          "href": "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man"
+        },
+        {
+          "title": "Sarah McBride Fires Back at Nancy Mace's Farewell Rant",
+          "site": "The Advocate",
+          "date": "Dec 16, 2026",
+          "href": "https://www.advocate.com/politics/national/sarah-mcbride-nancy-mace-farewell"
+        },
+        {
+          "title": "Nancy Mace Fires Parting Shot At Trans-Identifying Dem",
+          "site": "The Daily Wire",
+          "date": "Dec 16, 2026",
+          "href": "https://www.dailywire.com/news/nancy-mace-fires-parting-shot-at-trans-identifying-dem-tim-mcbride-is-a-man"
+        },
+        {
+          "title": "Nancy Mace Uses Her Farewell Speech to Mock Someone Who Actually Won Their Election",
+          "site": "Jezebel",
+          "date": "Dec 16, 2026",
+          "href": "https://www.jezebel.com/nancy-mace-uses-her-farewell-speech-to-mock-someone-who-actually-won-their-election"
+        },
+        {
+          "title": "Nancy Mace Challenges Sarah McBride in Farewell Speech",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133056789101097222"
+        },
+        {
+          "title": "Post: Mace uses farewell speech to go at McBride",
+          "site": "X",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/ThePatriotOasis/status/2133238904681594907"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 3
+        },
+        {
+          "label": "Dec 12",
+          "value": 0
+        },
+        {
+          "label": "Dec 13",
+          "value": 0
+        },
+        {
+          "label": "Dec 14",
+          "value": 0
+        },
+        {
+          "label": "Dec 15",
+          "value": 13
+        },
+        {
+          "label": "Dec 16",
+          "value": 11811
+        },
+        {
+          "label": "Dec 17",
+          "value": 4320
+        },
+        {
+          "label": "Dec 18*",
+          "value": 255
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 234
+        },
+        {
+          "label": "8 AM",
+          "value": 301
+        },
+        {
+          "label": "9 AM",
+          "value": 329
+        },
+        {
+          "label": "10 AM",
+          "value": 233
+        },
+        {
+          "label": "11 AM",
+          "value": 232
+        },
+        {
+          "label": "12 PM",
+          "value": 177
+        },
+        {
+          "label": "1 PM",
+          "value": 193
+        },
+        {
+          "label": "2 PM",
+          "value": 178
+        },
+        {
+          "label": "3 PM",
+          "value": 188
+        },
+        {
+          "label": "4 PM",
+          "value": 149
+        },
+        {
+          "label": "5 PM",
+          "value": 101
+        },
+        {
+          "label": "6 PM",
+          "value": 145
+        },
+        {
+          "label": "7 PM",
+          "value": 118
+        },
+        {
+          "label": "8 PM",
+          "value": 143
+        },
+        {
+          "label": "9 PM",
+          "value": 105
+        },
+        {
+          "label": "10 PM",
+          "value": 123
+        },
+        {
+          "label": "11 PM",
+          "value": 96
+        },
+        {
+          "label": "12 AM",
+          "value": 42
+        },
+        {
+          "label": "1 AM",
+          "value": 46
+        },
+        {
+          "label": "2 AM",
+          "value": 41
+        },
+        {
+          "label": "3 AM",
+          "value": 33
+        },
+        {
+          "label": "4 AM",
+          "value": 27
+        },
+        {
+          "label": "5 AM",
+          "value": 25
+        },
+        {
+          "label": "6 AM",
+          "value": 41
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "defaultOpen": false
+    },
+    {
+      "id": "trump-asleep-g20",
+      "title": "'Sleepy Don' — the G20 nodding-off clips keep circulating as the summit closes",
+      "side": "Far Left",
+      "momentum": 51,
+      "volumeIndex": 63,
+      "accelIndex": 19,
+      "coverageIndex": 70,
+      "posts24h": 2801,
+      "posts7d": 32801,
+      "priorDailyAvg": 5000,
+      "accel": 0.56,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "Trump (asleep OR sleeping OR dozing OR dozed OR drowsy OR \"Sleepy Don\" OR \"fell asleep\") (G20 OR summit OR Doral OR Miami) lang:en",
+      "sentiment": "Mocking and gleeful; memes and jokes dominate, with some age and fitness concern",
+      "sentimentNote": "Carried from an earlier read and not re-sampled this morning: Relevancy sample from about noon Monday to 7 AM ET Tuesday: memes (Erdoğan 'that was so fast bro,' a Chinese 'human alarm clock'), 'Sleepy Don returns' commentary, and a Bulwark video link. A satirical clip with a fake CNN graphic is also circulating (X News). This is a read of that sample, not a poll. Carried from this morning's read; not re-sampled this evening or this morning.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 2,801 posts in the 24 hours to 7 AM ET Friday — down from last evening's 7,248 (0.56× its prior daily average of 5,000.0) as the G20 summit clips fade behind the Epstein and Lutnick news.",
+      "talkingPoints": [
+        "He called Biden 'Sleepy Joe' and then fell asleep at his own summit.",
+        "He's 80 and can't stay awake in front of world leaders.",
+        "Xi and Erdoğan watched the president of the United States doze off."
+      ],
+      "amplifiers": "Anti-Trump commentary accounts, meme pages, The Bulwark, and international outlets (NDTV); PinkNews ran the 'Sleepy Don' headline.",
+      "whyItWorks": "It's visual, funny and easy to share, and it flips Trump's own 'Sleepy Joe' attack on him. It also feeds an age and fitness storyline the left has wanted since 2024.",
+      "audience": "Progressives, anti-Trump independents, and international audiences watching the G20.",
+      "counter": "Use the real CNN footage, not the satirical edit with the fake CNN graphic, and keep the focus on what he did at the summit (the gold statue, his own resort) rather than on health claims we can't verify.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 10
+        },
+        {
+          "label": "Dec 12",
+          "value": 10
+        },
+        {
+          "label": "Dec 13",
+          "value": 93
+        },
+        {
+          "label": "Dec 14",
+          "value": 7229
+        },
+        {
+          "label": "Dec 15",
+          "value": 8930
+        },
+        {
+          "label": "Dec 16",
+          "value": 12303
+        },
+        {
+          "label": "Dec 17",
+          "value": 4100
+        },
+        {
+          "label": "Dec 18*",
+          "value": 126
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 243
+        },
+        {
+          "label": "8 AM",
+          "value": 259
+        },
+        {
+          "label": "9 AM",
+          "value": 263
+        },
+        {
+          "label": "10 AM",
+          "value": 275
+        },
+        {
+          "label": "11 AM",
+          "value": 232
+        },
+        {
+          "label": "12 PM",
+          "value": 217
+        },
+        {
+          "label": "1 PM",
+          "value": 193
+        },
+        {
+          "label": "2 PM",
+          "value": 172
+        },
+        {
+          "label": "3 PM",
+          "value": 184
+        },
+        {
+          "label": "4 PM",
+          "value": 128
+        },
+        {
+          "label": "5 PM",
+          "value": 81
+        },
+        {
+          "label": "6 PM",
+          "value": 97
+        },
+        {
+          "label": "7 PM",
+          "value": 104
+        },
+        {
+          "label": "8 PM",
+          "value": 72
+        },
+        {
+          "label": "9 PM",
+          "value": 68
+        },
+        {
+          "label": "10 PM",
+          "value": 51
+        },
+        {
+          "label": "11 PM",
+          "value": 36
+        },
+        {
+          "label": "12 AM",
+          "value": 45
+        },
+        {
+          "label": "1 AM",
+          "value": 22
+        },
+        {
+          "label": "2 AM",
+          "value": 13
+        },
+        {
+          "label": "3 AM",
+          "value": 9
+        },
+        {
+          "label": "4 AM",
+          "value": 5
+        },
+        {
+          "label": "5 AM",
+          "value": 10
+        },
+        {
+          "label": "6 AM",
+          "value": 22
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "Trump drifts to sleep repeatedly during G20 meeting",
+          "site": "CNN",
+          "href": "https://www.cnn.com/2026/12/14/politics/video/trump-eyes-closing-g20-vrtc",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "Trump Accused of Falling Asleep Again at G20 Summit",
+          "site": "Newsweek",
+          "href": "https://www.newsweek.com/trump-accused-falling-asleep-again-g20-summit-12825506",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "'Sleepy Don': Trump appears to nod off at the G20 he's hosting at his own golf resort",
+          "site": "PinkNews",
+          "href": "https://www.thepinknews.com/2026/12/14/trump-g20-summit-2026/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Trump, 80, Struggles to Keep His Eyes Open at G20 Summit",
+          "site": "The Daily Beast",
+          "href": "https://www.thedailybeast.com/trump-80-struggles-to-keep-his-eyes-open-at-g20-summit-at-trump-national-doral-miami-florida",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "title": "Caught On Camera: Trump Nods Off At G20 As Erdogan Watches",
+          "site": "NDTV",
+          "href": "https://www.ndtv.com/world-news/caught-on-camera-trump-nods-off-at-g20-as-erdogan-watches-internet-explodes-12465439",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "Satirical Clip Shows Erdoğan Tampering with Trump's Toupee at G20 (X News summary)",
+          "site": "X News",
+          "href": "https://x.com/i/trending/2132672699868520667",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "title": "Ted Lieu calls on President Donald Trump to 'stop sleeping' at G20 summit",
+          "site": "The Hill",
+          "date": "Dec 15, 2026",
+          "href": "https://thehill.com/homenews/house/6282640-lieu-criticizes-trump-g20/"
+        },
+        {
+          "title": "'Dozy Don': Trump appears to fall asleep at G20 summit, sparking online mockery",
+          "site": "France 24",
+          "date": "Dec 15, 2026",
+          "href": "https://www.france24.com/en/tv-shows/truth-or-fake/20261215-dozy-don-trump-appears-to-fall-asleep-at-g20-summit-sparking-online-mockery"
+        },
+        {
+          "title": "Clinton Shares AI Cartoon Jabbing Trump's G20 with Putin",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133188886398718292"
+        }
+      ],
+      "defaultOpen": false
+    },
+    {
+      "id": "carroll-scotus-appeal",
+      "title": "'SCOTUS is going to wipe out the Carroll verdict'",
+      "side": "Right",
+      "volumeIndex": 62,
+      "accelIndex": 32,
+      "coverageIndex": 50,
+      "momentum": 51,
+      "posts24h": 2564,
+      "posts7d": 18466,
+      "priorDailyAvg": 2650.3,
+      "accel": 0.97,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "(\"Jean Carroll\" OR \"E. Jean\") (\"Supreme Court\" OR SCOTUS OR appeal OR \"Westfall Act\") lang:en",
+      "sentiment": "Triumphant",
+      "sentimentNote": "Carried from an earlier read and not re-sampled this morning: From a relevancy-sorted sample of original posts since 7 AM ET Wednesday: mostly breaking-news posts, with pro-Trump accounts (for example Andrew Kolvet, about 1,300 likes) framing it as the first step to the verdict being dismissed; a few call Carroll names. Little visible Democratic pushback in the sample.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 2,564 posts in the 24 hours to 7 AM ET Friday — cooling from last evening's 7,693 (0.97× its prior daily average of 2,650.3) as Right-wing legal commentary settles into wait-and-see mode on Trump's Supreme Court petition in the E. Jean Carroll case.",
+      "talkingPoints": [
+        "The Supreme Court is about to toss the Carroll 'hoax' verdict.",
+        "Trump was acting as president when he spoke, so the government, not Trump, is the defendant (Westfall Act).",
+        "Lawfare against Trump is collapsing one case at a time (Comey, now Carroll).",
+        "Carroll will never see the $83 million."
+      ],
+      "amplifiers": "Pro-Trump media and influencer accounts (Andrew Kolvet, NewsSlingshot, LuckyStrikeRpt) and court-watcher accounts posting it as breaking news.",
+      "whyItWorks": "A cert grant sounds like a win, and 'the Supreme Court agrees with Trump' is easy to share before anyone reads that the court only took the case. It slots into the same week as the Comey dismissal, so it feeds a 'the cases against him are falling apart' story.",
+      "audience": "Trump supporters, people who followed the Carroll trials, and legal-news followers.",
+      "counter": "The court agreed to hear an argument, it didn't rule. The question is narrow: whether a president's personal insults about a woman he was found liable for sexually abusing count as part of his job. The 2023 verdict that he sexually abused her stands and isn't before the court.",
+      "factChecks": [
+        {
+          "claim": "The Supreme Court tossed or ruled for Trump on the Carroll verdict.",
+          "rating": "Misleading",
+          "detail": "On Dec. 16 the court only agreed to hear the Justice Department's Westfall Act appeal of the $83.3 million judgment; it has not ruled, and the verdict stands for now.",
+          "href": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+          "outlet": "BBC News"
+        }
+      ],
+      "sources": [
+        {
+          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "site": "BBC News",
+          "date": "Dec 16, 2026",
+          "href": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
+        },
+        {
+          "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+          "site": "The New York Times",
+          "date": "Dec 16, 2026",
+          "href": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+        },
+        {
+          "title": "Supreme Court to review Trump's appeal of $83M verdict for E. Jean Carroll",
+          "site": "CNN",
+          "date": "Dec 16, 2026",
+          "href": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court"
+        },
+        {
+          "title": "Supreme Court to hear Trump appeal of $83.3 million E. Jean Carroll verdict",
+          "site": "Axios",
+          "date": "Dec 16, 2026",
+          "href": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal"
+        },
+        {
+          "title": "SCOTUS to decide if Trump has to pay E. Jean Carroll $83M",
+          "site": "Law&Crime",
+          "date": "Dec 16, 2026",
+          "href": "https://lawandcrime.com/supreme-court/scotus-tees-up-major-case-that-may-save-trump-from-having-to-pay-larger-e-jean-carroll-penalty/"
+        },
+        {
+          "title": "Supreme Court Takes Up Trump E. Jean Carroll Defamation Appeal",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133214445698470276"
+        },
+        {
+          "title": "Post: Supreme Court agrees to hear DOJ's appeal in the Carroll case",
+          "site": "X",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/AndrewKolvet/status/2133228678418952311"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 7
+        },
+        {
+          "label": "Dec 12",
+          "value": 2
+        },
+        {
+          "label": "Dec 13",
+          "value": 7
+        },
+        {
+          "label": "Dec 14",
+          "value": 6
+        },
+        {
+          "label": "Dec 15",
+          "value": 21
+        },
+        {
+          "label": "Dec 16",
+          "value": 14601
+        },
+        {
+          "label": "Dec 17",
+          "value": 3650
+        },
+        {
+          "label": "Dec 18*",
+          "value": 172
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 203
+        },
+        {
+          "label": "8 AM",
+          "value": 233
+        },
+        {
+          "label": "9 AM",
+          "value": 230
+        },
+        {
+          "label": "10 AM",
+          "value": 247
+        },
+        {
+          "label": "11 AM",
+          "value": 193
+        },
+        {
+          "label": "12 PM",
+          "value": 177
+        },
+        {
+          "label": "1 PM",
+          "value": 157
+        },
+        {
+          "label": "2 PM",
+          "value": 112
+        },
+        {
+          "label": "3 PM",
+          "value": 85
+        },
+        {
+          "label": "4 PM",
+          "value": 99
+        },
+        {
+          "label": "5 PM",
+          "value": 109
+        },
+        {
+          "label": "6 PM",
+          "value": 93
+        },
+        {
+          "label": "7 PM",
+          "value": 128
+        },
+        {
+          "label": "8 PM",
+          "value": 61
+        },
+        {
+          "label": "9 PM",
+          "value": 73
+        },
+        {
+          "label": "10 PM",
+          "value": 126
+        },
+        {
+          "label": "11 PM",
+          "value": 66
+        },
+        {
+          "label": "12 AM",
+          "value": 42
+        },
+        {
+          "label": "1 AM",
+          "value": 27
+        },
+        {
+          "label": "2 AM",
+          "value": 14
+        },
+        {
+          "label": "3 AM",
+          "value": 28
+        },
+        {
+          "label": "4 AM",
+          "value": 22
+        },
+        {
+          "label": "5 AM",
+          "value": 16
+        },
+        {
+          "label": "6 AM",
+          "value": 23
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "defaultOpen": false
+    },
+    {
+      "id": "pretti-ochoa-murder-charge",
+      "title": "'A rogue prosecutor is charging an ICE agent' — DHS calls the Pretti murder charge 'retaliation' and Bovino calls the agent 'a hero'",
+      "side": "Right",
+      "momentum": 50,
+      "volumeIndex": 67,
+      "accelIndex": 9,
+      "coverageIndex": 70,
+      "posts24h": 4605,
+      "posts7d": 109151,
+      "priorDailyAvg": 17424.3,
+      "accel": 0.26,
+      "outlets": 11,
+      "trendingUS": false,
+      "query": "(Ochoa OR Pretti) (charged OR charges OR charge OR murder OR Moriarty OR \"Supremacy Clause\" OR immunity) lang:en",
+      "sentiment": "Polarized; the left celebrates the first charge, the Right calls it a political prosecution that the Supremacy Clause will kill",
+      "sentimentNote": "Carried from an earlier read and not re-sampled this morning: Relevancy samples of original posts from 7 AM to about 5 PM ET Tuesday, plus a narrower sample on 'Supremacy Clause', 'immunity', 'lawfare' and 'rogue'. Right-leaning posts call it 'political prosecution' and 'lawfare against ICE' and predict removal to federal court and immunity; left-leaning posts say 'finally, charges.' Many replies are Grok answering legal questions. This is a read of those samples, not a poll. Carried from the previous read; not re-sampled this morning.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 4,605 posts in the 24 hours to 7 AM ET Friday — cooling from last evening's 10,865 (0.26× its high 7-day baseline of 17,424.3/day) as the Epstein override dominated Washington, though Right-wing accounts continue pressing the Supremacy Clause immunity defense for the charged ICE agent.",
+      "talkingPoints": [
+        "A rogue, Soros-backed prosecutor is putting a federal officer on trial for enforcing the law.",
+        "This is lawfare against ICE: Minnesota can't stop deportations, so it charges the agents.",
+        "The Supremacy Clause protects federal officers; the case will go to federal court and die there.",
+        "Pretti 'assaulted federal agents while carrying a gun', so the agent should walk.",
+        "'Only federal agencies can charge a federal officer' (DHS's line, which overstates the law).",
+        "'Charge Mayor Frey for inciting this' (Bovino)."
+      ],
+      "amplifiers": "Conservative legal and news accounts framing it as 'political prosecution' and 'lawfare' (for example a law-firm account calling it a Supremacy Clause test, and the Bubblebathgirl account), plus pro-ICE reply guys predicting immunity; The Daily Wire covered the charge.",
+      "whyItWorks": "It flips a murder charge into a story about a 'rogue' Democratic prosecutor, which supporters already distrust after the Minnesota fraud and Somali storylines. 'Supremacy Clause' sounds like a settled legal trump card, so it gives followers certainty that the case will collapse without anyone having to defend the shooting itself.",
+      "audience": "Pro-enforcement Republicans, law-enforcement supporters, and people already following the Minnesota fraud and FEMA stories.",
+      "counter": "Supremacy Clause immunity isn't automatic: it covers a federal officer only if what he did was authorized and necessary, and a court decides that on the evidence (Lawfare). The complaint cites video and statements that Pretti was disarmed and restrained when shots were fired. Let the court weigh it instead of declaring the result in advance.",
+      "factChecks": [
+        {
+          "claim": "Federal officers acting in their official duties can only be investigated and charged by other federal agencies (DHS).",
+          "rating": "False as stated",
+          "detail": "States can and do charge federal officers; the officer can then move the case to federal court and claim Supremacy Clause immunity, which applies only if a judge finds his actions were authorized by federal law and necessary and proper. Whether Ochoa qualifies is unresolved.",
+          "href": "https://www.lawfaremedia.org/article/minnesota-can-prosecute-jonathan-ross-but-it-may-not-be-easy",
+          "outlet": "Lawfare"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 17
+        },
+        {
+          "label": "Dec 12",
+          "value": 29
+        },
+        {
+          "label": "Dec 13",
+          "value": 12
+        },
+        {
+          "label": "Dec 14",
+          "value": 25
+        },
+        {
+          "label": "Dec 15",
+          "value": 67879
+        },
+        {
+          "label": "Dec 16",
+          "value": 34800
+        },
+        {
+          "label": "Dec 17",
+          "value": 6020
+        },
+        {
+          "label": "Dec 18*",
+          "value": 369
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 335
+        },
+        {
+          "label": "8 AM",
+          "value": 389
+        },
+        {
+          "label": "9 AM",
+          "value": 370
+        },
+        {
+          "label": "10 AM",
+          "value": 370
+        },
+        {
+          "label": "11 AM",
+          "value": 322
+        },
+        {
+          "label": "12 PM",
+          "value": 328
+        },
+        {
+          "label": "1 PM",
+          "value": 296
+        },
+        {
+          "label": "2 PM",
+          "value": 248
+        },
+        {
+          "label": "3 PM",
+          "value": 213
+        },
+        {
+          "label": "4 PM",
+          "value": 166
+        },
+        {
+          "label": "5 PM",
+          "value": 187
+        },
+        {
+          "label": "6 PM",
+          "value": 242
+        },
+        {
+          "label": "7 PM",
+          "value": 205
+        },
+        {
+          "label": "8 PM",
+          "value": 179
+        },
+        {
+          "label": "9 PM",
+          "value": 146
+        },
+        {
+          "label": "10 PM",
+          "value": 136
+        },
+        {
+          "label": "11 PM",
+          "value": 104
+        },
+        {
+          "label": "12 AM",
+          "value": 56
+        },
+        {
+          "label": "1 AM",
+          "value": 63
+        },
+        {
+          "label": "2 AM",
+          "value": 47
+        },
+        {
+          "label": "3 AM",
+          "value": 39
+        },
+        {
+          "label": "4 AM",
+          "value": 38
+        },
+        {
+          "label": "5 AM",
+          "value": 44
+        },
+        {
+          "label": "6 AM",
+          "value": 82
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+          "site": "Reuters",
+          "date": "Dec 15, 2026",
+          "href": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/"
+        },
+        {
+          "title": "Read the Murder Charges Against the Border Patrol Agent Jesus Ochoa",
+          "site": "The New York Times",
+          "date": "Dec 15, 2026",
+          "href": "https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html"
+        },
+        {
+          "title": "Federal agent Jesus Ochoa charged with murder for killing Alex Pretti",
+          "site": "Minnesota Star Tribune",
+          "date": "Dec 15, 2026",
+          "href": "https://www.startribune.com/pretti-murder-charges/601945185/"
+        },
+        {
+          "title": "Border Patrol agent charged with murder in Alex Pretti killing during Minnesota ICE surge",
+          "site": "MPR News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+        },
+        {
+          "title": "Border Patrol Agent Who Fatally Shot Alex Pretti Charged",
+          "site": "The Daily Wire",
+          "date": "Dec 15, 2026",
+          "href": "https://www.dailywire.com/news/border-patrol-agent-who-fatally-shot-alex-pretti-charged"
+        },
+        {
+          "title": "So You CAN Charge a Federal Immigration Agent with Murder, Then",
+          "site": "Jezebel",
+          "date": "Dec 15, 2026",
+          "href": "https://www.jezebel.com/alex-pretti-shooting-killing-murder-charges-minnesota-ice-border-patrol-agent-jesus-ochoa-second-shooter-justice-department"
+        },
+        {
+          "title": "Minnesota Can Prosecute Jonathan Ross—But It May Not Be Easy",
+          "site": "Lawfare",
+          "href": "https://www.lawfaremedia.org/article/minnesota-can-prosecute-jonathan-ross-but-it-may-not-be-easy"
+        },
+        {
+          "title": "X News: Minnesota prosecutors charge Border Patrol agent Jesus Ochoa with second-degree murder",
+          "site": "X",
+          "date": "Dec 15, 2026",
+          "href": "https://x.com/i/trending/2132913603376279742"
+        },
+        {
+          "title": "DHS calls murder charge against Border Patrol agent 'politically motivated retaliation'; Bovino calls agent 'a hero'",
+          "site": "KTTC",
+          "date": "Dec 16, 2026",
+          "href": "https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/"
+        },
+        {
+          "title": "Border Patrol agent Jesus Ochoa charged with murder in Alex Pretti shooting",
+          "site": "Fox News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+        },
+        {
+          "title": "Gregory Bovino Slams MN Officials Who Charged CBP Agent With Murder in Alex Pretti Shooting",
+          "site": "Townhall",
+          "date": "Dec 16, 2026",
+          "href": "https://townhall.com/news/mattvespa/2026/12/16/gregory-bovino-slams-mn-officials-who-charged-cbp-agent-with-murder-in-alex-pretti-shooting-n2688163"
+        },
+        {
+          "title": "Arrest warrant issued for U.S. border agent charged in Alex Pretti killing",
+          "site": "CNN",
+          "date": "Dec 16, 2026",
+          "href": "https://www.cnn.com/2026/12/16/us/video/pretti-killing-legal-prokupecz-live-ctw-121609aseg1-cnni-us-fast"
+        },
+        {
+          "title": "The Local: What's next in Alex Pretti murder case",
+          "site": "The New York Times",
+          "date": "Dec 16, 2026",
+          "href": "https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html"
+        },
+        {
+          "title": "Meme Compares Rittenhouse and Pretti Self-Defense Cases",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133318604812849523"
+        }
+      ],
+      "defaultOpen": false
+    },
+    {
+      "id": "house-staff-background-checks",
+      "title": "NEW: 'What are they hiding?' — Right blasts 197 House Democrats for blocking Hill staff background checks (H.Res. 1696)",
+      "side": "Right",
+      "momentum": 48,
+      "volumeIndex": 63,
+      "accelIndex": 36,
+      "coverageIndex": 30,
+      "posts24h": 3022,
+      "posts7d": 19931,
+      "priorDailyAvg": 2818.2,
+      "accel": 1.07,
+      "outlets": 3,
+      "trendingUS": false,
+      "query": "(\"H.Res. 1696\" OR \"H.Res 1696\" OR \"HRes 1696\" OR (\"background checks\" (staff OR staffers OR interns) (House OR Congress OR Democrats OR Cammack))) lang:en",
+      "sentiment": "Outraged and suspicious, framing the vote as Democrats shielding unvetted or foreign-tied staffers",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday focuses on Rep. Kat Cammack's H.Res. 1696 failing 220–202 under suspension of the rules, with Right-wing accounts zeroing in on the 197 Democratic 'no' votes and Rep. Glenn Ivey's 'solution in search of a problem' quote. This is a read, not a poll.",
+      "summary": "New this morning (Dec 18, 7:15 AM ET): 3,022 posts in the 24 hours to 7 AM ET Friday (19,931 over 7 days; 1.07× its prior daily average of 2,818.2) as conservative accounts kept hammering the House's 220–202 vote rejecting H.Res. 1696 under suspension of the rules (which required a two-thirds supermajority). Sponsored by Rep. Kat Cammack (R-Fla.), the resolution would have required Capitol Police criminal background checks within 90 days of hiring for House staff and interns plus disclosure of foreign citizenship or foreign-agent ties; 197 Democrats and 5 Republicans voted no (Congress.gov, Conservative Daily News, Civics Project).",
+      "talkingPoints": [
+        "197 House Democrats voted against basic criminal background checks and foreign-ties disclosure for congressional staffers.",
+        "Everyday Americans pass background checks for entry-level jobs, yet Congress exempts its own Hill offices.",
+        "Rep. Glenn Ivey called staff background checks 'a solution in search of a problem' — what are they trying to hide?",
+        "Even though 220 members voted yes, Democrats used the two-thirds suspension threshold to kill accountability."
+      ],
+      "amplifiers": "Rep. Kat Cammack, conservative aggregators (@libsoftiktok, @EricLDaugh), RedState, Conservative Daily News, and GOP roll-call graphics.",
+      "whyItWorks": "It taps into universal populist disgust at congressional double standards — voters assume Hill staffers already face strict vetting, so a 'no' vote on background checks sounds indefensible in a single headline.",
+      "audience": "Conservative and populist voters, swing voters skeptical of Washington insiders, and national-security hawks.",
+      "counter": "Give the procedural and bipartisan facts: H.Res. 1696 actually won a 220–202 majority (15 Democrats voted yes, while 5 Republicans including Clay Higgins voted no), and it failed only because GOP leadership brought it up under suspension of the rules requiring two-thirds instead of a simple-majority rule vote.",
+      "factChecks": [
+        {
+          "claim": "The House 'vetoed' or overwhelmingly rejected background checks for congressional staffers.",
+          "rating": "Missing context",
+          "detail": "H.Res. 1696 won a 220–202 majority on Dec. 15 (204R, 15D, 1I yea; 197D, 5R nay) but failed because it was brought under suspension of the rules, which requires a two-thirds supermajority.",
+          "href": "https://www.congress.gov/bill/119th-congress/house-resolution/1696/all-info",
+          "outlet": "Congress.gov"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 2
+        },
+        {
+          "label": "Dec 12",
+          "value": 1
+        },
+        {
+          "label": "Dec 13",
+          "value": 1
+        },
+        {
+          "label": "Dec 14",
+          "value": 217
+        },
+        {
+          "label": "Dec 15",
+          "value": 5284
+        },
+        {
+          "label": "Dec 16",
+          "value": 10662
+        },
+        {
+          "label": "Dec 17",
+          "value": 3513
+        },
+        {
+          "label": "Dec 18*",
+          "value": 251
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 204
+        },
+        {
+          "label": "8 AM",
+          "value": 206
+        },
+        {
+          "label": "9 AM",
+          "value": 270
+        },
+        {
+          "label": "10 AM",
+          "value": 263
+        },
+        {
+          "label": "11 AM",
+          "value": 221
+        },
+        {
+          "label": "12 PM",
+          "value": 259
+        },
+        {
+          "label": "1 PM",
+          "value": 218
+        },
+        {
+          "label": "2 PM",
+          "value": 151
+        },
+        {
+          "label": "3 PM",
+          "value": 166
+        },
+        {
+          "label": "4 PM",
+          "value": 130
+        },
+        {
+          "label": "5 PM",
+          "value": 109
+        },
+        {
+          "label": "6 PM",
+          "value": 109
+        },
+        {
+          "label": "7 PM",
+          "value": 79
+        },
+        {
+          "label": "8 PM",
+          "value": 111
+        },
+        {
+          "label": "9 PM",
+          "value": 108
+        },
+        {
+          "label": "10 PM",
+          "value": 106
+        },
+        {
+          "label": "11 PM",
+          "value": 61
+        },
+        {
+          "label": "12 AM",
+          "value": 65
+        },
+        {
+          "label": "1 AM",
+          "value": 30
+        },
+        {
+          "label": "2 AM",
+          "value": 22
+        },
+        {
+          "label": "3 AM",
+          "value": 17
+        },
+        {
+          "label": "4 AM",
+          "value": 25
+        },
+        {
+          "label": "5 AM",
+          "value": 46
+        },
+        {
+          "label": "6 AM",
+          "value": 46
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "H.Res. 1696 — Amending the Rules of the House for criminal background checks of employees",
+          "site": "Congress.gov",
+          "date": "Dec 15, 2026",
+          "href": "https://www.congress.gov/bill/119th-congress/house-resolution/1696/text"
+        },
+        {
+          "title": "House Staffer Background Checks Fail 220-202, Democrats Vote No",
+          "site": "Conservative Daily News",
+          "date": "Dec 2026",
+          "href": "https://conservativedailynews.com/2026/12/house-rejects-background-checks-staffers-220-202-cammack/"
+        },
+        {
+          "title": "Rep. Cammack Calls Out Washington's Double Standard Following Failed Accountability Vote",
+          "site": "Rep. Kat Cammack",
+          "date": "Dec 2026",
+          "href": "https://cammack.house.gov/media/press-releases/rep-cammack-calls-out-washingtons-double-standard-following-failed-0"
+        }
+      ]
+    },
+    {
+      "id": "babbitt-double-standard-ochoa",
+      "title": "'They charge an ICE agent, but Ashli Babbitt's shooter walks free' — the Right's double-standard response to the Pretti charge",
+      "side": "Right",
+      "momentum": 41,
+      "volumeIndex": 57,
+      "accelIndex": 23,
+      "coverageIndex": 30,
+      "posts24h": 1460,
+      "posts7d": 13917,
+      "priorDailyAvg": 2076.2,
+      "accel": 0.7,
+      "outlets": 3,
+      "trendingUS": false,
+      "query": "(\"Ashli Babbitt\" OR Babbitt) (Ochoa OR Pretti OR charged OR \"Michael Byrd\" OR Byrd) lang:en",
+      "sentiment": "Angry and aggrieved; many posts call it proof that Democrats protect their own and Republicans 'deliver nothing'",
+      "sentimentNote": "Carried from an earlier read and not re-sampled this morning: Relevancy sample of original posts from 7 AM ET Tuesday to 7 AM ET Wednesday. Top posts compare Ochoa's charge with Capitol Police Lt. Michael Byrd, who shot Ashli Babbitt on Jan. 6, 2021 (one with about 4,900 likes says 'Democrats aren't afraid to act. Republicans talk big and deliver nothing'). This is a read of that sample, not a poll.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 1,460 posts in the 24 hours to 7 AM ET Friday — down from last evening's 3,938 (0.70× its prior daily average of 2,076.2), tracking the broader cooldown in the Pretti/Ochoa thread.",
+      "talkingPoints": [
+        "A state charges a Border Patrol agent, but Michael Byrd was never charged.",
+        "Two-tier justice: it depends on whose side the shooter is on.",
+        "Republicans have power and still won't charge Byrd.",
+        "'Charge Byrd' is the answer to 'charge Ochoa.'"
+      ],
+      "amplifiers": "Gun and Second Amendment influencer @Mrgunsngear, @PamelaHensley22, @lsferguson, and a long tail of reply-guys tagging Kash Patel and Jeanine Pirro's office.",
+      "whyItWorks": "It turns a story about a federal agent's conduct into a familiar 'two-tier justice' grievance with a martyr the base already knows, and it pressures Republican officials as well as Democrats.",
+      "audience": "Jan. 6 sympathizers, pro-ICE conservatives, and MAGA voters frustrated with their own party's leadership.",
+      "counter": "The cases were handled by different prosecutors under different facts: DOJ reviewed Byrd's shooting and declined charges in 2021; a state prosecutor brought this charge after reviewing video of Pretti's killing. Whether Ochoa's shooting was justified is for a court to decide.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 254
+        },
+        {
+          "label": "Dec 12",
+          "value": 445
+        },
+        {
+          "label": "Dec 13",
+          "value": 374
+        },
+        {
+          "label": "Dec 14",
+          "value": 375
+        },
+        {
+          "label": "Dec 15",
+          "value": 2292
+        },
+        {
+          "label": "Dec 16",
+          "value": 8034
+        },
+        {
+          "label": "Dec 17",
+          "value": 2012
+        },
+        {
+          "label": "Dec 18*",
+          "value": 131
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 185
+        },
+        {
+          "label": "8 AM",
+          "value": 176
+        },
+        {
+          "label": "9 AM",
+          "value": 151
+        },
+        {
+          "label": "10 AM",
+          "value": 128
+        },
+        {
+          "label": "11 AM",
+          "value": 172
+        },
+        {
+          "label": "12 PM",
+          "value": 83
+        },
+        {
+          "label": "1 PM",
+          "value": 70
+        },
+        {
+          "label": "2 PM",
+          "value": 69
+        },
+        {
+          "label": "3 PM",
+          "value": 54
+        },
+        {
+          "label": "4 PM",
+          "value": 49
+        },
+        {
+          "label": "5 PM",
+          "value": 43
+        },
+        {
+          "label": "6 PM",
+          "value": 47
+        },
+        {
+          "label": "7 PM",
+          "value": 31
+        },
+        {
+          "label": "8 PM",
+          "value": 32
+        },
+        {
+          "label": "9 PM",
+          "value": 20
+        },
+        {
+          "label": "10 PM",
+          "value": 11
+        },
+        {
+          "label": "11 PM",
+          "value": 8
+        },
+        {
+          "label": "12 AM",
+          "value": 4
+        },
+        {
+          "label": "1 AM",
+          "value": 4
+        },
+        {
+          "label": "2 AM",
+          "value": 3
+        },
+        {
+          "label": "3 AM",
+          "value": 1
+        },
+        {
+          "label": "4 AM",
+          "value": 35
+        },
+        {
+          "label": "5 AM",
+          "value": 30
+        },
+        {
+          "label": "6 AM",
+          "value": 54
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "sources": [
+        {
+          "title": "Department of Justice Closes Investigation into the Death of Ashli Babbitt",
+          "site": "U.S. Department of Justice",
+          "date": "Apr 14, 2021",
+          "href": "https://justice.gov/usao-dc/pr/department-justice-closes-investigation-death-ashli-babbitt"
+        },
+        {
+          "title": "Border Patrol agent Jesus Ochoa charged with murder in Alex Pretti shooting",
+          "site": "Fox News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+        },
+        {
+          "title": "Border Patrol agent charged with murdering Alex Pretti",
+          "site": "Sahan Journal",
+          "href": "https://sahanjournal.com/public-safety/border-patrol-agent-charged-murder-jesus-ochoa-alex-pretti/"
+        }
+      ],
+      "defaultOpen": false
+    },
+    {
+      "id": "sudan-tps-temporary",
+      "title": "'Temporary means temporary': Sudan TPS ended",
+      "side": "Right",
+      "volumeIndex": 55,
+      "accelIndex": 32,
+      "coverageIndex": 20,
+      "momentum": 41,
+      "posts24h": 1115,
+      "posts7d": 8065,
+      "priorDailyAvg": 1158.3,
+      "accel": 0.96,
+      "outlets": 2,
+      "trendingUS": false,
+      "query": "(Sudan OR Sudanese) (TPS OR \"Temporary Protected Status\" OR temporary) lang:en",
+      "sentiment": "Approving",
+      "sentimentNote": "Carried from an earlier read and not re-sampled this morning: From a relevancy-sorted sample of original posts since 7 AM ET Wednesday: mostly breaking-news posts from pro-enforcement accounts (Bill Melugin, about 3,800 likes; Breanna Morello; Bubblebathgirl: 'Temporary is finally temporary'), with a minority of critics pointing to Sudan's civil war.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 1,115 posts in the 24 hours to 7 AM ET Friday — down from last evening's 3,583 (0.96× its prior daily average of 1,158.3) as the Sudan TPS termination debate settles.",
+      "talkingPoints": [
+        "Temporary Protected Status was always meant to be temporary, not amnesty.",
+        "29 years is not temporary.",
+        "End TPS for every country that is stable enough.",
+        "Trump is keeping his promise on immigration."
+      ],
+      "amplifiers": "Fox News' Bill Melugin, Breanna Morello, Bubblebathgirl, and DHS's own statement.",
+      "whyItWorks": "'Temporary' is in the program's name, so 'temporary means temporary' sounds like common sense and needs no knowledge of Sudan. It follows the Somali and Minnesota storylines, so supporters read it as the same promise being kept.",
+      "audience": "Immigration hawks and Trump supporters following the deportation push.",
+      "counter": "TPS is tied to conditions on the ground, not a calendar. Sudan is in a civil war with a hunger crisis (X News). Ask what changed in Sudan that makes return safe, since DHS's own reason is legal eligibility, not improved safety.",
+      "factChecks": [],
+      "sources": [
+        {
+          "title": "DHS Terminates Temporary Protected Status for Sudan",
+          "site": "U.S. Department of Homeland Security",
+          "date": "Dec 16, 2026",
+          "href": "https://www.dhs.gov/news/2026/12/16/dhs-terminates-temporary-protected-status-sudan"
+        },
+        {
+          "title": "DHS Terminates Temporary Protected Status for Sudan",
+          "site": "USCIS",
+          "date": "Dec 16, 2026",
+          "href": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan"
+        },
+        {
+          "title": "US terminating deportation protections for Sudanese migrants",
+          "site": "Reuters",
+          "date": "Dec 16, 2026",
+          "href": "https://www.reuters.com/world/us-ends-temporary-protected-status-sudanese-migrants-2026-12-16/"
+        },
+        {
+          "title": "DHS ends Sudan temporary protected status after 29 years, 60-day delay",
+          "site": "Fox News",
+          "date": "Dec 16, 2026",
+          "href": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years"
+        },
+        {
+          "title": "Trump Administration Ends TPS for Sudanese Nationals After 29 Years",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133246089356878263"
+        },
+        {
+          "title": "Post: DHS terminating TPS for Sudanese nationals",
+          "site": "X",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/BillMelugin_/status/2133234830502510918"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 11*",
+          "value": 87
+        },
+        {
+          "label": "Dec 12",
+          "value": 25
+        },
+        {
+          "label": "Dec 13",
+          "value": 4
+        },
+        {
+          "label": "Dec 14",
+          "value": 33
+        },
+        {
+          "label": "Dec 15",
+          "value": 11
+        },
+        {
+          "label": "Dec 16",
+          "value": 6199
+        },
+        {
+          "label": "Dec 17",
+          "value": 1626
+        },
+        {
+          "label": "Dec 18*",
+          "value": 80
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 94
+        },
+        {
+          "label": "8 AM",
+          "value": 125
+        },
+        {
+          "label": "9 AM",
+          "value": 86
+        },
+        {
+          "label": "10 AM",
+          "value": 105
+        },
+        {
+          "label": "11 AM",
+          "value": 101
+        },
+        {
+          "label": "12 PM",
+          "value": 90
+        },
+        {
+          "label": "1 PM",
+          "value": 54
+        },
+        {
+          "label": "2 PM",
+          "value": 56
+        },
+        {
+          "label": "3 PM",
+          "value": 43
+        },
+        {
+          "label": "4 PM",
+          "value": 34
+        },
+        {
+          "label": "5 PM",
+          "value": 30
+        },
+        {
+          "label": "6 PM",
+          "value": 47
+        },
+        {
+          "label": "7 PM",
+          "value": 54
+        },
+        {
+          "label": "8 PM",
+          "value": 35
+        },
+        {
+          "label": "9 PM",
+          "value": 30
+        },
+        {
+          "label": "10 PM",
+          "value": 24
+        },
+        {
+          "label": "11 PM",
+          "value": 27
+        },
+        {
+          "label": "12 AM",
+          "value": 20
+        },
+        {
+          "label": "1 AM",
+          "value": 11
+        },
+        {
+          "label": "2 AM",
+          "value": 11
+        },
+        {
+          "label": "3 AM",
+          "value": 5
+        },
+        {
+          "label": "4 AM",
+          "value": 7
+        },
+        {
+          "label": "5 AM",
+          "value": 8
+        },
+        {
+          "label": "6 AM",
+          "value": 18
+        }
+      ],
+      "hourlyNote": "Hourly X post counts for this query, labeled in ET. The window runs from 7:00 AM ET Thursday, Dec 17, 2026, through 7:00 AM ET Friday, Dec 18, 2026.",
+      "defaultOpen": false
+    }
+  ]
+}
