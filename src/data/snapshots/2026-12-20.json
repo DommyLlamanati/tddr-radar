@@ -1,0 +1,4454 @@
+{
+  "id": "2026-12-20",
+  "updatedAt": "2026-12-20T07:10:00-05:00",
+  "updatedLabel": "Sunday, Dec 20, 2026 · 7:10 AM ET",
+  "timezone": "America/New_York",
+  "title": "TDDR Narrative Tracker — Sunday Morning, Dec 20, 2026",
+  "summary": "Melania Trump's Epstein rebuke of Rep. Thomas Massie nearly doubled overnight to 79,453 posts in 24 hours (13.85× acceleration), while 'Never Vance!' AmericaFest heckling surged almost threefold to 39,738 posts (57.97×). Three new narratives broke into the feed overnight: incoming House GOP Leader Jim Jordan warning of a third Trump impeachment (10,824 posts, 41.18×), populist conservatives pushing to oust Senate Leader John Thune over the SAVE Act (4,697 posts), and Senate Democrats blocking the $1.15T defense bill 56–42 over Iran war limits as Sen. Chris Coons announces a Jan. 3 war-origins probe (6,130 posts).",
+  "trends": {
+    "pulledAtLabel": "7:06 AM ET Sunday, Dec 20, 2026",
+    "names": [
+      "Good Sunday",
+      "Miami",
+      "La Granja VIP",
+      "#True5GxTeeTeeGraduation",
+      "FOREVER PROUD OF 2TEE",
+      "Texas Tech",
+      "Bills",
+      "Bears",
+      "Todd Haynes",
+      "Josh Allen",
+      "Burna",
+      "#AEWWorldsEnd",
+      "Davido",
+      "Haney",
+      "#TeeTeeGraduationCelebration",
+      "Castellanos",
+      "Mensah",
+      "Joey McGuire",
+      "Cook",
+      "Hannah",
+      "Spencer Pratt",
+      "Ben Johnson",
+      "PETA",
+      "The Protect College Sports Act",
+      "Timothée Chalamet"
+    ],
+    "detail": "Live U.S. X trends (WOEID 23424977) pulled at 7:06 AM ET Sunday morning; sports, Sunday greetings, and entertainment dominate the list (plus 'The Protect College Sports Act' following the Senate's overnight sprint), so none of the 20 tracked political narratives receive the +30 U.S. trend bonus this morning."
+  },
+  "countsPulledLabel": "7:07 AM ET Sunday, Dec 20, 2026 (168h hourly window ending 7:00 AM ET)",
+  "hottestQueryDetail": "Melania Trump vs. Thomas Massie over Epstein files leads 24-hour volume at 79,453 posts (up from 43,567 Saturday evening), followed by 'Never Vance!' AmericaFest heckling at 39,738 posts.",
+  "factCheckOutletsDetail": "Active fact-checks verified from Snopes, PolitiFact, FactCheck.org, and Lead Stories; overnight Senate votes and Saturday blowups carry primary reporting from Reuters, Politico, WSJ, BBC, The Hill, and Fox News.",
+  "oppositionNote": {
+    "lead": "What 'opposition' means here",
+    "body": "Right = narratives the Right is pushing against Democrats, immigrants, Democratic-run places, judicial rulings, GOP defectors, Senate leadership, and pro-Israel orthodoxy after the Democratic midterm wave. Far Left = pressure and attacks from the party's left on Trump, Vance, the Cabinet, military escalation in Iran and Cuba, and conservative movement leaders. New this morning: Jim Jordan's warning that Democrats will impeach Trump again (Right), MAGA and Heritage calls to oust John Thune over the SAVE Act (Right), and the Senate's 56–42 blockade of the $1.15T NDAA over Iran war limits alongside Sen. Chris Coons's Jan. 3 probe (Far Left). Broad queries capture cross-partisan debate, so volume is not agreement with either frame."
+  },
+  "methodology": [
+    "Every count in this snapshot was pulled from X's recent-search counts endpoint at hourly granularity for the 168-hour window ending 7:00 AM ET Sunday, Dec 20, 2026, paired with the live U.S. X trends list pulled at 7:06 AM ET.",
+    "Score = 50% volume index + 30% acceleration index + 20% coverage index. Volume index is 100 × log10(1 + last-24h posts) / log10(1 + the highest last-24h count in this set); the highest this morning is the Melania/Massie Epstein query at 79,453, so volume indices are scaled to that ceiling. Acceleration index is 100 × min(last-24h / prior daily average, 3) / 3. Prior daily average is (seven-day total − last 24h) / 6. Coverage index is 70 × min(outlets, 7) / 7, plus 30 if the topic was on the U.S. X trends list when we pulled it; 'outlets' counts distinct news and fact-check outlets linked or confirmed for the card (official pages and X are not counted).",
+    "Counts are query matches from X recent-search counts, not unique posts or unique users, and queries can overlap (Melania/Massie, Epstein Files Act II, Tulsi, Laken Riley Act, and Tuberville share posts; TPUSA/AmFest, Never Vance, and Gaetz/McEntee share posts). Replies are included. Sentiment is a qualitative label from relevancy-sorted samples of original posts for the three new Sunday morning cards; carried cards retain their latest read. No metric in this snapshot is estimated: every count comes from X's counts endpoint."
+  ],
+  "formula": {
+    "volumeWeight": 0.5,
+    "accelWeight": 0.3,
+    "coverageWeight": 0.2,
+    "volumeCeilingPosts": 79453,
+    "accelCap": 3,
+    "coverageOutletCap": 7,
+    "coverageOutletPoints": 70,
+    "trendBonus": 30,
+    "last24hWindow": "7:00 AM ET Dec 19, 2026 through 7:00 AM ET Dec 20, 2026 (exactly 24 hours)",
+    "sevenDayWindow": "a 168-hour window from ~7:00 AM ET Dec 13, 2026, through 7:00 AM ET Dec 20, 2026"
+  },
+  "chartCaption": "Composite momentum (0–100) across all 20 active opposition narratives as of 7:10 AM ET Sunday, Dec 20, 2026, combining 24-hour X volume, acceleration against the prior 6-day average, and news/trend coverage.",
+  "volumeChartCaption": "24-hour X query matches (7:00 AM ET Dec 19 – 7:00 AM ET Dec 20, 2026) for every tracked narrative. Melania vs. Massie leads at 79,453 posts, followed by Never Vance at 39,738.",
+  "dailyChartCaption": "Daily X query matches (ET) over the trailing 7-day window; asterisks mark partial first and final days.",
+  "noFactCheckNote": "No standalone PolitiFact, FactCheck.org, Snopes, or AP/Reuters fact-check has published on this specific claim yet; primary reporting is linked in Sources.",
+  "feedCaption": "All 20 active narratives (10 Right, 10 Far Left) ranked by Sunday morning momentum (compared against Saturday's 5:10 PM ET snapshot). Noncitizen voting amendment dropped off after cooling to 630 posts in 24h.",
+  "disinfo": {
+    "caption": "Active fact-checks and claim verifications tied to narratives moving in Sunday morning's feed.",
+    "caveatLead": "Why some viral claims lack a formal rating yet",
+    "caveatBody": "Overnight weekend flare-ups—including competing claims over who organized the 'Never Vance' AmericaFest hecklers, viral TPUSA after-party videos, and Massie's unsubstantiated Epstein insinuations—are moving faster than formal fact-check desks publish. Primary reporting from Reuters, Politico, WSJ, BBC, and The Hill is linked on those cards alongside standing fact-checks from Snopes, PolitiFact, FactCheck.org, and Lead Stories.",
+    "links": [
+      {
+        "title": "Is Trump going to sue Congress over Epstein files bill?",
+        "site": "Snopes",
+        "date": "Dec 19, 2026",
+        "href": "https://www.snopes.com/newsletter-archive/will-trump-sue-congress-over-epstein-files-bill/"
+      },
+      {
+        "title": "12 Luigi Mangione claims we fact-checked before his sentencing",
+        "site": "Snopes",
+        "date": "Dec 18, 2026",
+        "href": "https://www.snopes.com/collections/luigi-mangione-sentencing/"
+      },
+      {
+        "title": "As US rhetoric against Cuba rises, could an invasion be coming?",
+        "site": "PolitiFact",
+        "date": "Dec 18, 2026",
+        "href": "https://politifact.com/article/2026/dec/18/cuba-trump-us-invasion-military-intervention/"
+      },
+      {
+        "title": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+        "site": "FactCheck.org",
+        "date": "Dec 18, 2026",
+        "href": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/"
+      },
+      {
+        "title": "The Whoppers of 2026",
+        "site": "FactCheck.org",
+        "date": "Dec 18, 2026",
+        "href": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/"
+      },
+      {
+        "title": "Fact-checking Trump's veto memo on Epstein records bill",
+        "site": "PolitiFact",
+        "date": "Dec 17, 2026",
+        "href": "https://politifact.com/article/2026/dec/17/trump-veto-letter-jeffrey-epstein-congress/"
+      },
+      {
+        "title": "Fact Check: New York Times Did NOT Publish 'How Every Classic Christmas Movie Perpetuates White Supremacy'",
+        "site": "Lead Stories",
+        "date": "Dec 18, 2026",
+        "href": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-new-york-times-did-not-publish-article-under-headline-how-every-classic-christmas-movie-perpetuates-white-supremacy.html"
+      }
+    ]
+  },
+  "sourceListIntro": "Primary reporting and fact-checks verified for the Sunday, Dec 20, 2026 morning snapshot.",
+  "sourceList": [
+    {
+      "title": "Is Trump going to sue Congress over Epstein files bill?",
+      "site": "Snopes",
+      "date": "Dec 19, 2026",
+      "href": "https://www.snopes.com/newsletter-archive/will-trump-sue-congress-over-epstein-files-bill/"
+    },
+    {
+      "title": "12 Luigi Mangione claims we fact-checked before his sentencing",
+      "site": "Snopes",
+      "date": "Dec 18, 2026",
+      "href": "https://www.snopes.com/collections/luigi-mangione-sentencing/"
+    },
+    {
+      "title": "As US rhetoric against Cuba rises, could an invasion be coming?",
+      "site": "PolitiFact",
+      "date": "Dec 18, 2026",
+      "href": "https://politifact.com/article/2026/dec/18/cuba-trump-us-invasion-military-intervention/"
+    },
+    {
+      "title": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+      "site": "FactCheck.org",
+      "date": "Dec 18, 2026",
+      "href": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/"
+    },
+    {
+      "title": "The Whoppers of 2026",
+      "site": "FactCheck.org",
+      "date": "Dec 18, 2026",
+      "href": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/"
+    },
+    {
+      "title": "Fact-checking Trump's veto memo on Epstein records bill",
+      "site": "PolitiFact",
+      "date": "Dec 17, 2026",
+      "href": "https://politifact.com/article/2026/dec/17/trump-veto-letter-jeffrey-epstein-congress/"
+    },
+    {
+      "title": "Fact Check: New York Times Did NOT Publish 'How Every Classic Christmas Movie Perpetuates White Supremacy'",
+      "site": "Lead Stories",
+      "date": "Dec 18, 2026",
+      "href": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-new-york-times-did-not-publish-article-under-headline-how-every-classic-christmas-movie-perpetuates-white-supremacy.html"
+    },
+    {
+      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+      "site": "Reuters",
+      "date": "Dec 19, 2026",
+      "href": "https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/"
+    },
+    {
+      "title": "Melania Trump Denies Rep. Thomas Massie Epstein Files Claim",
+      "site": "Breitbart",
+      "date": "Dec 19, 2026",
+      "href": "https://www.breitbart.com/politics/2026/12/19/melania-trump-to-massie-quote-a-single-passage-or-apologize-for-lies/"
+    },
+    {
+      "title": "Melania Trump Fires Back at Thomas Massie Over Epstein Files Claims",
+      "site": "TMZ",
+      "date": "Dec 19, 2026",
+      "href": "https://www.tmz.com/2026/12/19/melania-trump-responds-thomas-massie-epstein-files-claims/"
+    },
+    {
+      "title": "JD Vance booed and heckled at Turning Point conference",
+      "site": "Politico",
+      "date": "Dec 19, 2026",
+      "href": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004"
+    },
+    {
+      "title": "JD Vance Booed at Conservative Gathering Marked by Signs of MAGA Frustration",
+      "site": "Wall Street Journal",
+      "date": "Dec 19, 2026",
+      "href": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5"
+    },
+    {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "site": "BBC News",
+      "date": "Dec 19, 2026",
+      "href": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o"
+    },
+    {
+      "title": "X News: Aerial Performer Video Draws Hypocrisy Claims at TPUSA After-Party",
+      "site": "X",
+      "date": "Dec 20, 2026",
+      "href": "https://x.com/i/trending/2134505822525026499"
+    },
+    {
+      "title": "X News: Phoenix Party Tribute to Charlie Kirk Sparks Misinformation and Backlash",
+      "site": "X",
+      "date": "Dec 20, 2026",
+      "href": "https://x.com/i/trending/2134527374100234313"
+    },
+    {
+      "title": "Hegseth lays out his four B's: Bibles, babies, borders, bullets",
+      "site": "Washington Examiner",
+      "date": "Dec 18, 2026",
+      "href": "https://www.washingtonexaminer.com/policy/defense/4839723/hegseth-lays-out-his-four-bs-guiding-principles-bibles-babies-borders-bullets-vision-of-christian-nation/"
+    },
+    {
+      "title": "X News: Gaetz Claims U.S. Could Fund Healthcare by Ending Israel's Wars",
+      "site": "X",
+      "date": "Dec 20, 2026",
+      "href": "https://x.com/i/trending/2134329219626811743"
+    },
+    {
+      "title": "'No more American blood for Israel,' ex-US representative says",
+      "site": "Anadolu Agency",
+      "date": "Dec 19, 2026",
+      "href": "https://aa.com.tr/en/middle-east/no-more-american-blood-for-israel-ex-us-representative-says/4164436"
+    },
+    {
+      "title": "LIVE NOW: Pete Hegseth, Ben Carson, Matt Gaetz, and Steve Bannon Speak at AmericaFest 2026 (Day 2)",
+      "site": "The Epoch Times",
+      "date": "Dec 18, 2026",
+      "href": "https://www.theepochtimes.com/us/live-now-pete-hegseth-ben-carson-matt-gaetz-and-steve-bannon-speak-at-americafest-2026-day-2-post-6138395"
+    },
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "site": "Reuters",
+      "date": "Dec 18, 2026",
+      "href": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
+    },
+    {
+      "title": "Live updates: Luigi Mangione sentenced to more than 35 years in prison",
+      "site": "AP News",
+      "date": "Dec 18, 2026",
+      "href": "https://apnews.com/live/luigi-mangione-sentence-12-18-2026"
+    },
+    {
+      "title": "Luigi Mangione sentenced to just over 35 years in prison: live updates",
+      "site": "CNN",
+      "date": "Dec 18, 2026",
+      "href": "https://www.cnn.com/2026/12/18/us/live-news/luigi-mangione-federal-sentencing"
+    },
+    {
+      "title": "Rep Jim Jordan warns Democrats will try to impeach President Trump again",
+      "site": "Fox News",
+      "date": "Dec 19, 2026",
+      "href": "https://www.foxnews.com/video/6409940988112"
+    },
+    {
+      "title": "“They’re Going to Waste MILLIONS MORE”: Jim Jordan Warns Democrats Will Impeach Trump Again",
+      "site": "The Union Star",
+      "date": "Dec 19, 2026",
+      "href": "https://www.theunionstar.com/theyre-going-to-waste-millions-more-jim-jordan-warns-democrats-will-impeach-trump-again-is-revenge-coming/"
+    },
+    {
+      "title": "Rep. Jordan Predicts 3rd Trump Impeachment by Dems",
+      "site": "Newsmax",
+      "date": "Nov 12, 2026",
+      "href": "https://www.newsmax.com/politics/jim-jordan-hakeem-jeffries-impeachment/2026/11/12/id/1276111"
+    },
+    {
+      "title": "Thune calls Heritage Foundation president 'ill-informed,' 'irrelevant' after criticism",
+      "site": "The Hill",
+      "date": "Dec 19, 2026",
+      "href": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/"
+    },
+    {
+      "title": "Thune calls Heritage president Kevin Roberts 'irrelevant'",
+      "site": "Washington Examiner",
+      "date": "Dec 19, 2026",
+      "href": "https://www.washingtonexaminer.com/news/senate/4840722/thune-roberts-heritage-foundation-into-ground/"
+    },
+    {
+      "title": "Top GOP Senator Shreds Heritage Foundation Prez as 'Increasingly Irrelevant'",
+      "site": "Mediaite",
+      "date": "Dec 19, 2026",
+      "href": "https://www.mediaite.com/politics/top-gop-senator-shreds-heritage-foundation-prez-as-increasingly-irrelevant/"
+    },
+    {
+      "title": "Epstein Files: Tulsi Gabbard Faces MAGA Backlash After Breaking With Trump",
+      "site": "Newsweek",
+      "date": "Dec 18, 2026",
+      "href": "https://www.newsweek.com/tulsi-gabbard-maga-epstein-files-donald-trump-veto-12841392"
+    },
+    {
+      "title": "Ugly Epstein brawl breaks out between two ex-Trump officials: 'You were completely absent'",
+      "site": "Raw Story",
+      "date": "Dec 18, 2026",
+      "href": "https://www.rawstory.com/jeffrey-epstein-2678778499/"
+    },
+    {
+      "title": "WATCH: Dan Bongino RIPS Tulsi Gabbard for suddenly caring about Epstein case",
+      "site": "The Right Scoop",
+      "date": "Dec 18, 2026",
+      "href": "https://therightscoop.com/watch-dan-bongino-rips-tulsi-gabbard-for-suddenly-caring-about-epstein-case/"
+    },
+    {
+      "title": "X News: Pentagon Reviews Military Options Targeting Cuba Amid Rising Tensions",
+      "site": "X",
+      "date": "Dec 19, 2026",
+      "href": "https://x.com/i/trending/2134345994330677327"
+    },
+    {
+      "title": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials",
+      "site": "ABC News",
+      "date": "Dec 18, 2026",
+      "href": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930"
+    },
+    {
+      "title": "Schumer plans 100 days of temptation for Senate Republicans",
+      "site": "Axios",
+      "date": "Dec 18, 2026",
+      "href": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump"
+    },
+    {
+      "title": "Schumer lays out 'fast lane' priorities for Democrats' Senate majority",
+      "site": "Roll Call",
+      "date": "Dec 18, 2026",
+      "href": "https://www.rollcall.com/2026/12/18/schumer-lays-out-fast-lane-priorities-for-democrats-senate-majority"
+    }
+  ],
+  "narratives": [
+    {
+      "id": "melania-massie-epstein",
+      "title": "'Your accusations and innuendo are lies' — Melania Trump torches Rep. Thomas Massie over Epstein files claim as MAGA rallies",
+      "side": "Right",
+      "volumeIndex": 100,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "momentum": 94,
+      "posts24h": 79453,
+      "posts7d": 113884,
+      "priorDailyAvg": 5738.5,
+      "accel": 13.85,
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 88
+        },
+        {
+          "label": "Dec 14",
+          "value": 207
+        },
+        {
+          "label": "Dec 15",
+          "value": 295
+        },
+        {
+          "label": "Dec 16",
+          "value": 599
+        },
+        {
+          "label": "Dec 17",
+          "value": 14970
+        },
+        {
+          "label": "Dec 18",
+          "value": 15985
+        },
+        {
+          "label": "Dec 19",
+          "value": 70145
+        },
+        {
+          "label": "Dec 20*",
+          "value": 11595
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 388
+        },
+        {
+          "label": "8 AM",
+          "value": 570
+        },
+        {
+          "label": "9 AM",
+          "value": 824
+        },
+        {
+          "label": "10 AM",
+          "value": 1022
+        },
+        {
+          "label": "11 AM",
+          "value": 1135
+        },
+        {
+          "label": "12 PM",
+          "value": 5236
+        },
+        {
+          "label": "1 PM",
+          "value": 7539
+        },
+        {
+          "label": "2 PM",
+          "value": 7287
+        },
+        {
+          "label": "3 PM",
+          "value": 6639
+        },
+        {
+          "label": "4 PM",
+          "value": 5790
+        },
+        {
+          "label": "5 PM",
+          "value": 5495
+        },
+        {
+          "label": "6 PM",
+          "value": 5321
+        },
+        {
+          "label": "7 PM",
+          "value": 4885
+        },
+        {
+          "label": "8 PM",
+          "value": 4481
+        },
+        {
+          "label": "9 PM",
+          "value": 4018
+        },
+        {
+          "label": "10 PM",
+          "value": 3908
+        },
+        {
+          "label": "11 PM",
+          "value": 3320
+        },
+        {
+          "label": "12 AM",
+          "value": 2432
+        },
+        {
+          "label": "1 AM",
+          "value": 1834
+        },
+        {
+          "label": "2 AM",
+          "value": 1436
+        },
+        {
+          "label": "3 AM",
+          "value": 1411
+        },
+        {
+          "label": "4 AM",
+          "value": 1296
+        },
+        {
+          "label": "5 AM",
+          "value": 1398
+        },
+        {
+          "label": "6 AM",
+          "value": 1788
+        }
+      ],
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "(Melania OR FLOTUS) (Massie OR Epstein OR \"Theo Von\" OR lies OR apology) lang:en",
+      "sentiment": "Furious / retaliatory",
+      "sentimentNote": "Relevancy-sorted posts from 2–5 PM ET Saturday are overwhelmingly pro-Melania MAGA accounts calling Massie a 'traitor' and 'RINO' and urging defamation suits, with a smaller counter-current backing Massie's Epstein transparency push.",
+      "summary": "First Lady Melania Trump ignited Saturday's biggest political firestorm after outgoing Kentucky Rep. Thomas Massie suggested on Theo Von's podcast that the Epstein files might contain something 'really embarrassing to Melania' that President Trump does not want released. Posting from both her personal account and @FLOTUS, Melania called Massie's remarks 'lies,' dared him to 'quote a single passage' from millions of pages, and demanded a public apology — sending both 'Massie' (86,046) and 'Melania' (66,655) onto the U.S. X trends list.",
+      "talkingPoints": [
+        "Melania's exact challenge — 'You have millions of pages at your disposal. Quote a single passage' — proves Massie is trading in baseless innuendo rather than evidence.",
+        "Massie is a bitter outgoing RINO trying to smear the First Lady on podcasts after bucking Trump on the Epstein Files Transparency Act II veto override.",
+        "Melania should sue Massie for defamation for recycling debunked Epstein insinuations she already denied publicly in April 2026."
+      ],
+      "amplifiers": "Melania Trump (@MELANIATRUMP / @FLOTUS), Gateway Pundit, Catturd, Townhall, Fox News, New York Post, and high-engagement MAGA influencers.",
+      "whyItWorks": "Going after a First Lady without citing a single document lets MAGA flip a bruising Epstein veto override into a clean 'put up or shut up' loyalty test against one of Trump's loudest GOP critics.",
+      "audience": "Core MAGA voters, Trump loyalists angry at Republican defectors over the Epstein override, and conservative media audiences.",
+      "counter": "Separate Massie's unsubstantiated podcast speculation from the bipartisan law Congress just passed over Trump's veto: nobody needs to smear Melania to demand full DOJ compliance with the Epstein Files Transparency Act II, and MAGA is using Massie's overreach to distract from why Trump tried to veto disclosure in the first place.",
+      "factChecks": [],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026.",
+      "sources": [
+        {
+          "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+          "site": "Reuters",
+          "date": "Dec 19, 2026",
+          "href": "https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/"
+        },
+        {
+          "title": "Melania Trump Denies Rep. Thomas Massie Epstein Files Claim",
+          "site": "Breitbart",
+          "date": "Dec 19, 2026",
+          "href": "https://www.breitbart.com/politics/2026/12/19/melania-trump-to-massie-quote-a-single-passage-or-apologize-for-lies/"
+        },
+        {
+          "title": "Melania Trump Fires Back at Thomas Massie Over Epstein Files Claims",
+          "site": "TMZ",
+          "date": "Dec 19, 2026",
+          "href": "https://www.tmz.com/2026/12/19/melania-trump-responds-thomas-massie-epstein-files-claims/"
+        },
+        {
+          "title": "Melania Trump calls Thomas Massie's Epstein allegations 'lies'",
+          "site": "BBC News",
+          "date": "Dec 19, 2026",
+          "href": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"
+        },
+        {
+          "title": "Melania Trump calls for Rep. Thomas Massie to apologize after interview",
+          "site": "Fox News",
+          "date": "Dec 19, 2026",
+          "href": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files"
+        },
+        {
+          "title": "Melania Trump claps back after lawmaker accuses Epstein files of having 'something embarrassing' about her",
+          "site": "New York Post",
+          "date": "Dec 19, 2026",
+          "href": "https://nypost.com/2026/12/19/us-news/melania-trump-claps-back-after-lawmaker-accuses-epstein-files-of-having-something-embarassing-about-her/"
+        },
+        {
+          "title": "Melania Trump Bites Back After Thomas Massie Suggests Epstein Files May Be 'Embarrassing' for Her",
+          "site": "Mediaite",
+          "date": "Dec 19, 2026",
+          "href": "https://www.mediaite.com/politics/trump/melania-trump-bites-back-after-thomas-massie-suggests-epstein-files-may-be-embarrassing-for-her/"
+        },
+        {
+          "title": "Melania Trump Blasts Massie Over Epstein Files Claim: 'Learn to Tell the Truth'",
+          "site": "Townhall",
+          "date": "Dec 19, 2026",
+          "href": "https://townhall.com/news/scott-mcclallen/2026/12/19/melania-trump-torches-massie-over-epstein-files-claim-learn-to-tell-the-truth-n2688376"
+        },
+        {
+          "title": "Melania Trump dares Thomas Massie to 'quote a single passage' from the Epstein files",
+          "site": "PinkNews",
+          "date": "Dec 19, 2026",
+          "href": "https://www.thepinknews.com/2026/12/19/melania-trump-massie-epstein/"
+        }
+      ],
+      "defaultOpen": true
+    },
+    {
+      "id": "never-vance-amfest",
+      "title": "'Never Vance!' — JD Vance booed at AmericaFest as 'ankle biters' meltdown goes viral",
+      "side": "Far Left",
+      "volumeIndex": 94,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "momentum": 91,
+      "posts24h": 39738,
+      "posts7d": 43851,
+      "priorDailyAvg": 685.5,
+      "accel": 57.97,
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 116
+        },
+        {
+          "label": "Dec 14",
+          "value": 316
+        },
+        {
+          "label": "Dec 15",
+          "value": 507
+        },
+        {
+          "label": "Dec 16",
+          "value": 265
+        },
+        {
+          "label": "Dec 17",
+          "value": 307
+        },
+        {
+          "label": "Dec 18",
+          "value": 1860
+        },
+        {
+          "label": "Dec 19",
+          "value": 32529
+        },
+        {
+          "label": "Dec 20*",
+          "value": 7951
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 76
+        },
+        {
+          "label": "8 AM",
+          "value": 95
+        },
+        {
+          "label": "9 AM",
+          "value": 218
+        },
+        {
+          "label": "10 AM",
+          "value": 233
+        },
+        {
+          "label": "11 AM",
+          "value": 265
+        },
+        {
+          "label": "12 PM",
+          "value": 285
+        },
+        {
+          "label": "1 PM",
+          "value": 320
+        },
+        {
+          "label": "2 PM",
+          "value": 1378
+        },
+        {
+          "label": "3 PM",
+          "value": 4608
+        },
+        {
+          "label": "4 PM",
+          "value": 4618
+        },
+        {
+          "label": "5 PM",
+          "value": 3949
+        },
+        {
+          "label": "6 PM",
+          "value": 3551
+        },
+        {
+          "label": "7 PM",
+          "value": 3032
+        },
+        {
+          "label": "8 PM",
+          "value": 2699
+        },
+        {
+          "label": "9 PM",
+          "value": 2394
+        },
+        {
+          "label": "10 PM",
+          "value": 2164
+        },
+        {
+          "label": "11 PM",
+          "value": 1902
+        },
+        {
+          "label": "12 AM",
+          "value": 1478
+        },
+        {
+          "label": "1 AM",
+          "value": 1237
+        },
+        {
+          "label": "2 AM",
+          "value": 1136
+        },
+        {
+          "label": "3 AM",
+          "value": 1111
+        },
+        {
+          "label": "4 AM",
+          "value": 966
+        },
+        {
+          "label": "5 AM",
+          "value": 997
+        },
+        {
+          "label": "6 AM",
+          "value": 1026
+        }
+      ],
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "(\"Never Vance\" OR (Vance (AmFest OR AmericaFest OR TPUSA OR booed OR hecklers OR protesters))) lang:en",
+      "sentiment": "Mocking / schadenfreude-heavy",
+      "sentimentNote": "Viral clips of Vance getting booed and snapping at hecklers are being blasted across X by progressive clip accounts alongside right-wing 'Never Vance' spam campaigns, pushing 'Never Vance' onto U.S. trends.",
+      "summary": "Vice President JD Vance's Saturday keynote at Turning Point USA's AmericaFest in Phoenix was repeatedly disrupted by at least 100 hecklers chanting 'Never Vance!' and 'McEntee!' — prompting Vance to curse from the podium ('Get your a** on up here and speak for yourself') and rip them as 'ankle biters.' While the disruption inside the hall came from disaffected young right-wing and groyper-aligned factions testing his 2028 viability, progressive clip accounts immediately weaponized the footage as proof the post-midterm MAGA coalition is fracturing in public.",
+      "talkingPoints": [
+        "Even at Turning Point USA's flagship youth conference, JD Vance cannot hold a friendly room without getting drowned out by 'Never Vance!' chants.",
+        "Losing his cool and cursing at hecklers as 'ankle biters' exposes how brittle Trump's 2028 heir apparent is after the GOP's 2026 midterm losses.",
+        "The AmericaFest revolt shows MAGA's young-right coalition is tearing itself apart over foreign wars, Israel, and who inherits the movement."
+      ],
+      "amplifiers": "Progressive clip accounts (@Acyn), Raw Story, Mediaite, The Independent, Newsweek, and coordinated 'Never Vance' / pro-McEntee right-wing accounts on X.",
+      "whyItWorks": "Live video of a sitting Vice President getting booed by his own party's youth base requires zero spin — it delivers instant schadenfreude for the Left while reinforcing the 'MAGA is collapsing' midterm narrative.",
+      "audience": "Anti-Trump progressives, political junkies tracking 2028 positioning, and disaffected young conservatives split over Vance's leadership.",
+      "counter": "Don't mistake a loud groyper and populist faction booing Vance from the Right for a progressive opening — the hecklers were chanting for John McEntee and opposing Vance's foreign policy, meaning Democrats still have to win persuadable voters on kitchen-table issues rather than assuming GOP infighting hands them 2028.",
+      "factChecks": [],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026.",
+      "sources": [
+        {
+          "title": "JD Vance booed and heckled at Turning Point conference",
+          "site": "Politico",
+          "date": "Dec 19, 2026",
+          "href": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004"
+        },
+        {
+          "title": "JD Vance Booed at Conservative Gathering Marked by Signs of MAGA Frustration",
+          "site": "Wall Street Journal",
+          "date": "Dec 19, 2026",
+          "href": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5"
+        },
+        {
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "site": "BBC News",
+          "date": "Dec 19, 2026",
+          "href": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o"
+        },
+        {
+          "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+          "site": "Reuters",
+          "date": "Dec 19, 2026",
+          "href": "https://www.reuters.com/world/us/vance-tests-2028-message-with-young-conservatives-after-republican-midterm-2026-12-19/"
+        },
+        {
+          "title": "JD Vance booed at AmericaFest after Nick Fuentes urged followers to heckle him",
+          "site": "PinkNews",
+          "date": "Dec 20, 2026",
+          "href": "https://www.thepinknews.com/2026/12/20/jd-vance-americafest-boos-2026/"
+        },
+        {
+          "title": "Vice President JD Vance booed while speaking at AmericaFest in Phoenix",
+          "site": "USA Today",
+          "date": "Dec 19, 2026",
+          "href": "https://www.usatoday.com/story/news/politics/2026/12/19/vance-booed-while-speaking-at-americafest/93312224007/"
+        },
+        {
+          "title": "Vance tests 2028 message with young conservatives after Republican midterm losses",
+          "site": "Reuters",
+          "date": "Dec 19, 2026",
+          "href": "https://www.reuters.com/world/us/vance-tests-2028-message-with-young-conservatives-after-republican-midterm-losses-2026-12-19/"
+        },
+        {
+          "title": "JD Vance Confronts Protesters Who Interrupt Turning Point Speech",
+          "site": "Newsweek",
+          "date": "Dec 19, 2026",
+          "href": "https://www.newsweek.com/jd-vance-confronts-protesters-who-interrupt-turning-point-speech-12843140"
+        },
+        {
+          "title": "Vance challenges AmFest heckler to take the stage: 'Get your a-- on up here'",
+          "site": "Fox News",
+          "date": "Dec 19, 2026",
+          "href": "https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here"
+        },
+        {
+          "title": "JD Vance yells over jeering crowd during Turning Point speech: 'Get your a** up here and speak for yourself'",
+          "site": "The Independent",
+          "date": "Dec 19, 2026",
+          "href": "https://www.independent.co.uk/news/world/americas/us-politics/vance-turning-point-speech-crowd-reaction-b3105776.html"
+        },
+        {
+          "title": "Cursing JD Vance erupts at 'ankle biters' as 'Never Vance' chants hijack his speech",
+          "site": "Raw Story",
+          "date": "Dec 19, 2026",
+          "href": "https://www.rawstory.com/jd-vance-2678788192/"
+        }
+      ]
+    },
+    {
+      "id": "tpusa-amfest-backlash",
+      "title": "'Bibles, babies, borders, bullets' — AmFest spirals with Hegseth's Harvard stunt, Myron Gaines's expulsion, and young-GOP Trump fatigue",
+      "side": "Far Left",
+      "momentum": 85,
+      "volumeIndex": 82,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "posts24h": 10886,
+      "posts7d": 30886,
+      "priorDailyAvg": 3333.3,
+      "accel": 3.27,
+      "outlets": 8,
+      "trendingUS": false,
+      "query": "(TPUSA OR AmFest OR AmericaFest) (Trump OR Kirk OR Hegseth OR media OR midterm OR \"free speech\" OR backlash OR disappointed) lang:en",
+      "sentiment": "Mocking / fractured",
+      "sentimentNote": "Relevancy-sorted posts (Dec 18–19) climbed to 13,135 (+68% over Friday PM) as Defense Secretary Pete Hegseth mocked college as a scam and mailed back his Harvard degree, TPUSA booted antisemitic streamer Myron Gaines (sending 'Myron' and 'Andrew Wilson' onto U.S. X trends), and Phoenix attendees told reporters they were disappointed with Trump.",
+      "summary": "Turning Point USA's AmericaFest in Phoenix stayed at the center of political X overnight, jumping from 7,832 to 13,135 posts (10.2x the prior daily average) with four AmFest-linked names ('McEntee', 'Myron', 'Matt Gaetz', 'Andrew Wilson') on the U.S. trends list. Critics on the left mocked Hegseth's 'four B's' speech and theatrical stunt mailing back his Harvard degree, while TPUSA faced simultaneous fire from anti-extremism critics for letting streamer Myron Gaines roam the convention floor and from groypers attacking Erika Kirk after TPUSA finally canceled his pass.",
+      "talkingPoints": [
+        "Critics hammer Defense Secretary Pete Hegseth for delivering a partisan, Christian-nationalist 'Bibles, babies, borders, and bullets' speech at a youth political conference.",
+        "Progressive accounts mock Erika Kirk's attempt to blame 'the media' for Turning Point's 2026 midterm losses rather than voter backlash to Trump's agenda.",
+        "Journalists and critics call out TPUSA hypocrisy after Arizona Republic reporter Stephanie Murray and dissenting right-wing figures were denied entry despite 'free speech' rhetoric.",
+        "Left-leaning outlets highlight on-the-ground reporting from Phoenix showing young conservatives openly voicing disappointment with Trump and affordability."
+      ],
+      "amplifiers": "Progressive media critics, The New Republic, HuffPost, Mediaite, Arizona local journalists, and rival MAGA factions.",
+      "whyItWorks": "A sitting Defense Secretary delivering a culture-war catchphrase ('Bibles, babies, borders, bullets') alongside visible cracks in the youth conservative coalition gives critics both an ideological target and a 'MAGA in disarray' storyline.",
+      "audience": "Progressive political junkies, college-educated voters, and journalists tracking post-midterm fractures on the Right.",
+      "counter": "Keep the focus on verifiable actions—specifically whether a Defense Secretary's partisan rhetoric aligns with Pentagon norms and what voters actually cited in the 2026 midterms—rather than getting pulled into conference-gossip side battles.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 1070
+        },
+        {
+          "label": "Dec 14",
+          "value": 1062
+        },
+        {
+          "label": "Dec 15",
+          "value": 598
+        },
+        {
+          "label": "Dec 16",
+          "value": 487
+        },
+        {
+          "label": "Dec 17",
+          "value": 2565
+        },
+        {
+          "label": "Dec 18",
+          "value": 11704
+        },
+        {
+          "label": "Dec 19",
+          "value": 12171
+        },
+        {
+          "label": "Dec 20*",
+          "value": 1229
+        }
+      ],
+      "sources": [
+        {
+          "title": "X News: Aerial Performer Video Draws Hypocrisy Claims at TPUSA After-Party",
+          "site": "X",
+          "date": "Dec 20, 2026",
+          "href": "https://x.com/i/trending/2134505822525026499"
+        },
+        {
+          "title": "X News: Phoenix Party Tribute to Charlie Kirk Sparks Misinformation and Backlash",
+          "site": "X",
+          "date": "Dec 20, 2026",
+          "href": "https://x.com/i/trending/2134527374100234313"
+        },
+        {
+          "title": "Hegseth lays out his four B's: Bibles, babies, borders, bullets",
+          "site": "Washington Examiner",
+          "date": "Dec 18, 2026",
+          "href": "https://www.washingtonexaminer.com/policy/defense/4839723/hegseth-lays-out-his-four-bs-guiding-principles-bibles-babies-borders-bullets-vision-of-christian-nation/"
+        },
+        {
+          "title": "Hegseth Give Bonkers Speech on 'Bibles, Babies, Borders, and Bullets'",
+          "site": "The New Republic",
+          "date": "Dec 18, 2026",
+          "href": "https://newrepublic.com/post/219248/pete-hegseth-bonkers-speech-turning-point-usa"
+        },
+        {
+          "title": "Pete Hegseth Makes Eyebrow-Raising Faux Pas at Turning Point USA's AmericaFest",
+          "site": "Mediaite",
+          "date": "Dec 18, 2026",
+          "href": "https://www.mediaite.com/politics/pete-hegseth-makes-eyebrow-raising-faux-pas-at-turning-point-usas-americafest/"
+        },
+        {
+          "title": "Erika Kirk blamed Turning Point midterm fallout on the media",
+          "site": "The Arizona Republic",
+          "date": "Dec 18, 2026",
+          "href": "https://www.azcentral.com/story/news/politics/arizona/2026/12/18/erika-kirk-blamed-turning-point-midterm-fallout-on-media/92959854007/"
+        },
+        {
+          "title": "At Turning Point gathering in Phoenix, conservatives say they are disappointed with Trump",
+          "site": "The Columbian / AP",
+          "date": "Dec 18, 2026",
+          "href": "https://www.columbian.com/news/2026/dec/18/at-turning-point-gathering-in-phoenix-conservatives-say-they-are-disappointed-with-trump/"
+        },
+        {
+          "title": "Hegseth Tells Turning Point Crowd They Only Need 'Bibles, Babies, Borders And Bullets'",
+          "site": "HuffPost",
+          "date": "Dec 18, 2026",
+          "href": "https://www.huffpost.com/entry/live-updates_n_6b1fb1b9e4b0a3b641e8db85/liveblog_6b257e66e4b01f379568d67e"
+        },
+        {
+          "title": "Antisemitic streamer Myron Gaines returns to AmericaFest, drawing pushback from attendees",
+          "site": "Jewish Insider",
+          "date": "Dec 18, 2026",
+          "href": "https://jewishinsider.com/2026/12/antisemitic-streamer-myron-gaines-returns-to-americafest-drawing-pushback-from-attendees/"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 432
+        },
+        {
+          "label": "8 AM",
+          "value": 542
+        },
+        {
+          "label": "9 AM",
+          "value": 644
+        },
+        {
+          "label": "10 AM",
+          "value": 743
+        },
+        {
+          "label": "11 AM",
+          "value": 936
+        },
+        {
+          "label": "12 PM",
+          "value": 851
+        },
+        {
+          "label": "1 PM",
+          "value": 669
+        },
+        {
+          "label": "2 PM",
+          "value": 552
+        },
+        {
+          "label": "3 PM",
+          "value": 610
+        },
+        {
+          "label": "4 PM",
+          "value": 616
+        },
+        {
+          "label": "5 PM",
+          "value": 575
+        },
+        {
+          "label": "6 PM",
+          "value": 536
+        },
+        {
+          "label": "7 PM",
+          "value": 504
+        },
+        {
+          "label": "8 PM",
+          "value": 429
+        },
+        {
+          "label": "9 PM",
+          "value": 367
+        },
+        {
+          "label": "10 PM",
+          "value": 356
+        },
+        {
+          "label": "11 PM",
+          "value": 295
+        },
+        {
+          "label": "12 AM",
+          "value": 289
+        },
+        {
+          "label": "1 AM",
+          "value": 188
+        },
+        {
+          "label": "2 AM",
+          "value": 152
+        },
+        {
+          "label": "3 AM",
+          "value": 142
+        },
+        {
+          "label": "4 AM",
+          "value": 130
+        },
+        {
+          "label": "5 AM",
+          "value": 152
+        },
+        {
+          "label": "6 AM",
+          "value": 176
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "gaetz-mcentee-amfest",
+      "title": "'Stop fighting Israel's wars' — Matt Gaetz and John McEntee ignite a young-Right populist revolt at AmericaFest",
+      "side": "Right",
+      "momentum": 82,
+      "volumeIndex": 83,
+      "accelIndex": 100,
+      "coverageIndex": 50,
+      "posts24h": 12257,
+      "posts7d": 24909,
+      "priorDailyAvg": 2108.7,
+      "accel": 5.81,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "(\"Matt Gaetz\" OR Gaetz OR McEntee) (AmFest OR AmericaFest OR TPUSA OR Israel OR healthcare OR \"foreign wars\" OR 2028) lang:en",
+      "sentiment": "Populist / factional clash",
+      "sentimentNote": "Relevancy-sorted original posts (Dec 18–19) split sharply between young America First accounts cheering Gaetz's anti-Israel-aid, healthcare-at-home pitch and pro-Israel conservatives accusing him of echoing 'the Jewish question' and single-payer rhetoric.",
+      "summary": "Both 'McEntee' (19,183 posts) and 'Matt Gaetz' (7,376 posts) hit the U.S. X trends list Saturday morning after Friday speeches at Turning Point USA's AmericaFest in Phoenix. Gaetz drew viral clips from the Daily Caller and America First accounts by declaring there is enough money for 'healthcare for every single American if nobody steals, if nobody has to pay for the illegals, and if we stop fighting Israel's wars' — adding that living longer in Texas or Florida matters more than 'more territory for Tel Aviv.' Meanwhile, former Trump aide John McEntee surged as a 2028 GOP favorite among college conservatives after his Tucker Carlson interview and AmFest appearance.",
+      "talkingPoints": [
+        "America has enough money for healthcare for every American if it stops funding illegal immigrants and 'fighting Israel's wars.'",
+        "Better lives in Texas, Tennessee, and Florida matter more than 'more territory for Tel Aviv' or money for Ukraine — 'the Israel question is on the ballot in 2028.'",
+        "Young conservatives are breaking from the old neocon GOP and rallying behind anti-war, America First figures like Matt Gaetz and John McEntee."
+      ],
+      "amplifiers": "Daily Caller (@DailyCaller), Matt Gaetz, John McEntee, Tucker Carlson's audience, populist-right clip accounts (@infolibnews), and pro-Israel conservative critics pushing back.",
+      "whyItWorks": "It fuses economic populism (universal healthcare affordability at home) with isolationist grievance (foreign aid to Israel and Ukraine) and immigration resentment — giving young post-midterm conservatives a single villain for why domestic life feels unaffordable.",
+      "audience": "Young MAGA and America First men, college Republicans at AmFest, populist anti-interventionists, and online right-wing factions warring over the GOP's 2028 direction.",
+      "counter": "Separate the slogan from the math: annual U.S. military aid to Israel (~$3.8B baseline plus supplemental packages) is a tiny fraction of the $4.9+ trillion U.S. healthcare system, and Gaetz offered no actual healthcare plan — while his own party voted for Medicaid cuts that Democrats are now campaigning to reverse.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 96
+        },
+        {
+          "label": "Dec 14",
+          "value": 103
+        },
+        {
+          "label": "Dec 15",
+          "value": 90
+        },
+        {
+          "label": "Dec 16",
+          "value": 390
+        },
+        {
+          "label": "Dec 17",
+          "value": 416
+        },
+        {
+          "label": "Dec 18",
+          "value": 8607
+        },
+        {
+          "label": "Dec 19",
+          "value": 13566
+        },
+        {
+          "label": "Dec 20*",
+          "value": 1641
+        }
+      ],
+      "sources": [
+        {
+          "title": "X News: Gaetz Claims U.S. Could Fund Healthcare by Ending Israel's Wars",
+          "site": "X",
+          "date": "Dec 20, 2026",
+          "href": "https://x.com/i/trending/2134329219626811743"
+        },
+        {
+          "title": "'No more American blood for Israel,' ex-US representative says",
+          "site": "Anadolu Agency",
+          "date": "Dec 19, 2026",
+          "href": "https://aa.com.tr/en/middle-east/no-more-american-blood-for-israel-ex-us-representative-says/4164436"
+        },
+        {
+          "title": "LIVE NOW: Pete Hegseth, Ben Carson, Matt Gaetz, and Steve Bannon Speak at AmericaFest 2026 (Day 2)",
+          "site": "The Epoch Times",
+          "date": "Dec 18, 2026",
+          "href": "https://www.theepochtimes.com/us/live-now-pete-hegseth-ben-carson-matt-gaetz-and-steve-bannon-speak-at-americafest-2026-day-2-post-6138395"
+        },
+        {
+          "title": "Former Rep. Gaetz (R-FL) Speaks at Turning Point USA Conference",
+          "site": "C-SPAN / Internet Archive",
+          "date": "Dec 19, 2026",
+          "href": "https://archive.org/details/CSPAN_20261219_084500_Former_Rep._Gaetz_R-FL_Speaks_at_Turning_Point_USA_Conference"
+        },
+        {
+          "title": "WTH VIDEO: Matt Gaetz now supports single-payer healthcare???",
+          "site": "The Right Scoop",
+          "date": "Dec 18, 2026",
+          "href": "https://therightscoop.com/wth-video-matt-gaetz-now-supports-single-payer-healthcare/"
+        },
+        {
+          "title": "Matt Gaetz: 'There is enough money in this country for health care...'",
+          "site": "PolitiQuote",
+          "date": "Dec 18, 2026",
+          "href": "https://politiquote.gigafact.org/quotes/matt-gaetz-e6fb9a/there-is-enough-money-in-this-country-for-41dda5/"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 372
+        },
+        {
+          "label": "8 AM",
+          "value": 483
+        },
+        {
+          "label": "9 AM",
+          "value": 517
+        },
+        {
+          "label": "10 AM",
+          "value": 503
+        },
+        {
+          "label": "11 AM",
+          "value": 634
+        },
+        {
+          "label": "12 PM",
+          "value": 612
+        },
+        {
+          "label": "1 PM",
+          "value": 508
+        },
+        {
+          "label": "2 PM",
+          "value": 708
+        },
+        {
+          "label": "3 PM",
+          "value": 1016
+        },
+        {
+          "label": "4 PM",
+          "value": 899
+        },
+        {
+          "label": "5 PM",
+          "value": 752
+        },
+        {
+          "label": "6 PM",
+          "value": 758
+        },
+        {
+          "label": "7 PM",
+          "value": 658
+        },
+        {
+          "label": "8 PM",
+          "value": 631
+        },
+        {
+          "label": "9 PM",
+          "value": 659
+        },
+        {
+          "label": "10 PM",
+          "value": 522
+        },
+        {
+          "label": "11 PM",
+          "value": 384
+        },
+        {
+          "label": "12 AM",
+          "value": 340
+        },
+        {
+          "label": "1 AM",
+          "value": 307
+        },
+        {
+          "label": "2 AM",
+          "value": 238
+        },
+        {
+          "label": "3 AM",
+          "value": 190
+        },
+        {
+          "label": "4 AM",
+          "value": 169
+        },
+        {
+          "label": "5 AM",
+          "value": 203
+        },
+        {
+          "label": "6 AM",
+          "value": 194
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "mangione-35-years",
+      "title": "'Only 35 years' — Right rips Judge Margaret Garnett over Luigi Mangione's federal sentence as 'early release' and 'murder' claims surge",
+      "side": "Right",
+      "momentum": 79,
+      "volumeIndex": 84,
+      "accelIndex": 75,
+      "coverageIndex": 70,
+      "posts24h": 12685,
+      "posts7d": 46569,
+      "priorDailyAvg": 5647.3,
+      "accel": 2.25,
+      "outlets": 9,
+      "trendingUS": false,
+      "query": "(\"Luigi Mangione\" OR Mangione) (\"35 years\" OR \"only 35\" OR sentence OR sentenced OR Garnett OR judge) lang:en",
+      "sentiment": "Furious / conspiratorial",
+      "sentimentNote": "Relevancy-sorted original posts (Dec 18–19) surged nearly 5x overnight, attacking Biden-appointed Judge Margaret Garnett as lenient and alleging Democrats could pardon or release Mangione early, while mostly omitting his pending New York state murder trial.",
+      "summary": "Volume exploded nearly fivefold overnight (6,786 to 33,253 posts in 24 hours; 214.8x the prior daily average) after U.S. District Judge Margaret Garnett sentenced Luigi Mangione to 35 years and five months in federal prison for stalking and fatally shooting UnitedHealthcare CEO Brian Thompson. Right-wing commentators and Infowars' Alex Jones frame the sentence as a 'slap on the wrist' from a Biden-appointed judge and warn of a future Democratic pardon, blurring the distinction between the federal stalking/firearms counts and the separate New York state murder prosecution still ahead.",
+      "talkingPoints": [
+        "A Biden-appointed federal judge let an 'unremorseful assassin' escape life in prison with 'only 35 years,' meaning he could walk free in his 60s.",
+        "Democrats and the 'radical left' cheered outside the courthouse and could push for an early release or future presidential pardon.",
+        "Two-tiered justice: conservative defendants get the book thrown at them while a healthcare CEO's killer gets leniency from a liberal bench."
+      ],
+      "amplifiers": "Alex Jones (@RealAlexJones), conservative news aggregators, MAGA legal-commentary accounts, and right-wing pundits attacking Biden judicial appointees.",
+      "whyItWorks": "A high-profile assassination, a sentence shorter than prosecutors sought, and cheering supporters outside court combine into an instant law-and-order outrage loop—and leaving out the pending state murder trial makes the sentence sound far lighter than the full legal reality.",
+      "audience": "Law-and-order conservatives, suburban voters concerned about political violence, and X users reacting to viral court clips.",
+      "counter": "Separate the two dockets clearly: Judge Garnett sentenced Mangione to more than 35 years on the federal case in Manhattan, and he still faces a separate New York state murder prosecution that could add life imprisonment.",
+      "factChecks": [
+        {
+          "claim": "Luigi Mangione got 'only 35 years' total for murdering UnitedHealthcare CEO Brian Thompson.",
+          "rating": "Missing context (Reuters / AP / NBC New York)",
+          "detail": "Judge Margaret Garnett's sentence of just over 35 years applies to Mangione's federal case in Manhattan (where he pleaded guilty to federal stalking charges). It does not resolve his separate New York state murder prosecution.",
+          "href": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+          "outlet": "Reuters"
+        },
+        {
+          "claim": "Viral social media claims surrounding Luigi Mangione's federal case and 35-year sentencing.",
+          "rating": "Roundup / Multiple Claims Fact-Checked",
+          "detail": "Snopes compiled 12 pre-sentencing fact checks clarifying what Mangione actually pleaded guilty to (federal stalking charges resulting in 35 years and 5 months in prison) versus viral legal and biographical rumors.",
+          "href": "https://www.snopes.com/collections/luigi-mangione-sentencing/",
+          "outlet": "Snopes"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 118
+        },
+        {
+          "label": "Dec 14",
+          "value": 125
+        },
+        {
+          "label": "Dec 15",
+          "value": 53
+        },
+        {
+          "label": "Dec 16",
+          "value": 50
+        },
+        {
+          "label": "Dec 17",
+          "value": 181
+        },
+        {
+          "label": "Dec 18",
+          "value": 27520
+        },
+        {
+          "label": "Dec 19",
+          "value": 17750
+        },
+        {
+          "label": "Dec 20*",
+          "value": 772
+        }
+      ],
+      "sources": [
+        {
+          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+          "site": "Reuters",
+          "date": "Dec 18, 2026",
+          "href": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
+        },
+        {
+          "title": "Live updates: Luigi Mangione sentenced to more than 35 years in prison",
+          "site": "AP News",
+          "date": "Dec 18, 2026",
+          "href": "https://apnews.com/live/luigi-mangione-sentence-12-18-2026"
+        },
+        {
+          "title": "Luigi Mangione sentenced to just over 35 years in prison: live updates",
+          "site": "CNN",
+          "date": "Dec 18, 2026",
+          "href": "https://www.cnn.com/2026/12/18/us/live-news/luigi-mangione-federal-sentencing"
+        },
+        {
+          "title": "Luigi Mangione sentencing: How much time will he get for murder?",
+          "site": "NBC New York",
+          "date": "Dec 18, 2026",
+          "href": "https://www.nbcnewyork.com/news/local/crime-and-courts/luigi-mangione-sentence-today-time-life-prison/6586245/"
+        },
+        {
+          "title": "Luigi Mangione gets over 35 years in health care CEO's killing",
+          "site": "USA Today",
+          "date": "Dec 18, 2026",
+          "href": "https://www.usatoday.com/story/news/crime/2026/12/18/luigi-mangione-sentence-federal-prison/93259173007/"
+        },
+        {
+          "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+          "site": "Al Jazeera",
+          "date": "Dec 18, 2026",
+          "href": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
+        },
+        {
+          "title": "Mangione Sentenced to 35 Years in US Prison for Killing UnitedHealth CEO",
+          "site": "Bloomberg",
+          "date": "Dec 18, 2026",
+          "href": "https://www.bloomberg.com/news/articles/2026-12-18/mangione-gets-35-years-in-us-prison-for-killing-healthcare-ceo"
+        },
+        {
+          "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
+          "site": "NPR",
+          "date": "Dec 18, 2026",
+          "href": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 903
+        },
+        {
+          "label": "8 AM",
+          "value": 1048
+        },
+        {
+          "label": "9 AM",
+          "value": 1158
+        },
+        {
+          "label": "10 AM",
+          "value": 1097
+        },
+        {
+          "label": "11 AM",
+          "value": 1069
+        },
+        {
+          "label": "12 PM",
+          "value": 981
+        },
+        {
+          "label": "1 PM",
+          "value": 964
+        },
+        {
+          "label": "2 PM",
+          "value": 901
+        },
+        {
+          "label": "3 PM",
+          "value": 786
+        },
+        {
+          "label": "4 PM",
+          "value": 653
+        },
+        {
+          "label": "5 PM",
+          "value": 587
+        },
+        {
+          "label": "6 PM",
+          "value": 482
+        },
+        {
+          "label": "7 PM",
+          "value": 375
+        },
+        {
+          "label": "8 PM",
+          "value": 284
+        },
+        {
+          "label": "9 PM",
+          "value": 247
+        },
+        {
+          "label": "10 PM",
+          "value": 218
+        },
+        {
+          "label": "11 PM",
+          "value": 160
+        },
+        {
+          "label": "12 AM",
+          "value": 143
+        },
+        {
+          "label": "1 AM",
+          "value": 139
+        },
+        {
+          "label": "2 AM",
+          "value": 111
+        },
+        {
+          "label": "3 AM",
+          "value": 105
+        },
+        {
+          "label": "4 AM",
+          "value": 87
+        },
+        {
+          "label": "5 AM",
+          "value": 83
+        },
+        {
+          "label": "6 AM",
+          "value": 104
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "jim-jordan-impeachment-warning",
+      "title": "NEW: Jim Jordan Warns Incoming Democratic House Will Impeach Trump Again",
+      "side": "Right",
+      "momentum": 77,
+      "volumeIndex": 82,
+      "accelIndex": 100,
+      "coverageIndex": 30,
+      "posts24h": 10824,
+      "posts7d": 12401,
+      "priorDailyAvg": 262.8,
+      "accel": 41.18,
+      "outlets": 3,
+      "trendingUS": false,
+      "query": "(\"Jim Jordan\" OR Republicans) (impeach OR impeachment OR \"second impeachment\" OR \"third impeachment\") (Trump OR Democrats) lang:en",
+      "sentiment": "Combative & preemptive",
+      "sentimentNote": "Relevancy-sorted sample of original posts is heavily right-leaning and defiant—rallying MAGA voters around incoming House GOP Leader Jim Jordan's Fox News warning that Democrats will waste millions on a third impeachment and Cabinet probes instead of addressing affordability—while left-leaning replies mock Jordan's own oversight record.",
+      "summary": "After incoming Speaker favorite Hakeem Jeffries declined to rule out impeachment, incoming House Minority Leader Jim Jordan told Fox News that Democrats will impeach President Trump again once they take the House in January, while also targeting his Cabinet, private-sector allies, and potential 2028 GOP nominees. Conservative media rapidly amplified the clip to frame the incoming 120th Congress as a partisan revenge tour rather than a governing majority.",
+      "talkingPoints": [
+        "Hakeem Jeffries refused to rule out impeachment, proving Democrats plan a third impeachment and endless subpoenas the moment they take the gavel.",
+        "Democrats campaigned on affordability and kitchen-table issues, yet their first instinct is political retribution against Trump, his Cabinet, and 2028 GOP contenders.",
+        "Voters are exhausted by weaponized congressional investigations that waste taxpayer millions and paralyze governing."
+      ],
+      "amplifiers": "Rep. Jim Jordan, Fox News (Kayleigh McEnany / Saturday in America), MAGA rapid-response accounts, and conservative digital outlets.",
+      "whyItWorks": "Pre-framing Democratic oversight as 'impeachment obsession' before the 120th Congress even gavels in lets Republicans unify a fractious post-midterm base around a familiar external enemy and inoculates Trump against upcoming House subpoenas.",
+      "audience": "Core MAGA voters, Fox News viewers, and Republican-leaning independents fatigued by partisan impeachment fights.",
+      "counter": "Point out that Jeffries's actual first-100-days bill list leads with reversing Medicaid cuts, repealing tariffs, and checking the Iran war—not impeachment—and ask why Republicans who spent two years running Hunter Biden and Cabinet probes suddenly call congressional oversight 'weaponization.'",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 52
+        },
+        {
+          "label": "Dec 14",
+          "value": 70
+        },
+        {
+          "label": "Dec 15",
+          "value": 145
+        },
+        {
+          "label": "Dec 16",
+          "value": 305
+        },
+        {
+          "label": "Dec 17",
+          "value": 574
+        },
+        {
+          "label": "Dec 18",
+          "value": 381
+        },
+        {
+          "label": "Dec 19",
+          "value": 9563
+        },
+        {
+          "label": "Dec 20*",
+          "value": 1311
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 14
+        },
+        {
+          "label": "8 AM",
+          "value": 24
+        },
+        {
+          "label": "9 AM",
+          "value": 45
+        },
+        {
+          "label": "10 AM",
+          "value": 109
+        },
+        {
+          "label": "11 AM",
+          "value": 203
+        },
+        {
+          "label": "12 PM",
+          "value": 186
+        },
+        {
+          "label": "1 PM",
+          "value": 168
+        },
+        {
+          "label": "2 PM",
+          "value": 426
+        },
+        {
+          "label": "3 PM",
+          "value": 1530
+        },
+        {
+          "label": "4 PM",
+          "value": 1339
+        },
+        {
+          "label": "5 PM",
+          "value": 1103
+        },
+        {
+          "label": "6 PM",
+          "value": 946
+        },
+        {
+          "label": "7 PM",
+          "value": 850
+        },
+        {
+          "label": "8 PM",
+          "value": 866
+        },
+        {
+          "label": "9 PM",
+          "value": 686
+        },
+        {
+          "label": "10 PM",
+          "value": 560
+        },
+        {
+          "label": "11 PM",
+          "value": 458
+        },
+        {
+          "label": "12 AM",
+          "value": 359
+        },
+        {
+          "label": "1 AM",
+          "value": 242
+        },
+        {
+          "label": "2 AM",
+          "value": 173
+        },
+        {
+          "label": "3 AM",
+          "value": 130
+        },
+        {
+          "label": "4 AM",
+          "value": 109
+        },
+        {
+          "label": "5 AM",
+          "value": 119
+        },
+        {
+          "label": "6 AM",
+          "value": 179
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, spiking sharply after Jim Jordan's Saturday Fox News interview went viral.",
+      "sources": [
+        {
+          "title": "Rep Jim Jordan warns Democrats will try to impeach President Trump again",
+          "site": "Fox News",
+          "date": "Dec 19, 2026",
+          "href": "https://www.foxnews.com/video/6409940988112"
+        },
+        {
+          "title": "“They’re Going to Waste MILLIONS MORE”: Jim Jordan Warns Democrats Will Impeach Trump Again",
+          "site": "The Union Star",
+          "date": "Dec 19, 2026",
+          "href": "https://www.theunionstar.com/theyre-going-to-waste-millions-more-jim-jordan-warns-democrats-will-impeach-trump-again-is-revenge-coming/"
+        },
+        {
+          "title": "Rep. Jordan Predicts 3rd Trump Impeachment by Dems",
+          "site": "Newsmax",
+          "date": "Nov 12, 2026",
+          "href": "https://www.newsmax.com/politics/jim-jordan-hakeem-jeffries-impeachment/2026/11/12/id/1276111"
+        },
+        {
+          "title": "X News: Jim Jordan Warns of New Trump Impeachment Push by Democrats",
+          "site": "X",
+          "date": "Dec 20, 2026",
+          "href": "https://x.com/i/trending/2134357591157543263"
+        }
+      ]
+    },
+    {
+      "id": "oust-thune-save-act",
+      "title": "NEW: MAGA Base & Heritage Push to Oust John Thune Over SAVE Act Failure",
+      "side": "Right",
+      "momentum": 75,
+      "volumeIndex": 75,
+      "accelIndex": 90,
+      "coverageIndex": 50,
+      "posts24h": 4697,
+      "posts7d": 15133,
+      "priorDailyAvg": 1739.3,
+      "accel": 2.7,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Thune (\"SAVE Act\" OR \"SAVE America Act\" OR oust OR resign OR replace OR leadership OR Heritage) lang:en",
+      "sentiment": "Furious & mutinous",
+      "sentimentNote": "Relevancy-sorted sample of original posts is overwhelmingly hostile toward Senate Majority Leader John Thune from the populist right, furious that he told Fox News voters 'have to move on' from the SAVE America Act and dismissed Heritage Foundation President Kevin Roberts as 'ill-informed' and 'irrelevant.'",
+      "summary": "A simmering GOP civil war erupted into the open after Heritage Foundation President Kevin Roberts blasted Senate Republicans for complacency over failing to pass the SAVE America Act—requiring proof of citizenship and photo ID for federal voting—before Democrats take control. Thune fired back on Fox News, saying he has 'no regrets' and calling Roberts 'increasingly irrelevant,' sparking populist-right calls to replace him.",
+      "talkingPoints": [
+        "John Thune sat on hundreds of House-passed conservative bills and refused to force a talking filibuster to pass the SAVE America Act before losing the majority.",
+        "Telling Republican voters to 'move on' and insulting the Heritage Foundation proves Senate GOP leadership is out of touch with the base that elected them.",
+        "Senate Republicans need a wartime leader who fights for election integrity instead of cutting deals with Democrats."
+      ],
+      "amplifiers": "Heritage Foundation President Kevin Roberts, Sen. Mike Lee's base allies, MAGA influencers, and populist-right media.",
+      "whyItWorks": "After a bruising midterm loss, populist conservatives need a clear institutional scapegoat; attacking 'weak Senate leadership' channels base anger without blaming Trump directly while keeping election-integrity turnout rhetoric hot.",
+      "audience": "Populist-right activists, Heritage-aligned conservatives, and MAGA voters frustrated by legislative gridlock in the outgoing 119th Congress.",
+      "counter": "Note that noncitizen voting in federal elections is already illegal and vanishingly rare, and that the Senate held multiple procedural votes on SAVE Act measures that failed to reach 60 votes—meaning the 'oust Thune' fight is mostly an intra-GOP power struggle over who takes the blame for the midterms.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 818
+        },
+        {
+          "label": "Dec 14",
+          "value": 2653
+        },
+        {
+          "label": "Dec 15",
+          "value": 2115
+        },
+        {
+          "label": "Dec 16",
+          "value": 785
+        },
+        {
+          "label": "Dec 17",
+          "value": 2109
+        },
+        {
+          "label": "Dec 18",
+          "value": 1798
+        },
+        {
+          "label": "Dec 19",
+          "value": 4116
+        },
+        {
+          "label": "Dec 20*",
+          "value": 739
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 62
+        },
+        {
+          "label": "8 AM",
+          "value": 107
+        },
+        {
+          "label": "9 AM",
+          "value": 76
+        },
+        {
+          "label": "10 AM",
+          "value": 78
+        },
+        {
+          "label": "11 AM",
+          "value": 128
+        },
+        {
+          "label": "12 PM",
+          "value": 278
+        },
+        {
+          "label": "1 PM",
+          "value": 315
+        },
+        {
+          "label": "2 PM",
+          "value": 337
+        },
+        {
+          "label": "3 PM",
+          "value": 317
+        },
+        {
+          "label": "4 PM",
+          "value": 258
+        },
+        {
+          "label": "5 PM",
+          "value": 346
+        },
+        {
+          "label": "6 PM",
+          "value": 304
+        },
+        {
+          "label": "7 PM",
+          "value": 317
+        },
+        {
+          "label": "8 PM",
+          "value": 266
+        },
+        {
+          "label": "9 PM",
+          "value": 293
+        },
+        {
+          "label": "10 PM",
+          "value": 245
+        },
+        {
+          "label": "11 PM",
+          "value": 231
+        },
+        {
+          "label": "12 AM",
+          "value": 164
+        },
+        {
+          "label": "1 AM",
+          "value": 153
+        },
+        {
+          "label": "2 AM",
+          "value": 70
+        },
+        {
+          "label": "3 AM",
+          "value": 85
+        },
+        {
+          "label": "4 AM",
+          "value": 76
+        },
+        {
+          "label": "5 AM",
+          "value": 89
+        },
+        {
+          "label": "6 AM",
+          "value": 102
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, surging after Thune's Fox News rebuke of Heritage President Kevin Roberts.",
+      "sources": [
+        {
+          "title": "Thune calls Heritage Foundation president 'ill-informed,' 'irrelevant' after criticism",
+          "site": "The Hill",
+          "date": "Dec 19, 2026",
+          "href": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/"
+        },
+        {
+          "title": "Thune calls Heritage president Kevin Roberts 'irrelevant'",
+          "site": "Washington Examiner",
+          "date": "Dec 19, 2026",
+          "href": "https://www.washingtonexaminer.com/news/senate/4840722/thune-roberts-heritage-foundation-into-ground/"
+        },
+        {
+          "title": "Top GOP Senator Shreds Heritage Foundation Prez as 'Increasingly Irrelevant'",
+          "site": "Mediaite",
+          "date": "Dec 19, 2026",
+          "href": "https://www.mediaite.com/politics/top-gop-senator-shreds-heritage-foundation-prez-as-increasingly-irrelevant/"
+        },
+        {
+          "title": "Heritage Foundation forum blames John Thune for GOP midterm losses",
+          "site": "Fox News",
+          "date": "Dec 2026",
+          "href": "https://www.foxnews.com/opinion/david-marcus-heritage-foundation-holds-midterm-postmortem-roast-john-thune"
+        },
+        {
+          "title": "Thune Calls Heritage Foundation's Kevin Roberts 'Ill-Informed' and 'Irrelevant' After 'Laziness' Attack",
+          "site": "Political.org",
+          "date": "Dec 19, 2026",
+          "href": "https://political.org/2026/12/19/thune-calls-heritage-foundations-kevin-roberts-ill-informed-and-irrelevant-after-laziness-attack/"
+        },
+        {
+          "title": "X News: Conservatives Push to Oust Senate Leader John Thune Over SAVE Act Failure",
+          "site": "X",
+          "date": "Dec 20, 2026",
+          "href": "https://x.com/i/trending/2133993269600333975"
+        }
+      ]
+    },
+    {
+      "id": "tulsi-gabbard-epstein-break",
+      "title": "'You were completely absent' — Dan Bongino brawls with Tulsi Gabbard as her Epstein break with Trump surges",
+      "side": "Far Left",
+      "momentum": 75,
+      "volumeIndex": 75,
+      "accelIndex": 84,
+      "coverageIndex": 60,
+      "posts24h": 4626,
+      "posts7d": 15704,
+      "priorDailyAvg": 1846.3,
+      "accel": 2.51,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "(Tulsi OR Gabbard) (Trump OR DNI OR intelligence OR Iran OR Syria OR Russia OR Epstein OR AmFest) lang:en",
+      "sentiment": "Opportunistic amplification of a high-profile MAGA-world defection",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday highlights Gabbard's first Substack post in two years backing the Epstein veto override and alleging internal resistance from powerful elites. This is a read, not a poll.",
+      "summary": "More than doubled since this morning (4,753 posts, up from 1,966) after former FBI Deputy Director Dan Bongino used his Friday podcast to rip former DNI Tulsi Gabbard—saying 'you were completely absent'—for breaking with Trump to praise Congress's Epstein veto override. The public brawl between two former senior Trump officials turned a quiet break into a full-blown MAGA civil war.",
+      "talkingPoints": [
+        "Even Trump's former intelligence chief says Congress 'did the right thing' overriding his Epstein veto.",
+        "Gabbard says she saw firsthand how powerful elites inside government resist releasing sensitive files.",
+        "The defection shows Trump's Epstein veto isn't just angering Democrats — it is fracturing his own former cabinet.",
+        "Every former insider who breaks ranks makes the White House's 'hoax' and 'unconstitutional' talking points harder to hold."
+      ],
+      "amplifiers": "Mainstream news aggregators, anti-Trump political accounts, populist-right Epstein-transparency accounts, and Gabbard's own Substack/X audience.",
+      "whyItWorks": "A defection from a former Trump cabinet official carries far more persuasion weight than Democratic criticism, turning an institutional vote into a visible crack in Trump's inner circle.",
+      "audience": "Democrats and independents tracking GOP fractures, plus populist and anti-establishment voters who distrust intelligence secrecy.",
+      "counter": "Note the context clearly: Gabbard left the administration in June, so her Substack post reflects an outside former official staking out an independent populist lane rather than an active cabinet revolt.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 1144
+        },
+        {
+          "label": "Dec 14",
+          "value": 1101
+        },
+        {
+          "label": "Dec 15",
+          "value": 357
+        },
+        {
+          "label": "Dec 16",
+          "value": 1048
+        },
+        {
+          "label": "Dec 17",
+          "value": 1178
+        },
+        {
+          "label": "Dec 18",
+          "value": 5710
+        },
+        {
+          "label": "Dec 19",
+          "value": 4199
+        },
+        {
+          "label": "Dec 20*",
+          "value": 967
+        }
+      ],
+      "sources": [
+        {
+          "title": "Epstein Files: Tulsi Gabbard Faces MAGA Backlash After Breaking With Trump",
+          "site": "Newsweek",
+          "date": "Dec 18, 2026",
+          "href": "https://www.newsweek.com/tulsi-gabbard-maga-epstein-files-donald-trump-veto-12841392"
+        },
+        {
+          "title": "Ugly Epstein brawl breaks out between two ex-Trump officials: 'You were completely absent'",
+          "site": "Raw Story",
+          "date": "Dec 18, 2026",
+          "href": "https://www.rawstory.com/jeffrey-epstein-2678778499/"
+        },
+        {
+          "title": "WATCH: Dan Bongino RIPS Tulsi Gabbard for suddenly caring about Epstein case",
+          "site": "The Right Scoop",
+          "date": "Dec 18, 2026",
+          "href": "https://therightscoop.com/watch-dan-bongino-rips-tulsi-gabbard-for-suddenly-caring-about-epstein-case/"
+        },
+        {
+          "title": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files",
+          "site": "The Seattle Times",
+          "date": "Dec 17, 2026",
+          "href": "https://www.seattletimes.com/nation-world/nation/former-intelligence-official-tulsi-gabbard-breaks-with-trump-over-his-veto-of-epstein-files/"
+        },
+        {
+          "title": "Tulsi Gabbard breaks with Trump to expose how 'powerful' elites hide Epstein files",
+          "site": "The Independent",
+          "date": "Dec 18, 2026",
+          "href": "https://www.independent.co.uk/news/world/americas/us-politics/tulsi-gabbard-trump-epstein-files-substack-veto-b3105030.html"
+        },
+        {
+          "title": "Tulsi Gabbard Twists the Knife After Trump's Epstein Fiasco",
+          "site": "The Daily Beast",
+          "date": "Dec 17, 2026",
+          "href": "https://www.thedailybeast.com/tulsi-gabbard-twists-the-knife-after-trumps-epstein-fiasco"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 106
+        },
+        {
+          "label": "8 AM",
+          "value": 136
+        },
+        {
+          "label": "9 AM",
+          "value": 112
+        },
+        {
+          "label": "10 AM",
+          "value": 151
+        },
+        {
+          "label": "11 AM",
+          "value": 138
+        },
+        {
+          "label": "12 PM",
+          "value": 71
+        },
+        {
+          "label": "1 PM",
+          "value": 125
+        },
+        {
+          "label": "2 PM",
+          "value": 215
+        },
+        {
+          "label": "3 PM",
+          "value": 309
+        },
+        {
+          "label": "4 PM",
+          "value": 245
+        },
+        {
+          "label": "5 PM",
+          "value": 247
+        },
+        {
+          "label": "6 PM",
+          "value": 233
+        },
+        {
+          "label": "7 PM",
+          "value": 311
+        },
+        {
+          "label": "8 PM",
+          "value": 417
+        },
+        {
+          "label": "9 PM",
+          "value": 292
+        },
+        {
+          "label": "10 PM",
+          "value": 278
+        },
+        {
+          "label": "11 PM",
+          "value": 273
+        },
+        {
+          "label": "12 AM",
+          "value": 217
+        },
+        {
+          "label": "1 AM",
+          "value": 194
+        },
+        {
+          "label": "2 AM",
+          "value": 107
+        },
+        {
+          "label": "3 AM",
+          "value": 106
+        },
+        {
+          "label": "4 AM",
+          "value": 96
+        },
+        {
+          "label": "5 AM",
+          "value": 105
+        },
+        {
+          "label": "6 AM",
+          "value": 142
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "cuba-invasion-rhetoric",
+      "title": "'Could an invasion be coming?' — Pentagon Cuba planning and Trump's 'failed nation' threat spark new-war alarm",
+      "side": "Far Left",
+      "momentum": 74,
+      "volumeIndex": 90,
+      "accelIndex": 57,
+      "coverageIndex": 60,
+      "posts24h": 25005,
+      "posts7d": 112712,
+      "priorDailyAvg": 14617.8,
+      "accel": 1.71,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "Cuba (invasion OR invade OR Trump OR Rubio OR military OR \"failed nation\") lang:en",
+      "sentiment": "Alarmed / anti-war",
+      "sentimentNote": "Relevancy-sorted original posts (Dec 18–19) mix anti-war outrage over reported Pentagon and JSOC planning for a Venezuela-style Cuba operation with viral 'HIGH ALERT' rumors about Guantánamo troop movements and fact-checking pushback clarifying no invasion order has been given.",
+      "summary": "Posts around a potential U.S. military operation in Cuba surged to 24,132 in 24 hours (1.9x the prior daily average) after ABC News reported that senior Pentagon officials — including Defense Secretary Hegseth's chief of staff, Southern Command, and JSOC — met to review military options targeting Cuba. Following Trump's G-20 remark calling Cuba a 'failed nation' where 'something's going to happen' and additional troop deployments to Guantánamo Bay, anti-war progressives accuse the administration of sleepwalking into a second regime-change war alongside Iran, while PolitiFact weighed whether a holiday-season intervention is actually plausible.",
+      "talkingPoints": [
+        "After the January 2026 Maduro raid in Venezuela and an ongoing war in Iran, the Trump Pentagon and Marco Rubio are openly drawing up regime-change plans for Cuba without congressional authorization.",
+        "Deploying extra troops to Guantánamo and tightening an oil blockade while calling Cuba a 'failed nation' is textbook pre-war escalation.",
+        "The 'no new wars' president is using foreign military adventures to distract from midterm losses and the Epstein veto override."
+      ],
+      "amplifiers": "Anti-war progressive commentators, Latin America policy journalists, breaking-news X aggregators, and Cuban-exile hawks cheering regime-change rhetoric from the opposite side.",
+      "whyItWorks": "It hits Trump on his own signature 'no new wars' brand while connecting directly to a real precedent voters already saw in 2026 (the Maduro capture in Venezuela) and the unpopular Iran conflict.",
+      "audience": "Anti-war leftists, progressive Democrats, Latin America watchers, and war-weary independents skeptical of new military entanglements.",
+      "counter": "Stick to what is verified: the Pentagon routinely updates contingency plans, and while troops are deploying to Guantánamo for exercises and rhetoric is sharp, no military order has been issued — and analysts note the ongoing Iran conflict constrains a major new operation. Demand congressional war-powers oversight without amplifying unverified 'imminent invasion' panic posts.",
+      "factChecks": [
+        {
+          "claim": "The U.S. is on the verge of launching a holiday-season military invasion of Cuba.",
+          "rating": "Context / Unconfirmed",
+          "detail": "PolitiFact reported that while Trump called Cuba a 'failed nation' and the Pentagon is sending additional troops to Guantánamo for exercises, no invasion order exists; analysts say a narrow Venezuela-style action is plausible in coming weeks, though the ongoing Iran war could deter a major intervention.",
+          "href": "https://politifact.com/article/2026/dec/18/cuba-trump-us-invasion-military-intervention/",
+          "outlet": "PolitiFact"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 9475
+        },
+        {
+          "label": "Dec 14",
+          "value": 9442
+        },
+        {
+          "label": "Dec 15",
+          "value": 13914
+        },
+        {
+          "label": "Dec 16",
+          "value": 12721
+        },
+        {
+          "label": "Dec 17",
+          "value": 14146
+        },
+        {
+          "label": "Dec 18",
+          "value": 23895
+        },
+        {
+          "label": "Dec 19",
+          "value": 23848
+        },
+        {
+          "label": "Dec 20*",
+          "value": 5271
+        }
+      ],
+      "sources": [
+        {
+          "title": "X News: Pentagon Reviews Military Options Targeting Cuba Amid Rising Tensions",
+          "site": "X",
+          "date": "Dec 19, 2026",
+          "href": "https://x.com/i/trending/2134345994330677327"
+        },
+        {
+          "title": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials",
+          "site": "ABC News",
+          "date": "Dec 18, 2026",
+          "href": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930"
+        },
+        {
+          "title": "As US rhetoric against Cuba rises, could an invasion be coming?",
+          "site": "PolitiFact",
+          "date": "Dec 18, 2026",
+          "href": "https://politifact.com/article/2026/dec/18/cuba-trump-us-invasion-military-intervention/"
+        },
+        {
+          "title": "Trump could authorize military action against Cuba this month",
+          "site": "Miami Herald",
+          "date": "Dec 18, 2026",
+          "href": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318523440.html"
+        },
+        {
+          "title": "US Military Plans to Remove Cuba's Leadership Draw Scrutiny as Threats of New War Escalate",
+          "site": "Military.com",
+          "date": "Dec 18, 2026",
+          "href": "https://www.military.com/us-military-plans-to-remove-cuba-leadership-draw-scrutiny-threats-new-war-escalate"
+        },
+        {
+          "title": "Will Trump Take Military Action in Cuba?",
+          "site": "Foreign Policy",
+          "date": "Dec 17, 2026",
+          "href": "https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 705
+        },
+        {
+          "label": "8 AM",
+          "value": 865
+        },
+        {
+          "label": "9 AM",
+          "value": 986
+        },
+        {
+          "label": "10 AM",
+          "value": 1210
+        },
+        {
+          "label": "11 AM",
+          "value": 1345
+        },
+        {
+          "label": "12 PM",
+          "value": 1226
+        },
+        {
+          "label": "1 PM",
+          "value": 1276
+        },
+        {
+          "label": "2 PM",
+          "value": 1258
+        },
+        {
+          "label": "3 PM",
+          "value": 1361
+        },
+        {
+          "label": "4 PM",
+          "value": 1393
+        },
+        {
+          "label": "5 PM",
+          "value": 1328
+        },
+        {
+          "label": "6 PM",
+          "value": 1306
+        },
+        {
+          "label": "7 PM",
+          "value": 1164
+        },
+        {
+          "label": "8 PM",
+          "value": 1101
+        },
+        {
+          "label": "9 PM",
+          "value": 1175
+        },
+        {
+          "label": "10 PM",
+          "value": 1078
+        },
+        {
+          "label": "11 PM",
+          "value": 957
+        },
+        {
+          "label": "12 AM",
+          "value": 838
+        },
+        {
+          "label": "1 AM",
+          "value": 627
+        },
+        {
+          "label": "2 AM",
+          "value": 720
+        },
+        {
+          "label": "3 AM",
+          "value": 816
+        },
+        {
+          "label": "4 AM",
+          "value": 734
+        },
+        {
+          "label": "5 AM",
+          "value": 736
+        },
+        {
+          "label": "6 AM",
+          "value": 800
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "schumer-100-day-agenda",
+      "title": "'Democrat hypocrisy watch' — Right mocks Schumer's 100-day Senate agenda as DOA messaging theater",
+      "side": "Right",
+      "momentum": 65,
+      "volumeIndex": 62,
+      "accelIndex": 87,
+      "coverageIndex": 40,
+      "posts24h": 1065,
+      "posts7d": 3508,
+      "priorDailyAvg": 407.2,
+      "accel": 2.62,
+      "outlets": 4,
+      "trendingUS": false,
+      "query": "Schumer (\"100-day\" OR \"100 day\" OR \"first 100\" OR \"Iran\" OR \"stock trading\" OR agenda) lang:en",
+      "sentiment": "Skeptical / dismissive",
+      "sentimentNote": "Relevancy-sorted original posts (Dec 18–19) accelerated 13.4x after Schumer's Friday rollout, with conservative critics dredging up Democrats' past resistance to stock-trading bans and noting Trump's veto pen makes the wishlist dead on arrival.",
+      "summary": "Senate Democratic Leader Chuck Schumer unveiled Democrats' first 100-day legislative priorities for the incoming 120th Congress on Friday — including ending the Iran war, reversing Medicaid cuts, capping insulin costs, raising the minimum wage, demilitarizing ICE, and banning congressional and presidential stock trading. The rollout spiked 13.4x on X (1,976 posts in 24 hours), where right-wing accounts dismissed it as hypocritical 'messaging bills' doomed by Trump's veto and resurfaced 2021 Democratic clips opposing stock-trading bans.",
+      "talkingPoints": [
+        "Democrats spent years resisting a congressional stock-trading ban when Nancy Pelosi was Speaker, and only embrace it now as a messaging stunt.",
+        "With Trump holding the veto pen, Schumer's 100-day list is pure political theater designed to force Republicans into uncomfortable floor votes.",
+        "Putting 'demilitarizing ICE' and spending hikes at the top of the agenda proves Democrats haven't learned anything about border or inflation concerns."
+      ],
+      "amplifiers": "Conservative media accounts, GOP Senate communications staff, 'Democrat hypocrisy' clip accounts, and political analysts sizing up the 120th Congress.",
+      "whyItWorks": "It turns Democrats' own affordability and anti-corruption pitch back on their past record (especially Pelosi's 2021 stock-trading quote) and frames the new Senate majority as performative rather than practical.",
+      "audience": "Conservative voters, swing-state fiscal skeptics, and cynical anti-establishment voters who distrust both parties on congressional ethics.",
+      "counter": "Own the contrast cleanly: forcing recorded Senate votes on ending the Iran war, banning stock trading, and reversing Medicaid cuts is the point — even if Trump vetoes them, voters see who actually voted no, and the bipartisan Epstein override just proved Trump's veto pen is no longer invincible.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 92
+        },
+        {
+          "label": "Dec 14",
+          "value": 121
+        },
+        {
+          "label": "Dec 15",
+          "value": 82
+        },
+        {
+          "label": "Dec 16",
+          "value": 72
+        },
+        {
+          "label": "Dec 17",
+          "value": 94
+        },
+        {
+          "label": "Dec 18",
+          "value": 1641
+        },
+        {
+          "label": "Dec 19",
+          "value": 1384
+        },
+        {
+          "label": "Dec 20*",
+          "value": 22
+        }
+      ],
+      "sources": [
+        {
+          "title": "Schumer plans 100 days of temptation for Senate Republicans",
+          "site": "Axios",
+          "date": "Dec 18, 2026",
+          "href": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump"
+        },
+        {
+          "title": "Schumer lays out 'fast lane' priorities for Democrats' Senate majority",
+          "site": "Roll Call",
+          "date": "Dec 18, 2026",
+          "href": "https://www.rollcall.com/2026/12/18/schumer-lays-out-fast-lane-priorities-for-democrats-senate-majority"
+        },
+        {
+          "title": "Schumer outlines 100-day agenda for incoming US Democratic Senate majority",
+          "site": "Anadolu Agency",
+          "date": "Dec 18, 2026",
+          "href": "https://www.aa.com.tr/en/americas/schumer-outlines-100-day-agenda-for-incoming-us-democratic-senate-majority/4164237"
+        },
+        {
+          "title": "Transcript: Leader Schumer Lays Out Vision To Fight For Affordability And Accountability In The 120th Congress",
+          "site": "Senate Democratic Caucus",
+          "date": "Dec 18, 2026",
+          "href": "https://www.democrats.senate.gov/news/press-releases/transcript-as-democrats-prepare-to-take-the-majority-leader-schumer-lays-out-vision-to-fight-for-affordability-and-accountability-in-the-120th-congress"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 76
+        },
+        {
+          "label": "8 AM",
+          "value": 95
+        },
+        {
+          "label": "9 AM",
+          "value": 134
+        },
+        {
+          "label": "10 AM",
+          "value": 138
+        },
+        {
+          "label": "11 AM",
+          "value": 131
+        },
+        {
+          "label": "12 PM",
+          "value": 118
+        },
+        {
+          "label": "1 PM",
+          "value": 87
+        },
+        {
+          "label": "2 PM",
+          "value": 53
+        },
+        {
+          "label": "3 PM",
+          "value": 51
+        },
+        {
+          "label": "4 PM",
+          "value": 36
+        },
+        {
+          "label": "5 PM",
+          "value": 30
+        },
+        {
+          "label": "6 PM",
+          "value": 27
+        },
+        {
+          "label": "7 PM",
+          "value": 20
+        },
+        {
+          "label": "8 PM",
+          "value": 16
+        },
+        {
+          "label": "9 PM",
+          "value": 14
+        },
+        {
+          "label": "10 PM",
+          "value": 10
+        },
+        {
+          "label": "11 PM",
+          "value": 7
+        },
+        {
+          "label": "12 AM",
+          "value": 5
+        },
+        {
+          "label": "1 AM",
+          "value": 1
+        },
+        {
+          "label": "2 AM",
+          "value": 4
+        },
+        {
+          "label": "3 AM",
+          "value": 2
+        },
+        {
+          "label": "4 AM",
+          "value": 2
+        },
+        {
+          "label": "5 AM",
+          "value": 5
+        },
+        {
+          "label": "6 AM",
+          "value": 3
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "iran-war-probe-ndaa",
+      "title": "NEW: Senate Blocks $1.15T Defense Bill Over Iran War as Coons Sets Jan. 3 Probe",
+      "side": "Far Left",
+      "momentum": 61,
+      "volumeIndex": 77,
+      "accelIndex": 35,
+      "coverageIndex": 60,
+      "posts24h": 6130,
+      "posts7d": 41320,
+      "priorDailyAvg": 5865,
+      "accel": 1.05,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "Iran (\"war\" OR strikes OR NDAA OR \"defense bill\" OR funding OR probe OR Coons) (Trump OR Senate OR Democrats OR Congress) lang:en",
+      "sentiment": "Urgent & anti-war",
+      "sentimentNote": "Relevancy-sorted sample of original posts splits between progressive and anti-war voices celebrating the 56–42 Senate blockade of the NDAA as an overdue war-powers check on Trump's Iran conflict—paired with Sen. Chris Coons's Jan. 3 probe—and GOP hawks warning Democrats broke a 65-year defense streak.",
+      "summary": "In an overnight Senate clash ending the 119th Congress's final votes, Democrats blocked the $1.15 trillion 2027 National Defense Authorization Act 56–42 (four votes short of 60) over Republicans' refusal to include restrictions on funding offensive military operations in Iran, threatening a 65-year passage streak. Hours earlier, Reuters reported that incoming Senate Foreign Relations Chair Chris Coons will open a January 3 hearing probing how Trump took the U.S. into war with Iran.",
+      "talkingPoints": [
+        "Congress never authorized an open-ended war in Iran, and blocking a blank-check $1.15T defense bill is the bare minimum to reassert constitutional war powers.",
+        "Incoming Foreign Relations Chair Chris Coons's January 3 hearing must expose the legal and intelligence basis for the February 28 strikes that started the conflict.",
+        "Throwing $1.15 trillion at the Pentagon while refusing to restrict unauthorized offensive strikes in Iran puts U.S. troops and taxpayers on the hook for escalation."
+      ],
+      "amplifiers": "Anti-war progressive groups, Democratic Senate allies, foreign-policy commentators, and breaking-news accounts covering the overnight 56–42 vote.",
+      "whyItWorks": "Combines a concrete legislative cliffhanger (halting a 65-year NDAA streak overnight) with an institutional accountability hook (a January 3 Senate war-origins probe), uniting anti-war progressives and constitutional war-powers critics.",
+      "audience": "Anti-war progressives, Democratic base voters eager to see incoming committee chairs use subpoena power, and war-weary independents.",
+      "counter": "Frame the fight around constitutional war powers and troop safety—not 'defunding the military'—while noting that Democrats still passed routine national security items and are demanding congressional authorization before further escalation in Iran.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 4948
+        },
+        {
+          "label": "Dec 14",
+          "value": 9611
+        },
+        {
+          "label": "Dec 15",
+          "value": 5754
+        },
+        {
+          "label": "Dec 16",
+          "value": 3693
+        },
+        {
+          "label": "Dec 17",
+          "value": 5472
+        },
+        {
+          "label": "Dec 18",
+          "value": 4817
+        },
+        {
+          "label": "Dec 19",
+          "value": 5969
+        },
+        {
+          "label": "Dec 20*",
+          "value": 1056
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 200
+        },
+        {
+          "label": "8 AM",
+          "value": 219
+        },
+        {
+          "label": "9 AM",
+          "value": 321
+        },
+        {
+          "label": "10 AM",
+          "value": 256
+        },
+        {
+          "label": "11 AM",
+          "value": 369
+        },
+        {
+          "label": "12 PM",
+          "value": 318
+        },
+        {
+          "label": "1 PM",
+          "value": 341
+        },
+        {
+          "label": "2 PM",
+          "value": 428
+        },
+        {
+          "label": "3 PM",
+          "value": 336
+        },
+        {
+          "label": "4 PM",
+          "value": 348
+        },
+        {
+          "label": "5 PM",
+          "value": 346
+        },
+        {
+          "label": "6 PM",
+          "value": 321
+        },
+        {
+          "label": "7 PM",
+          "value": 310
+        },
+        {
+          "label": "8 PM",
+          "value": 257
+        },
+        {
+          "label": "9 PM",
+          "value": 237
+        },
+        {
+          "label": "10 PM",
+          "value": 248
+        },
+        {
+          "label": "11 PM",
+          "value": 219
+        },
+        {
+          "label": "12 AM",
+          "value": 158
+        },
+        {
+          "label": "1 AM",
+          "value": 151
+        },
+        {
+          "label": "2 AM",
+          "value": 131
+        },
+        {
+          "label": "3 AM",
+          "value": 121
+        },
+        {
+          "label": "4 AM",
+          "value": 136
+        },
+        {
+          "label": "5 AM",
+          "value": 180
+        },
+        {
+          "label": "6 AM",
+          "value": 179
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, climbing overnight as the Senate's 56–42 NDAA vote failed and Coons's Iran probe made headlines.",
+      "sources": [
+        {
+          "title": "US Senate blocks defense policy bill; approves FISA renewal",
+          "site": "Reuters",
+          "date": "Dec 20, 2026",
+          "href": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/"
+        },
+        {
+          "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+          "site": "Reuters",
+          "date": "Dec 19, 2026",
+          "href": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/"
+        },
+        {
+          "title": "Senate wraps up votes for the year, leaving defense bill behind",
+          "site": "Politico",
+          "date": "Dec 20, 2026",
+          "href": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122"
+        },
+        {
+          "title": "Senate sinks $1.15 trillion defense bill",
+          "site": "The Hill",
+          "date": "Dec 20, 2026",
+          "href": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+        },
+        {
+          "title": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump",
+          "site": "Fox News",
+          "date": "Dec 20, 2026",
+          "href": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump"
+        },
+        {
+          "title": "US Sen. Coons to push for probe of purpose behind Iran war",
+          "site": "The Jerusalem Post",
+          "date": "Dec 19, 2026",
+          "href": "https://www.jpost.com/american-politics/article-918689"
+        },
+        {
+          "title": "X News: Senate Blocks Defense Bill on Iran Funding Dispute",
+          "site": "X",
+          "date": "Dec 20, 2026",
+          "href": "https://x.com/i/trending/2134067348558757926"
+        }
+      ]
+    },
+    {
+      "id": "hegseth-atlantic-pentagon",
+      "title": "'Generational damage' — The Atlantic's Pentagon report sparks a new wave of attacks on Pete Hegseth",
+      "side": "Far Left",
+      "momentum": 60,
+      "volumeIndex": 75,
+      "accelIndex": 27,
+      "coverageIndex": 70,
+      "posts24h": 4539,
+      "posts7d": 37998,
+      "priorDailyAvg": 5576.5,
+      "accel": 0.81,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "Hegseth (Atlantic OR Pentagon OR \"generational damage\" OR generals OR military OR purges) lang:en",
+      "sentiment": "Sharply critical from Democrats and defense watchers; defensive pushback from Pentagon and Right",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday, mixing progressive/centrist shares of The Atlantic's 'generational damage' cover story with Pentagon pushback and conservative counter-posts defending Hegseth's shakeup. This is a read, not a poll.",
+      "summary": "Volume jumped another 42% since this morning (14,310 posts over the last 24 hours, up from 10,066), as fallout from The Atlantic's report on 'generational damage' at the Pentagon collided with Defense Secretary Pete Hegseth's fiery Friday speech at Turning Point USA's AmericaFest in Phoenix.",
+      "talkingPoints": [
+        "Over 40 current and former officers told The Atlantic Hegseth has done 'generational damage' to the military.",
+        "Firing senior officers and imposing loyalty tests creates a culture of fear that weakens combat readiness.",
+        "Politically purging nonpartisan military leadership turns the Pentagon into a personal patronage shop.",
+        "Even officers who served across both parties are warning that talent is walking out the door."
+      ],
+      "amplifiers": "The Atlantic reporters (@missy_ryan, @nancyayoussef), progressive and national-security commentary accounts, HuffPost aggregation, and veteran critics of the Pentagon purges.",
+      "whyItWorks": "Sourcing from more than 40 current and former officers gives critics institutional credibility that partisan tweets lack. The phrase 'generational damage' is short, stark, and easy to quote alongside prior Hegseth controversies.",
+      "audience": "Democrats, moderate national-security voters, military families, and defense-policy observers concerned about civil-military norms.",
+      "counter": "Stick to what the reporting actually shows: 40+ current and former officers raised concerns about firings, loyalty tests, and morale (The Atlantic). Acknowledge that Hegseth's supporters argue the shake-up is intentional reform of Pentagon bureaucracy, and focus on concrete readiness and retention metrics rather than sweeping predictions.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 6130
+        },
+        {
+          "label": "Dec 14",
+          "value": 2532
+        },
+        {
+          "label": "Dec 15",
+          "value": 1060
+        },
+        {
+          "label": "Dec 16",
+          "value": 3699
+        },
+        {
+          "label": "Dec 17",
+          "value": 7546
+        },
+        {
+          "label": "Dec 18",
+          "value": 11675
+        },
+        {
+          "label": "Dec 19",
+          "value": 4366
+        },
+        {
+          "label": "Dec 20*",
+          "value": 990
+        }
+      ],
+      "sources": [
+        {
+          "title": "Indefensible: Pete Hegseth's War on America's Armed Forces",
+          "site": "The Atlantic",
+          "date": "Dec 17, 2026",
+          "href": "https://www.theatlantic.com/magazine/2027/02/pentagon-defense-generals-firings-iran/689774/"
+        },
+        {
+          "title": "Pentagon Hits Back After Pete Hegseth Accused of 'Generational Damage'",
+          "site": "Newsweek",
+          "date": "Dec 18, 2026",
+          "href": "https://www.newsweek.com/pentagon-hits-back-after-pete-hegseth-accused-of-generational-damage-12837538"
+        },
+        {
+          "title": "Hegseth Has Wrought 'Generational Damage' On U.S. Military",
+          "site": "HuffPost",
+          "date": "Dec 17, 2026",
+          "href": "https://www.huffpost.com/entry/live-updates_n_6b1fb1b9e4b0a3b641e8db85/liveblog_6b22c810e4b06df78a83ecfa"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 156
+        },
+        {
+          "label": "8 AM",
+          "value": 187
+        },
+        {
+          "label": "9 AM",
+          "value": 229
+        },
+        {
+          "label": "10 AM",
+          "value": 200
+        },
+        {
+          "label": "11 AM",
+          "value": 162
+        },
+        {
+          "label": "12 PM",
+          "value": 140
+        },
+        {
+          "label": "1 PM",
+          "value": 120
+        },
+        {
+          "label": "2 PM",
+          "value": 139
+        },
+        {
+          "label": "3 PM",
+          "value": 129
+        },
+        {
+          "label": "4 PM",
+          "value": 95
+        },
+        {
+          "label": "5 PM",
+          "value": 135
+        },
+        {
+          "label": "6 PM",
+          "value": 170
+        },
+        {
+          "label": "7 PM",
+          "value": 243
+        },
+        {
+          "label": "8 PM",
+          "value": 295
+        },
+        {
+          "label": "9 PM",
+          "value": 461
+        },
+        {
+          "label": "10 PM",
+          "value": 362
+        },
+        {
+          "label": "11 PM",
+          "value": 326
+        },
+        {
+          "label": "12 AM",
+          "value": 220
+        },
+        {
+          "label": "1 AM",
+          "value": 156
+        },
+        {
+          "label": "2 AM",
+          "value": 120
+        },
+        {
+          "label": "3 AM",
+          "value": 119
+        },
+        {
+          "label": "4 AM",
+          "value": 96
+        },
+        {
+          "label": "5 AM",
+          "value": 112
+        },
+        {
+          "label": "6 AM",
+          "value": 167
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "farm-bill-snap-obama",
+      "title": "'Obama: No Farm Bill' — Senate passes 5-year Farm Bill 88–9 as Team Trump spins history and GOP hawks slam SNAP delay",
+      "side": "Right",
+      "momentum": 58,
+      "volumeIndex": 79,
+      "accelIndex": 23,
+      "coverageIndex": 60,
+      "posts24h": 7534,
+      "posts7d": 71675,
+      "priorDailyAvg": 10690.2,
+      "accel": 0.7,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "\"Farm Bill\" (Trump OR Senate OR SNAP OR Obama OR Biden OR \"88-9\" OR pork OR farmland) lang:en",
+      "sentiment": "Split — triumphalist MAGA victory lap vs. fiscal-hawk anger",
+      "sentimentNote": "Relevancy sample of original posts on Friday afternoon shows @TeamTrump and loyalist accounts celebrating the 88–9 passage with a false 'Obama: No Farm Bill' graphic, while conservative fiscal hawks and critics attack Senate Republicans for delaying SNAP cost-sharing cuts by two years and dropping a foreign farmland ban.",
+      "summary": "The Senate passed the five-year Farm, Food, and National Security Act 88–9 on Friday, sending the first new Farm Bill since 2018 to President Trump's desk and pushing 'Farm Bill' onto the U.S. X trends list (25,827 posts). Official MAGA accounts immediately spun the bipartisan vote with a viral graphic claiming neither Obama nor Biden passed a Farm Bill—false on Obama, who signed the 2014 Farm Bill—while hard-right critics slammed GOP leadership for accepting a two-year pause on SNAP cost shifts to states and stripping out a foreign farmland ban.",
+      "talkingPoints": [
+        "'Barack Hussein Obama: No Farm Bill. Joe Biden: No Farm Bill. Donald Trump: Farm Bill passed' — @TeamTrump's viral scoreboard claiming Trump is the only president delivering for farmers.",
+        "Conservative critics argue the 88–9 bipartisan deal 'sold out' the base by delaying federal SNAP cost-sharing cuts to states for two years and dropping restrictions on foreign farmland ownership.",
+        "Trump brushed off reporters pressing him on the delayed food-stamp cuts, insisting the bill has 'very strict rules and regulations' and passed overwhelmingly.",
+        "Skeptics mock the rapid MAGA pivot from demanding a veto to celebrating the exact same bill once Trump vowed to sign it."
+      ],
+      "amplifiers": "@TeamTrump, MAGA campaign accounts, conservative fiscal hawks, agricultural trade outlets, and bipartisan Senate leadership (Thune, Klobuchar).",
+      "whyItWorks": "A simple three-line contrast ('Obama: No, Biden: No, Trump: Yes') travels fast as a shareable meme even when one of its premises is demonstrably false, while 'pork' and SNAP delays reliably trigger base-vs.-leadership friction on the Right.",
+      "audience": "Rural and farm-state voters, MAGA loyalists looking for a legislative win after Thursday's Epstein veto override, and conservative budget hawks.",
+      "counter": "Cite the primary record directly: President Obama signed the Agricultural Act of 2014 into law on Feb. 7, 2014 (USDA ERS), while Congress extended the 2018 Farm Bill during the Biden administration rather than passing a new five-year bill. On policy, note the 88–9 vote was a bipartisan compromise pairing farm subsidies and permanent E15 ethanol sales with a two-year SNAP cost-shift delay.",
+      "factChecks": [
+        {
+          "claim": "President Obama never passed or signed a Farm Bill ('Barack Hussein Obama: No Farm Bill').",
+          "rating": "False (Primary record — USDA ERS / Senate Agriculture Committee)",
+          "detail": "President Barack Obama signed the Agricultural Act of 2014 (the 2014 Farm Bill) into law on Feb. 7, 2014, at Michigan State University. Congress did fail to pass a new five-year Farm Bill during the Biden administration, instead extending the 2018 Farm Bill.",
+          "href": "https://www.agriculture.senate.gov/newsroom/press/release/president-obama-signs-farm-bill-at-michigan-state-university",
+          "outlet": "U.S. Senate Agriculture Committee"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 4135
+        },
+        {
+          "label": "Dec 14",
+          "value": 8762
+        },
+        {
+          "label": "Dec 15",
+          "value": 9997
+        },
+        {
+          "label": "Dec 16",
+          "value": 10624
+        },
+        {
+          "label": "Dec 17",
+          "value": 6692
+        },
+        {
+          "label": "Dec 18",
+          "value": 21865
+        },
+        {
+          "label": "Dec 19",
+          "value": 9273
+        },
+        {
+          "label": "Dec 20*",
+          "value": 327
+        }
+      ],
+      "sources": [
+        {
+          "title": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
+          "site": "NBC News",
+          "date": "Dec 18, 2026",
+          "href": "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507"
+        },
+        {
+          "title": "Senate passes first new farm bill since 2018, sending it to Trump",
+          "site": "CBS News",
+          "date": "Dec 18, 2026",
+          "href": "https://www.cbsnews.com/news/senate-farm-bill-vote-trump/"
+        },
+        {
+          "title": "Senate passes first farm bill since 2018; pauses SNAP cuts",
+          "site": "UPI",
+          "date": "Dec 18, 2026",
+          "href": "https://www.upi.com/Top_News/US/2026/12/18/bs-us-senate-passes-farm-bill/6541797534788/"
+        },
+        {
+          "title": "Senate passes farm bill, sends it to Trump",
+          "site": "The Boston Globe",
+          "date": "Dec 18, 2026",
+          "href": "https://www.bostonglobe.com/2026/12/18/nation/farm-bill-snap-support-trump/"
+        },
+        {
+          "title": "Live updates: Senate approves massive farm bill; FISA extension, nominations await votes",
+          "site": "The Hill",
+          "date": "Dec 18, 2026",
+          "href": "https://thehill.com/homenews/administration/6289766-live-trump-epstein-veto-senate-votes/"
+        },
+        {
+          "title": "2014 Farm Bill (Agricultural Act of 2014)",
+          "site": "USDA Economic Research Service",
+          "date": "May 29, 2026",
+          "href": "http://ers.usda.gov/topics/farm-bill/2014-farm-bill"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 507
+        },
+        {
+          "label": "8 AM",
+          "value": 716
+        },
+        {
+          "label": "9 AM",
+          "value": 1037
+        },
+        {
+          "label": "10 AM",
+          "value": 744
+        },
+        {
+          "label": "11 AM",
+          "value": 640
+        },
+        {
+          "label": "12 PM",
+          "value": 564
+        },
+        {
+          "label": "1 PM",
+          "value": 462
+        },
+        {
+          "label": "2 PM",
+          "value": 528
+        },
+        {
+          "label": "3 PM",
+          "value": 377
+        },
+        {
+          "label": "4 PM",
+          "value": 293
+        },
+        {
+          "label": "5 PM",
+          "value": 242
+        },
+        {
+          "label": "6 PM",
+          "value": 242
+        },
+        {
+          "label": "7 PM",
+          "value": 216
+        },
+        {
+          "label": "8 PM",
+          "value": 219
+        },
+        {
+          "label": "9 PM",
+          "value": 176
+        },
+        {
+          "label": "10 PM",
+          "value": 151
+        },
+        {
+          "label": "11 PM",
+          "value": 93
+        },
+        {
+          "label": "12 AM",
+          "value": 71
+        },
+        {
+          "label": "1 AM",
+          "value": 69
+        },
+        {
+          "label": "2 AM",
+          "value": 35
+        },
+        {
+          "label": "3 AM",
+          "value": 42
+        },
+        {
+          "label": "4 AM",
+          "value": 27
+        },
+        {
+          "label": "5 AM",
+          "value": 36
+        },
+        {
+          "label": "6 AM",
+          "value": 47
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "epstein-files-act-ii",
+      "title": "'Not how this works' — Epstein accusers sue Blanche and DOJ as overridden transparency law hits federal court",
+      "side": "Far Left",
+      "momentum": 57,
+      "volumeIndex": 83,
+      "accelIndex": 5,
+      "coverageIndex": 70,
+      "posts24h": 12174,
+      "posts7d": 505601,
+      "priorDailyAvg": 82237.8,
+      "accel": 0.15,
+      "outlets": 18,
+      "trendingUS": false,
+      "query": "Epstein (\"Transparency Act\" OR \"Files Act\" OR veto OR \"sign the bill\" OR \"signing\") (Trump OR Johnson OR House OR Senate) lang:en",
+      "sentiment": "Fiercely defiant and accusatory toward Trump and DOJ over resistance to the new law",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday, shifting from celebration of the 415–5 / 98–1 veto overrides to outrage after Deputy Attorney General Todd Blanche signaled DOJ will challenge the law in court and survivors filed the first lawsuit. This is a read, not a poll.",
+      "summary": "Volume moderated from Thursday night's override spike (121,312 posts over the last 24 hours, down from 322,379 this morning) but remains the dominant political narrative by more than four to one. Friday afternoon brought the first wave of federal lawsuits by Epstein accusers naming Deputy AG Todd Blanche and DOJ under the newly enacted Epstein Files Transparency Act II, alongside a formal demand for additional records from Rep. Robert Garcia. Meanwhile, a recycled hoax claiming a 'new Dec. 18 FBI release' of Boeing 727 flight logs naming Barack Obama and celebrities circulated on X.",
+      "talkingPoints": [
+        "Congress overrode the veto 415–5 and 98–1 — it is federal law, and DOJ does not get to ignore a statute passed over a presidential veto.",
+        "Deputy AG Todd Blanche threatening to challenge the law in court looks like a stall tactic to protect powerful names.",
+        "Epstein survivors wasted zero time filing the first lawsuit under the new enforcement provision.",
+        "Trump's veto memo claimed the bill endangered victims, but survivors and PolitiFact noted public releases still preserve victim-privacy redactions.",
+        "Even Trump's own former DNI Tulsi Gabbard broke ranks to say Congress 'did the right thing.'"
+      ],
+      "amplifiers": "Democratic and progressive accounts, mainstream political reporters (@CBSMATTGUTMAN, @yashar, @burgessev), Rep. Thomas Massie, populist-right Epstein-transparency accounts, and viral breakdown threads tallying the 415–5 and 98–1 votes.",
+      "whyItWorks": "A veto override by a president's own party is extraordinarily rare, and 98–1 / 415–5 margins strip away any partisan excuse. The numbers tell the entire story in one line, turning a legislative fight into an undeniable political humiliation and a live legal deadline for DOJ.",
+      "audience": "Democrats and independents focused on Epstein accountability, survivors and their advocates, and Massie-aligned and populist-right accounts who want the files out.",
+      "counter": "Stick to the verified text and vote counts: Congress overrode the veto 415–5 and 98–1, so H.R. 185 is now law and cannot be re-vetoed (PolitiFact). Don't overstate what is in the remaining 2.5+ million unreleased documents or claim the law strips victim redactions; it removes DOJ's ability to lean on privileges like attorney-client privilege while keeping public victim-privacy protections.",
+      "factChecks": [
+        {
+          "claim": "Trump can 'VETO again and again' if the Epstein bill comes back, and the bill forces public disclosure of victims' sensitive data over their objections.",
+          "rating": "False / Missing context (PolitiFact)",
+          "detail": "Once two-thirds of both chambers override a veto (415–5 in the House, 98–1 in the Senate), the bill becomes law and cannot be vetoed again. PolitiFact also found Trump's veto memo is missing context: the law removes certain DOJ withholding privileges and lets state investigators request unredacted files, but it does not require DOJ to publish victim-identifying information publicly.",
+          "href": "https://politifact.com/article/2026/dec/17/trump-veto-letter-jeffrey-epstein-congress/",
+          "outlet": "PolitiFact"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 8558
+        },
+        {
+          "label": "Dec 14",
+          "value": 13304
+        },
+        {
+          "label": "Dec 15",
+          "value": 8362
+        },
+        {
+          "label": "Dec 16",
+          "value": 19722
+        },
+        {
+          "label": "Dec 17",
+          "value": 368521
+        },
+        {
+          "label": "Dec 18",
+          "value": 68971
+        },
+        {
+          "label": "Dec 19",
+          "value": 16824
+        },
+        {
+          "label": "Dec 20*",
+          "value": 1339
+        }
+      ],
+      "sources": [
+        {
+          "title": "Epstein accusers sue Blanche, DOJ in wake of Congress overriding Trump's veto",
+          "site": "The Washington Post",
+          "date": "Dec 18, 2026",
+          "href": "https://www.washingtonpost.com/politics/2026/12/18/epstein-accusers-sue-blanche-doj-wake-congress-overriding-trump-veto/"
+        },
+        {
+          "title": "Epstein victims sue under new law; Rep. Garcia demands additional records",
+          "site": "ABC News",
+          "date": "Dec 18, 2026",
+          "href": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339"
+        },
+        {
+          "title": "First lawsuits filed under new Epstein records law enacted despite Trump's veto",
+          "site": "CBS News",
+          "date": "Dec 18, 2026",
+          "href": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/"
+        },
+        {
+          "title": "New Epstein law immediately tests DOJ",
+          "site": "Politico",
+          "date": "Dec 18, 2026",
+          "href": "https://www.politico.com/news/2026/12/18/jeffrey-epstein-files-law-lawsuit-justice-department-01220211"
+        },
+        {
+          "title": "Every Epstein files lawsuit against DOJ since Trump's veto override",
+          "site": "Newsweek",
+          "date": "Dec 18, 2026",
+          "href": "https://www.newsweek.com/every-epstein-files-lawsuit-against-doj-since-trumps-veto-override-12839299"
+        },
+        {
+          "title": "DOJ threatens to challenge Epstein files law, backing Trump",
+          "site": "Reuters",
+          "date": "Dec 17, 2026",
+          "href": "https://www.reuters.com/world/us-justice-dept-may-challenge-new-epstein-bill-blanche-says-2026-12-17/"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 949
+        },
+        {
+          "label": "8 AM",
+          "value": 1010
+        },
+        {
+          "label": "9 AM",
+          "value": 1016
+        },
+        {
+          "label": "10 AM",
+          "value": 940
+        },
+        {
+          "label": "11 AM",
+          "value": 968
+        },
+        {
+          "label": "12 PM",
+          "value": 817
+        },
+        {
+          "label": "1 PM",
+          "value": 697
+        },
+        {
+          "label": "2 PM",
+          "value": 598
+        },
+        {
+          "label": "3 PM",
+          "value": 556
+        },
+        {
+          "label": "4 PM",
+          "value": 485
+        },
+        {
+          "label": "5 PM",
+          "value": 446
+        },
+        {
+          "label": "6 PM",
+          "value": 395
+        },
+        {
+          "label": "7 PM",
+          "value": 461
+        },
+        {
+          "label": "8 PM",
+          "value": 464
+        },
+        {
+          "label": "9 PM",
+          "value": 434
+        },
+        {
+          "label": "10 PM",
+          "value": 322
+        },
+        {
+          "label": "11 PM",
+          "value": 277
+        },
+        {
+          "label": "12 AM",
+          "value": 258
+        },
+        {
+          "label": "1 AM",
+          "value": 222
+        },
+        {
+          "label": "2 AM",
+          "value": 171
+        },
+        {
+          "label": "3 AM",
+          "value": 157
+        },
+        {
+          "label": "4 AM",
+          "value": 170
+        },
+        {
+          "label": "5 AM",
+          "value": 195
+        },
+        {
+          "label": "6 AM",
+          "value": 166
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "lutnick-nvidia-hearing",
+      "title": "'Points fingers everywhere except himself' — Howard Lutnick's fiery Senate hearing over Nvidia chip smuggling to China",
+      "side": "Far Left",
+      "momentum": 55,
+      "volumeIndex": 75,
+      "accelIndex": 13,
+      "coverageIndex": 70,
+      "posts24h": 4989,
+      "posts7d": 81561,
+      "priorDailyAvg": 12762,
+      "accel": 0.39,
+      "outlets": 10,
+      "trendingUS": false,
+      "query": "Lutnick (hearing OR Nvidia OR chips OR Bessent OR resign OR Epstein OR Nutlick) lang:en",
+      "sentiment": "Mocking, indignant, and calling for resignation over perceived incompetence and buck-passing",
+      "sentimentNote": "Relevancy sample of original posts from 5 PM ET Wednesday to 5 PM ET Thursday. Clips of Lutnick blaming Treasury Secretary Scott Bessent, dodging reporters after the hearing, and predicting imminent indictments for Alice Huang drew pile-ons from Democrats, critics, and even some Republicans. This is a read, not a poll.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 52,379 posts in the 24 hours to 7 AM ET Friday — up 41% from last evening's 37,228 and 13.85× its prior daily average of 3,781.3. Overnight clips and morning rundowns (Reuters, NPR Up First) kept amplifying Commerce Secretary Howard Lutnick's combative Senate testimony over Nvidia AI chip smuggling to China, where Republicans openly broke with Trump's longtime ally as he tried to shift blame onto Treasury and other agencies.",
+      "talkingPoints": [
+        "Lutnick spent the whole hearing blaming Scott Bessent and Jamieson Greer instead of his own Commerce Department.",
+        "Even Senate Republicans called out 'inconsistencies' in his testimony and said he's hurting the administration.",
+        "He claimed Alice Huang would be indicted 'very soon,' and hours later DOJ said it had no knowledge of imminent charges.",
+        "He literally ran away from reporters in the hallway after the hearing (The New Republic).",
+        "Between the chip-smuggling mess and his Cabinet infighting with Bessent, he needs to resign."
+      ],
+      "amplifiers": "Democratic senators and progressive commentary accounts (@NationalMemo, The New Republic), Capitol Hill reporters (@mychaelschnell), and financial/tech news accounts covering Nvidia export controls.",
+      "whyItWorks": "Cabinet officials blaming each other under oath is catnip for political media, and hallway video of a secretary ducking reporters makes the story visual and shareable. Because Republicans on the committee also pushed back, critics can frame it as bipartisan incompetence rather than a partisan ambush.",
+      "audience": "Democrats and anti-Trump independents tracking Cabinet dysfunction, national-security hawks focused on China tech controls, and finance/tech observers watching Nvidia.",
+      "counter": "Separate the confirmed hearing record from online piling-on: Lutnick did deflect blame onto Bessent and Greer and faced bipartisan pushback over export-control delays (AP, WSJ, CNBC), and Bessent pushed back privately. Keep focus on the policy failure — how restricted AI chips reached China — rather than nicknames or unverified side claims.",
+      "factChecks": [
+        {
+          "claim": "Nvidia adding Megaspeed to an internal no-sell list in 2025 was 'effectively the same' as putting the company on Commerce's export-control entity list.",
+          "rating": "Misleading",
+          "detail": "FactCheck.org found the two are not equivalent: Commerce's entity list carries legal enforcement teeth and applies across all suppliers, whereas a private no-sell list does not — and a Megaspeed subsidiary reportedly kept receiving Nvidia chips for months afterward.",
+          "href": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+          "outlet": "FactCheck.org"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 2147
+        },
+        {
+          "label": "Dec 14",
+          "value": 2254
+        },
+        {
+          "label": "Dec 15",
+          "value": 1421
+        },
+        {
+          "label": "Dec 16",
+          "value": 4468
+        },
+        {
+          "label": "Dec 17",
+          "value": 48859
+        },
+        {
+          "label": "Dec 18",
+          "value": 16526
+        },
+        {
+          "label": "Dec 19",
+          "value": 4890
+        },
+        {
+          "label": "Dec 20*",
+          "value": 996
+        }
+      ],
+      "sources": [
+        {
+          "title": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein",
+          "site": "Reuters",
+          "date": "Dec 17, 2026",
+          "href": "https://www.reuters.com/legal/government/four-takeaways-commerce-secretary-lutnicks-testimony-nvidia-2026-12-17/"
+        },
+        {
+          "title": "Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override",
+          "site": "NPR",
+          "date": "Dec 18, 2026",
+          "href": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing"
+        },
+        {
+          "title": "Howard Lutnick shifts blame in testimony over Nvidia AI chip scandal",
+          "site": "AP News",
+          "date": "Dec 17, 2026",
+          "href": "https://apnews.com/live/trump-lutnick-nvidia-politics-updates-12-17-2026"
+        },
+        {
+          "title": "Lutnick Hearing Live Updates: Commerce Secretary Deflects Blame on Nvidia Chip-Ban Delays in Senate Testimony",
+          "site": "The Wall Street Journal",
+          "date": "Dec 17, 2026",
+          "href": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony"
+        },
+        {
+          "title": "Howard Lutnick goes on defense in testimony before Senate panel",
+          "site": "CNBC",
+          "date": "Dec 17, 2026",
+          "href": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+        },
+        {
+          "title": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
+          "site": "Axios",
+          "date": "Dec 18, 2026",
+          "href": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump"
+        },
+        {
+          "title": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+          "site": "FactCheck.org",
+          "date": "Dec 18, 2026",
+          "href": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 164
+        },
+        {
+          "label": "8 AM",
+          "value": 195
+        },
+        {
+          "label": "9 AM",
+          "value": 190
+        },
+        {
+          "label": "10 AM",
+          "value": 263
+        },
+        {
+          "label": "11 AM",
+          "value": 468
+        },
+        {
+          "label": "12 PM",
+          "value": 431
+        },
+        {
+          "label": "1 PM",
+          "value": 293
+        },
+        {
+          "label": "2 PM",
+          "value": 309
+        },
+        {
+          "label": "3 PM",
+          "value": 271
+        },
+        {
+          "label": "4 PM",
+          "value": 228
+        },
+        {
+          "label": "5 PM",
+          "value": 194
+        },
+        {
+          "label": "6 PM",
+          "value": 202
+        },
+        {
+          "label": "7 PM",
+          "value": 187
+        },
+        {
+          "label": "8 PM",
+          "value": 149
+        },
+        {
+          "label": "9 PM",
+          "value": 163
+        },
+        {
+          "label": "10 PM",
+          "value": 114
+        },
+        {
+          "label": "11 PM",
+          "value": 172
+        },
+        {
+          "label": "12 AM",
+          "value": 270
+        },
+        {
+          "label": "1 AM",
+          "value": 169
+        },
+        {
+          "label": "2 AM",
+          "value": 128
+        },
+        {
+          "label": "3 AM",
+          "value": 94
+        },
+        {
+          "label": "4 AM",
+          "value": 122
+        },
+        {
+          "label": "5 AM",
+          "value": 105
+        },
+        {
+          "label": "6 AM",
+          "value": 108
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "cair-pork-ban",
+      "title": "'Emergency press conference over a sammich' — Right mocks CAIR-Philadelphia over mosque pork mailing and renews ban calls",
+      "side": "Right",
+      "momentum": 47,
+      "volumeIndex": 67,
+      "accelIndex": 25,
+      "coverageIndex": 30,
+      "posts24h": 1924,
+      "posts7d": 17433,
+      "priorDailyAvg": 2584.8,
+      "accel": 0.74,
+      "outlets": 3,
+      "trendingUS": false,
+      "query": "CAIR (pork OR ban OR banning OR terrorist OR Hamas OR mosque OR Florida) lang:en",
+      "sentiment": "Mocking / hostile",
+      "sentimentNote": "Relevancy sample on Friday afternoon shows Right-wing accounts ridiculing CAIR-Philadelphia's press conference over pork mailed to a mosque while reviving calls to ban or designate CAIR as a terrorist front.",
+      "summary": "'CAIR' (35,567 posts), 'Pork' (32,242), and 'Banning' (26,635) all surged onto the U.S. X trends list Friday afternoon after CAIR-Philadelphia, interfaith leaders, and city officials held a press conference condemning an anti-Muslim note and pork mailed to a Center City Philadelphia mosque. Right-wing blogs and X influencers mocked the response as 'whining over a pork sandwich,' while folding the episode into broader conservative calls—echoing Florida's recent state crackdown—to ban CAIR and label it a 'terrorist front.'",
+      "talkingPoints": [
+        "Conservative blogs and X accounts ridicule CAIR-Philadelphia for holding an 'emergency press conference over a pork sammich,' minimizing the anti-Muslim note mailed to the mosque.",
+        "Amplifiers recycle the 2008 Holy Land Foundation unindicted co-conspirator designation to brand CAIR a 'Muslim Brotherhood / Hamas terrorist front.'",
+        "Right-wing users tie the story to Florida's state-level crackdown on CAIR and renew calls for federal bans or terrorist designations.",
+        "Some far-right accounts escalate the thread into broader attacks on American mosques increasing security ahead of Friday prayers after the deadly Milwaukee mosque attack."
+      ],
+      "amplifiers": "HotAir, MAGA influencers, anti-CAIR activists, and partisan X accounts amplifying Florida's crackdown.",
+      "whyItWorks": "Combining a mockable framing ('press conference over a sandwich') with a long-running conservative villain (CAIR) drives both ridicule-based engagement and hardline 'ban them' calls in the same viral thread.",
+      "audience": "Online conservatives, national-security hawks, and culture-war audiences already primed by Florida's CAIR crackdown.",
+      "counter": "Stick to the facts of the incident: Philadelphia officials and interfaith leaders condemned a targeted hate mailing—pork paired with an anti-Muslim note—sent to a house of worship at a moment when U.S. mosques are on heightened alert following the deadly Milwaukee mosque attack.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 1195
+        },
+        {
+          "label": "Dec 14",
+          "value": 889
+        },
+        {
+          "label": "Dec 15",
+          "value": 615
+        },
+        {
+          "label": "Dec 16",
+          "value": 1315
+        },
+        {
+          "label": "Dec 17",
+          "value": 4071
+        },
+        {
+          "label": "Dec 18",
+          "value": 6774
+        },
+        {
+          "label": "Dec 19",
+          "value": 2390
+        },
+        {
+          "label": "Dec 20*",
+          "value": 184
+        }
+      ],
+      "sources": [
+        {
+          "title": "Officials condemn mailing of pork to Philly mosque",
+          "site": "NBC10 Philadelphia",
+          "date": "Dec 18, 2026",
+          "href": "https://www.nbcphiladelphia.com/news/local/officials-condemn-mailing-of-pork-anti-muslim-note-to-philly-mosque/4514502/"
+        },
+        {
+          "title": "CAIR Holding Emergency Press Conference Over Sammich",
+          "site": "HotAir",
+          "date": "Dec 18, 2026",
+          "href": "https://hotair.com/tree-hugging-sister/2026/12/18/cair-holding-emergency-press-conference-over-sammich-n3822060"
+        },
+        {
+          "title": "How Florida's crackdown on CAIR could have consequences beyond US Muslims",
+          "site": "Al Jazeera",
+          "date": "Dec 15, 2026",
+          "href": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 116
+        },
+        {
+          "label": "8 AM",
+          "value": 184
+        },
+        {
+          "label": "9 AM",
+          "value": 208
+        },
+        {
+          "label": "10 AM",
+          "value": 161
+        },
+        {
+          "label": "11 AM",
+          "value": 188
+        },
+        {
+          "label": "12 PM",
+          "value": 131
+        },
+        {
+          "label": "1 PM",
+          "value": 102
+        },
+        {
+          "label": "2 PM",
+          "value": 84
+        },
+        {
+          "label": "3 PM",
+          "value": 92
+        },
+        {
+          "label": "4 PM",
+          "value": 65
+        },
+        {
+          "label": "5 PM",
+          "value": 64
+        },
+        {
+          "label": "6 PM",
+          "value": 57
+        },
+        {
+          "label": "7 PM",
+          "value": 77
+        },
+        {
+          "label": "8 PM",
+          "value": 41
+        },
+        {
+          "label": "9 PM",
+          "value": 75
+        },
+        {
+          "label": "10 PM",
+          "value": 51
+        },
+        {
+          "label": "11 PM",
+          "value": 44
+        },
+        {
+          "label": "12 AM",
+          "value": 33
+        },
+        {
+          "label": "1 AM",
+          "value": 26
+        },
+        {
+          "label": "2 AM",
+          "value": 32
+        },
+        {
+          "label": "3 AM",
+          "value": 18
+        },
+        {
+          "label": "4 AM",
+          "value": 19
+        },
+        {
+          "label": "5 AM",
+          "value": 23
+        },
+        {
+          "label": "6 AM",
+          "value": 33
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "pretti-ochoa-murder-charge",
+      "title": "'A rogue prosecutor is charging an ICE agent' — DHS calls the Pretti murder charge 'retaliation' and Bovino calls the agent 'a hero'",
+      "side": "Right",
+      "momentum": 46,
+      "volumeIndex": 63,
+      "accelIndex": 2,
+      "coverageIndex": 70,
+      "posts24h": 1203,
+      "posts7d": 114008,
+      "priorDailyAvg": 18800.8,
+      "accel": 0.06,
+      "outlets": 11,
+      "trendingUS": false,
+      "query": "(Ochoa OR Pretti) (charged OR charges OR charge OR murder OR Moriarty OR \"Supremacy Clause\" OR immunity) lang:en",
+      "sentiment": "Polarized; the left celebrates the first charge, the Right calls it a political prosecution that the Supremacy Clause will kill",
+      "sentimentNote": "Carried from an earlier read and not re-sampled this morning: Relevancy samples of original posts from 7 AM to about 5 PM ET Tuesday, plus a narrower sample on 'Supremacy Clause', 'immunity', 'lawfare' and 'rogue'. Right-leaning posts call it 'political prosecution' and 'lawfare against ICE' and predict removal to federal court and immunity; left-leaning posts say 'finally, charges.' Many replies are Grok answering legal questions. This is a read of those samples, not a poll. Carried from the previous read; not re-sampled this morning.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 4,605 posts in the 24 hours to 7 AM ET Friday — cooling from last evening's 10,865 (0.26× its high 7-day baseline of 17,424.3/day) as the Epstein override dominated Washington, though Right-wing accounts continue pressing the Supremacy Clause immunity defense for the charged ICE agent.",
+      "talkingPoints": [
+        "A rogue, Soros-backed prosecutor is putting a federal officer on trial for enforcing the law.",
+        "This is lawfare against ICE: Minnesota can't stop deportations, so it charges the agents.",
+        "The Supremacy Clause protects federal officers; the case will go to federal court and die there.",
+        "Pretti 'assaulted federal agents while carrying a gun', so the agent should walk.",
+        "'Only federal agencies can charge a federal officer' (DHS's line, which overstates the law).",
+        "'Charge Mayor Frey for inciting this' (Bovino)."
+      ],
+      "amplifiers": "Conservative legal and news accounts framing it as 'political prosecution' and 'lawfare' (for example a law-firm account calling it a Supremacy Clause test, and the Bubblebathgirl account), plus pro-ICE reply guys predicting immunity; The Daily Wire covered the charge.",
+      "whyItWorks": "It flips a murder charge into a story about a 'rogue' Democratic prosecutor, which supporters already distrust after the Minnesota fraud and Somali storylines. 'Supremacy Clause' sounds like a settled legal trump card, so it gives followers certainty that the case will collapse without anyone having to defend the shooting itself.",
+      "audience": "Pro-enforcement Republicans, law-enforcement supporters, and people already following the Minnesota fraud and FEMA stories.",
+      "counter": "Supremacy Clause immunity isn't automatic: it covers a federal officer only if what he did was authorized and necessary, and a court decides that on the evidence (Lawfare). The complaint cites video and statements that Pretti was disarmed and restrained when shots were fired. Let the court weigh it instead of declaring the result in advance.",
+      "factChecks": [
+        {
+          "claim": "Federal officers acting in their official duties can only be investigated and charged by other federal agencies (DHS).",
+          "rating": "False as stated",
+          "detail": "States can and do charge federal officers; the officer can then move the case to federal court and claim Supremacy Clause immunity, which applies only if a judge finds his actions were authorized by federal law and necessary and proper. Whether Ochoa qualifies is unresolved.",
+          "href": "https://www.lawfaremedia.org/article/minnesota-can-prosecute-jonathan-ross-but-it-may-not-be-easy",
+          "outlet": "Lawfare"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 9
+        },
+        {
+          "label": "Dec 14",
+          "value": 25
+        },
+        {
+          "label": "Dec 15",
+          "value": 67879
+        },
+        {
+          "label": "Dec 16",
+          "value": 34797
+        },
+        {
+          "label": "Dec 17",
+          "value": 6014
+        },
+        {
+          "label": "Dec 18",
+          "value": 3738
+        },
+        {
+          "label": "Dec 19",
+          "value": 1433
+        },
+        {
+          "label": "Dec 20*",
+          "value": 113
+        }
+      ],
+      "sources": [
+        {
+          "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+          "site": "Reuters",
+          "date": "Dec 15, 2026",
+          "href": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/"
+        },
+        {
+          "title": "Read the Murder Charges Against the Border Patrol Agent Jesus Ochoa",
+          "site": "The New York Times",
+          "date": "Dec 15, 2026",
+          "href": "https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html"
+        },
+        {
+          "title": "Federal agent Jesus Ochoa charged with murder for killing Alex Pretti",
+          "site": "Minnesota Star Tribune",
+          "date": "Dec 15, 2026",
+          "href": "https://www.startribune.com/pretti-murder-charges/601945185/"
+        },
+        {
+          "title": "Border Patrol agent charged with murder in Alex Pretti killing during Minnesota ICE surge",
+          "site": "MPR News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+        },
+        {
+          "title": "Border Patrol Agent Who Fatally Shot Alex Pretti Charged",
+          "site": "The Daily Wire",
+          "date": "Dec 15, 2026",
+          "href": "https://www.dailywire.com/news/border-patrol-agent-who-fatally-shot-alex-pretti-charged"
+        },
+        {
+          "title": "So You CAN Charge a Federal Immigration Agent with Murder, Then",
+          "site": "Jezebel",
+          "date": "Dec 15, 2026",
+          "href": "https://www.jezebel.com/alex-pretti-shooting-killing-murder-charges-minnesota-ice-border-patrol-agent-jesus-ochoa-second-shooter-justice-department"
+        },
+        {
+          "title": "Minnesota Can Prosecute Jonathan Ross—But It May Not Be Easy",
+          "site": "Lawfare",
+          "href": "https://www.lawfaremedia.org/article/minnesota-can-prosecute-jonathan-ross-but-it-may-not-be-easy"
+        },
+        {
+          "title": "X News: Minnesota prosecutors charge Border Patrol agent Jesus Ochoa with second-degree murder",
+          "site": "X",
+          "date": "Dec 15, 2026",
+          "href": "https://x.com/i/trending/2132913603376279742"
+        },
+        {
+          "title": "DHS calls murder charge against Border Patrol agent 'politically motivated retaliation'; Bovino calls agent 'a hero'",
+          "site": "KTTC",
+          "date": "Dec 16, 2026",
+          "href": "https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/"
+        },
+        {
+          "title": "Border Patrol agent Jesus Ochoa charged with murder in Alex Pretti shooting",
+          "site": "Fox News",
+          "date": "Dec 15, 2026",
+          "href": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+        },
+        {
+          "title": "Gregory Bovino Slams MN Officials Who Charged CBP Agent With Murder in Alex Pretti Shooting",
+          "site": "Townhall",
+          "date": "Dec 16, 2026",
+          "href": "https://townhall.com/news/mattvespa/2026/12/16/gregory-bovino-slams-mn-officials-who-charged-cbp-agent-with-murder-in-alex-pretti-shooting-n2688163"
+        },
+        {
+          "title": "Arrest warrant issued for U.S. border agent charged in Alex Pretti killing",
+          "site": "CNN",
+          "date": "Dec 16, 2026",
+          "href": "https://www.cnn.com/2026/12/16/us/video/pretti-killing-legal-prokupecz-live-ctw-121609aseg1-cnni-us-fast"
+        },
+        {
+          "title": "The Local: What's next in Alex Pretti murder case",
+          "site": "The New York Times",
+          "date": "Dec 16, 2026",
+          "href": "https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html"
+        },
+        {
+          "title": "Meme Compares Rittenhouse and Pretti Self-Defense Cases",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133318604812849523"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 59
+        },
+        {
+          "label": "8 AM",
+          "value": 75
+        },
+        {
+          "label": "9 AM",
+          "value": 83
+        },
+        {
+          "label": "10 AM",
+          "value": 85
+        },
+        {
+          "label": "11 AM",
+          "value": 66
+        },
+        {
+          "label": "12 PM",
+          "value": 62
+        },
+        {
+          "label": "1 PM",
+          "value": 56
+        },
+        {
+          "label": "2 PM",
+          "value": 56
+        },
+        {
+          "label": "3 PM",
+          "value": 92
+        },
+        {
+          "label": "4 PM",
+          "value": 67
+        },
+        {
+          "label": "5 PM",
+          "value": 75
+        },
+        {
+          "label": "6 PM",
+          "value": 93
+        },
+        {
+          "label": "7 PM",
+          "value": 69
+        },
+        {
+          "label": "8 PM",
+          "value": 56
+        },
+        {
+          "label": "9 PM",
+          "value": 36
+        },
+        {
+          "label": "10 PM",
+          "value": 35
+        },
+        {
+          "label": "11 PM",
+          "value": 25
+        },
+        {
+          "label": "12 AM",
+          "value": 30
+        },
+        {
+          "label": "1 AM",
+          "value": 19
+        },
+        {
+          "label": "2 AM",
+          "value": 14
+        },
+        {
+          "label": "3 AM",
+          "value": 7
+        },
+        {
+          "label": "4 AM",
+          "value": 15
+        },
+        {
+          "label": "5 AM",
+          "value": 16
+        },
+        {
+          "label": "6 AM",
+          "value": 12
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "laken-riley-epstein-precedent",
+      "title": "'Trump signed the Laken Riley Act' — Massie and critics use Trump's own law to torch his Epstein veto defense",
+      "side": "Far Left",
+      "momentum": 46,
+      "volumeIndex": 63,
+      "accelIndex": 27,
+      "coverageIndex": 30,
+      "posts24h": 1200,
+      "posts7d": 10172,
+      "priorDailyAvg": 1495.3,
+      "accel": 0.8,
+      "outlets": 3,
+      "trendingUS": false,
+      "query": "\"Laken Riley Act\" lang:en",
+      "sentiment": "Mocking and legally pointed, turning Trump's signature immigration law against his Epstein veto memo",
+      "sentimentNote": "Relevancy sample of original posts from 7 AM ET Thursday to 7 AM ET Friday shows bipartisan and anti-Trump accounts quoting Rep. Thomas Massie to argue that if state-AG standing in the Epstein Files Act II is unconstitutional, then the Laken Riley Act Trump signed is too. This is a read, not a poll.",
+      "summary": "New this morning (Dec 18, 7:15 AM ET): 4,901 posts in the 24 hours to 7 AM ET Friday — 39.15× its prior daily average of 125.2 — and 'Laken Riley Act' was on the U.S. X trends list at 7:13 AM ET (4,805 posts). After Trump's veto memo and Deputy AG Todd Blanche argued that letting state attorneys general sue DOJ over Epstein files is unconstitutional, Rep. Thomas Massie pointed out that H.R. 185's enforcement mechanism was modeled directly on the Laken Riley Act, which Trump championed and signed into law (The Hill, The Guardian, CBS News).",
+      "talkingPoints": [
+        "The Epstein Files Transparency Act II uses the exact same state-AG standing mechanism as the Laken Riley Act.",
+        "Trump proudly signed the Laken Riley Act — so calling the same legal framework 'patently unconstitutional' now is pure hypocrisy.",
+        "If DOJ wins a court ruling striking down state-AG standing here, it blows a hole in Trump's own signature immigration law.",
+        "The constitutional argument isn't principled; it's a pretext to keep Epstein documents under wraps."
+      ],
+      "amplifiers": "Rep. Thomas Massie, progressive and anti-Trump reply threads, legal commentators, and populist-right accounts mocking loyalist influencers defending Trump's veto memo.",
+      "whyItWorks": "It weaponizes Trump's own legislative trophy against his legal defense. Supporters cannot easily argue the mechanism is unconstitutional without indicting the Laken Riley Act they celebrated.",
+      "audience": "Democrats, independents, legal-Twitter watchers, and Massie-aligned conservatives pushing back on MAGA loyalists.",
+      "counter": "Separate the political hypocrisy point from the actual constitutional question: federal courts still scrutinize Article III standing for state attorneys general regardless of whether Congress copied a prior statute, so DOJ's court challenge will turn on precedent, not consistency.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 62
+        },
+        {
+          "label": "Dec 14",
+          "value": 128
+        },
+        {
+          "label": "Dec 15",
+          "value": 137
+        },
+        {
+          "label": "Dec 16",
+          "value": 136
+        },
+        {
+          "label": "Dec 17",
+          "value": 4404
+        },
+        {
+          "label": "Dec 18",
+          "value": 3865
+        },
+        {
+          "label": "Dec 19",
+          "value": 1277
+        },
+        {
+          "label": "Dec 20*",
+          "value": 163
+        }
+      ],
+      "sources": [
+        {
+          "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+          "site": "The Hill",
+          "date": "Dec 18, 2026",
+          "href": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/"
+        },
+        {
+          "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law",
+          "site": "The Guardian",
+          "date": "Dec 17, 2026",
+          "href": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates?page=with%3Ablock-6b2431b08f08de297189f47b"
+        },
+        {
+          "title": "Blanche says DOJ will challenge new Epstein files law in court",
+          "site": "CBS News",
+          "date": "Dec 17, 2026",
+          "href": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 35
+        },
+        {
+          "label": "8 AM",
+          "value": 88
+        },
+        {
+          "label": "9 AM",
+          "value": 63
+        },
+        {
+          "label": "10 AM",
+          "value": 57
+        },
+        {
+          "label": "11 AM",
+          "value": 51
+        },
+        {
+          "label": "12 PM",
+          "value": 56
+        },
+        {
+          "label": "1 PM",
+          "value": 75
+        },
+        {
+          "label": "2 PM",
+          "value": 97
+        },
+        {
+          "label": "3 PM",
+          "value": 69
+        },
+        {
+          "label": "4 PM",
+          "value": 49
+        },
+        {
+          "label": "5 PM",
+          "value": 73
+        },
+        {
+          "label": "6 PM",
+          "value": 59
+        },
+        {
+          "label": "7 PM",
+          "value": 78
+        },
+        {
+          "label": "8 PM",
+          "value": 67
+        },
+        {
+          "label": "9 PM",
+          "value": 58
+        },
+        {
+          "label": "10 PM",
+          "value": 38
+        },
+        {
+          "label": "11 PM",
+          "value": 24
+        },
+        {
+          "label": "12 AM",
+          "value": 25
+        },
+        {
+          "label": "1 AM",
+          "value": 37
+        },
+        {
+          "label": "2 AM",
+          "value": 20
+        },
+        {
+          "label": "3 AM",
+          "value": 18
+        },
+        {
+          "label": "4 AM",
+          "value": 14
+        },
+        {
+          "label": "5 AM",
+          "value": 26
+        },
+        {
+          "label": "6 AM",
+          "value": 23
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "schiff-dalilahs-law-cdl",
+      "title": "'Schiff keeps illegal truckers on the road'",
+      "side": "Right",
+      "momentum": 44,
+      "volumeIndex": 64,
+      "accelIndex": 21,
+      "coverageIndex": 30,
+      "posts24h": 1374,
+      "posts7d": 14178,
+      "priorDailyAvg": 2134,
+      "accel": 0.64,
+      "outlets": 3,
+      "trendingUS": false,
+      "query": "(\"Dalilah's Law\" OR \"Dalilahs Law\" OR (Schiff (CDL OR CDLs OR trucker OR truckers OR \"commercial driver\"))) lang:en",
+      "sentiment": "Angry",
+      "sentimentNote": "Carried from an earlier read and not re-sampled this morning: From a relevancy-sorted sample of original posts since 7 AM ET Wednesday: almost all angry at Schiff and Senate Democrats, led by Bill Melugin's post (about 4,200 likes) and copies of the Townhall headline.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 2,623 posts in the 24 hours to 7 AM ET Friday — down from last evening's 5,631, though still running 2.56× its prior daily average of 1,025.7 as conservative accounts keep attacking Sen. Adam Schiff over 'Dalilah's Law' and commercial driver's licenses.",
+      "talkingPoints": [
+        "Democrats just voted to keep illegal aliens driving 80,000-pound trucks.",
+        "Schiff blocked a bill named for a child killed in a crash.",
+        "Truckers who can't read English can't read road signs.",
+        "California hands out CDLs to illegals."
+      ],
+      "amplifiers": "Bill Melugin (Fox News), Sen. Banks, Townhall, California Globe and pro-Trump accounts.",
+      "whyItWorks": "One senator's objection is easy to frame as 'Democrats blocked it,' and big trucks plus a named victim make the stakes feel physical. It ties Schiff, a long-time target, to the immigration issue the Right wants to keep in the news.",
+      "audience": "Pro-enforcement voters, truckers and drivers, and Californians angry at state policy.",
+      "counter": "A unanimous-consent request skips hearings and amendments; one objection sends a bill back to regular order, it doesn't kill it. FreightWaves' breakdown says the bill doesn't contain everything that was promised. Ask why it couldn't go through committee.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 10
+        },
+        {
+          "label": "Dec 14",
+          "value": 0
+        },
+        {
+          "label": "Dec 15",
+          "value": 12
+        },
+        {
+          "label": "Dec 16",
+          "value": 5330
+        },
+        {
+          "label": "Dec 17",
+          "value": 3304
+        },
+        {
+          "label": "Dec 18",
+          "value": 3818
+        },
+        {
+          "label": "Dec 19",
+          "value": 1668
+        },
+        {
+          "label": "Dec 20*",
+          "value": 36
+        }
+      ],
+      "sources": [
+        {
+          "title": "Adam Schiff Kills Jim Banks' Dalilah's Law and Keeps Illegal Truckers Rolling",
+          "site": "Townhall",
+          "date": "Dec 16, 2026",
+          "href": "https://townhall.com/news/jeff-charles/2026/12/16/adam-schiff-kills-jim-banks-dalilahs-law-and-keeps-illegal-truckers-rolling-n2688197"
+        },
+        {
+          "title": "Schiff Blocks Dalilah's Law Aimed at Removing Illegal Alien CDL Holders from California Roads",
+          "site": "California Globe",
+          "date": "Dec 16, 2026",
+          "href": "https://californiaglobe.com/fr/schiff-blocks-dalilahs-law-aimed-at-removing-illegal-alien-cdl-holders-from-california-roads/"
+        },
+        {
+          "title": "Dalilah's Law Is Moving Through Congress: what is actually in it",
+          "site": "FreightWaves",
+          "href": "https://www.freightwaves.com/news/dalilahs-law-is-moving-through-congress-here-is-everything-that-is-actually-in-it-everything-that-was-promised-but-is-not-and-the-parts-nobody-is-talking-about"
+        },
+        {
+          "title": "Senator Banks Introduces the Dalilah Law to Get Illegal Truckers Off America's Roads",
+          "site": "Office of Sen. Jim Banks",
+          "href": "https://www.banks.senate.gov/news/press-releases/senator-banks-introduces-the-dalilah-law-to-get-illegal-truckers-off-americas-roads/"
+        },
+        {
+          "title": "Senate Democrats Block Bill to Bar Illegal Immigrants from Truck Licenses",
+          "site": "X News",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/i/trending/2133285251762036888"
+        },
+        {
+          "title": "Post: Senate Democrats blocked Sen. Banks' CDL bill",
+          "site": "X",
+          "date": "Dec 16, 2026",
+          "href": "https://x.com/BillMelugin_/status/2133273204181639586"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 81
+        },
+        {
+          "label": "8 AM",
+          "value": 109
+        },
+        {
+          "label": "9 AM",
+          "value": 132
+        },
+        {
+          "label": "10 AM",
+          "value": 128
+        },
+        {
+          "label": "11 AM",
+          "value": 143
+        },
+        {
+          "label": "12 PM",
+          "value": 101
+        },
+        {
+          "label": "1 PM",
+          "value": 77
+        },
+        {
+          "label": "2 PM",
+          "value": 86
+        },
+        {
+          "label": "3 PM",
+          "value": 75
+        },
+        {
+          "label": "4 PM",
+          "value": 81
+        },
+        {
+          "label": "5 PM",
+          "value": 94
+        },
+        {
+          "label": "6 PM",
+          "value": 82
+        },
+        {
+          "label": "7 PM",
+          "value": 48
+        },
+        {
+          "label": "8 PM",
+          "value": 25
+        },
+        {
+          "label": "9 PM",
+          "value": 32
+        },
+        {
+          "label": "10 PM",
+          "value": 25
+        },
+        {
+          "label": "11 PM",
+          "value": 19
+        },
+        {
+          "label": "12 AM",
+          "value": 12
+        },
+        {
+          "label": "1 AM",
+          "value": 7
+        },
+        {
+          "label": "2 AM",
+          "value": 4
+        },
+        {
+          "label": "3 AM",
+          "value": 2
+        },
+        {
+          "label": "4 AM",
+          "value": 4
+        },
+        {
+          "label": "5 AM",
+          "value": 1
+        },
+        {
+          "label": "6 AM",
+          "value": 6
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    },
+    {
+      "id": "tuberville-epstein-lone-no",
+      "title": "'The lone vote' — Sen. Tommy Tuberville stands alone (98–1) defending Trump's Epstein veto",
+      "side": "Far Left",
+      "momentum": 43,
+      "volumeIndex": 62,
+      "accelIndex": 6,
+      "coverageIndex": 50,
+      "posts24h": 1101,
+      "posts7d": 35551,
+      "priorDailyAvg": 5741.7,
+      "accel": 0.19,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Tuberville (Epstein OR veto OR override OR \"98-1\" OR \"lone\" OR \"only senator\") lang:en",
+      "sentiment": "Scornful and incredulous, targeting Tuberville as the sole senator willing to protect the veto",
+      "sentimentNote": "Relevancy sample of original posts from 5 PM ET Wednesday to 5 PM ET Thursday, almost all posted in the afternoon hours right after the 98–1 roll call. Posts single out Tuberville by name and tie the vote to his run for Alabama governor. This is a read, not a poll.",
+      "summary": "Morning update (Dec 18, 7:15 AM ET): 27,572 posts in the 24 hours to 7 AM ET Friday — more than double last evening's 12,204 as overnight outrage and Alabama governor's race attacks piled onto Sen. Tommy Tuberville's lone 'no' vote in the Senate's 98–1 override of Trump's Epstein veto. Because the query had near-zero volume before Thursday (prior daily average 0.5), acceleration remains pinned at the 3× cap.",
+      "talkingPoints": [
+        "Ninety-eight senators voted to release the Epstein files; Tommy Tuberville was the only one who voted no.",
+        "Even Trump's closest Senate allies abandoned the veto, leaving Tuberville as the lone shield.",
+        "This is the guy running to be Governor of Alabama — voters will see that 98–1 vote in every ad.",
+        "Standing alone on an Epstein transparency override is pure fealty to Trump over survivors."
+      ],
+      "amplifiers": "Political journalists breaking the roll call (@yashar, @burgessev), progressive and Democratic accounts, Alabama political watchers, and anti-Trump accounts turning '98–1 (Tuberville)' into a viral one-liner.",
+      "whyItWorks": "A 98–1 vote creates a single, unmistakable villain. Unlike a party-line vote where blame diffuses across 50 senators, being the lone holdout on an Epstein bill guarantees instant name-recognition backlash and a ready-made attack line for his governor's race.",
+      "audience": "Democrats, Alabama voters and political observers, and general-audience X users reacting to the Epstein override roll call.",
+      "counter": "Keep it factual: Tuberville cast the lone 'no' vote in the 98–1 Senate override. Avoid inventing personal motives or linking him to Epstein; the bare fact of a 98–1 vote speaks for itself.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 13*",
+          "value": 0
+        },
+        {
+          "label": "Dec 14",
+          "value": 0
+        },
+        {
+          "label": "Dec 15",
+          "value": 0
+        },
+        {
+          "label": "Dec 16",
+          "value": 0
+        },
+        {
+          "label": "Dec 17",
+          "value": 24069
+        },
+        {
+          "label": "Dec 18",
+          "value": 9884
+        },
+        {
+          "label": "Dec 19",
+          "value": 1545
+        },
+        {
+          "label": "Dec 20*",
+          "value": 53
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tuberville only senator to vote no on overriding Trump's Epstein files veto",
+          "site": "Alabama Daily News",
+          "date": "Dec 17, 2026",
+          "href": "https://aldailynews.com/tuberville-is-lone-u-s-senator-to-vote-to-sustain-trumps-veto-on-releasing-more-of-the-epstein-files/"
+        },
+        {
+          "title": "Epstein Files Bill Will Become Law As Senate Overrides Trump's Veto In 98-1 Vote",
+          "site": "Forbes",
+          "date": "Dec 17, 2026",
+          "href": "https://www.forbes.com/sites/alisondurkee/2026/12/17/house-rebukes-trumps-veto-of-epstein-bill-now-goes-to-senate/"
+        },
+        {
+          "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
+          "site": "Reuters",
+          "date": "Dec 17, 2026",
+          "href": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
+        },
+        {
+          "title": "GOP-Led Senate Joins House to Override Trump's Veto of Epstein Files Bill",
+          "site": "The Wall Street Journal",
+          "date": "Dec 17, 2026",
+          "href": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1"
+        },
+        {
+          "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+          "site": "ABC News",
+          "date": "Dec 17, 2026",
+          "href": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        }
+      ],
+      "hourly": [
+        {
+          "label": "7 AM",
+          "value": 108
+        },
+        {
+          "label": "8 AM",
+          "value": 126
+        },
+        {
+          "label": "9 AM",
+          "value": 122
+        },
+        {
+          "label": "10 AM",
+          "value": 85
+        },
+        {
+          "label": "11 AM",
+          "value": 86
+        },
+        {
+          "label": "12 PM",
+          "value": 89
+        },
+        {
+          "label": "1 PM",
+          "value": 94
+        },
+        {
+          "label": "2 PM",
+          "value": 66
+        },
+        {
+          "label": "3 PM",
+          "value": 49
+        },
+        {
+          "label": "4 PM",
+          "value": 25
+        },
+        {
+          "label": "5 PM",
+          "value": 49
+        },
+        {
+          "label": "6 PM",
+          "value": 37
+        },
+        {
+          "label": "7 PM",
+          "value": 31
+        },
+        {
+          "label": "8 PM",
+          "value": 23
+        },
+        {
+          "label": "9 PM",
+          "value": 20
+        },
+        {
+          "label": "10 PM",
+          "value": 17
+        },
+        {
+          "label": "11 PM",
+          "value": 21
+        },
+        {
+          "label": "12 AM",
+          "value": 18
+        },
+        {
+          "label": "1 AM",
+          "value": 10
+        },
+        {
+          "label": "2 AM",
+          "value": 8
+        },
+        {
+          "label": "3 AM",
+          "value": 3
+        },
+        {
+          "label": "4 AM",
+          "value": 5
+        },
+        {
+          "label": "5 AM",
+          "value": 8
+        },
+        {
+          "label": "6 AM",
+          "value": 1
+        }
+      ],
+      "hourlyNote": "Hourly query matches (ET) from 7 AM Dec 19 through 6 AM Dec 20, 2026."
+    }
+  ]
+}
