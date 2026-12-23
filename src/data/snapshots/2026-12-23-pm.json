@@ -1,0 +1,4886 @@
+{
+  "id": "2026-12-23-pm",
+  "updatedAt": "2026-12-23T17:15:00-05:00",
+  "updatedLabel": "Dec 23, 2026 · 5:15 PM ET (Evening)",
+  "timezone": "America/New_York",
+  "title": "Tucker vs. Hegseth Surges +500% as Fort Bliss, Farm Bill & Raskin Letters Hit U.S. X",
+  "summary": "Right-wing civil war dominated Wednesday afternoon on X: Tucker Carlson's clash with Pete Hegseth over alleged Mar-a-Lago Iran strike plans surged +500% since 7 AM ET (1,767 → 10,610 posts, 28.01x acceleration) to take #1 at 95 momentum with 'Tucker' #11 on U.S. trends, while Hegseth's Fort Bliss Christmas troop visit debuted at #2 (91 momentum, 'Fort Bliss' #35). Five new evening narratives broke into the tracker — Fort Bliss, Rand Paul's $2.05T Festivus waste report (#44 trend), Jamie Raskin's evidence-preservation letters to 6 Trump allies (37.68x surge), Trump signing the $1.4T 2026 Farm Bill & SNAP fraud order (#37 trend), and a debunked fake Kyiv Independent interview claiming Zelensky stole $30B — while Pablo Torre's Miriam Adelson backlash jumped +441% and Trump Accounts cooled 36%.",
+  "trends": {
+    "pulledAtLabel": "5:11 PM ET · Dec 23, 2026",
+    "names": [
+      "Chick-fil-A",
+      "Joe Russo",
+      "Venmo",
+      "#PENNSYLVANIATWT",
+      "#PMSLive",
+      "#santaladon",
+      "Happy Holidays",
+      "Cooper Rush",
+      "Cybercab",
+      "PG-13",
+      "Tucker",
+      "Christmas Eve Eve",
+      "Lunch Winfield",
+      "Clint",
+      "Georgetown",
+      "Herb Simon",
+      "Saquon Barkley",
+      "NAACP",
+      "Bobcat",
+      "$GPRO"
+    ],
+    "detail": "Live U.S. X trends (WOEID 23424977) pulled at 5:11 PM ET Wednesday, Dec 23, 2026. Political & policy topics on the live 50-item U.S. list: #11 Tucker (46,968), #18 NAACP (4,532), #31 Starshield (4,227), #33 Mazie, #35 Fort Bliss (10,826), #37 2026 Farm Bill, #44 Festivus (11,754), #49 Milei (334,574), and #50 U.S. and China."
+  },
+  "countsPulledLabel": "5:12 PM ET · Dec 23, 2026",
+  "hottestQueryDetail": "Eisenkot Mar-a-Lago Iran/Gaza query (29,693 posts in 24h)",
+  "factCheckOutletsDetail": "FactCheck.org, Lead Stories, Snopes, PolitiFact, The Kyiv Independent",
+  "oppositionNote": {
+    "lead": "What 'opposition' means here",
+    "body": "Right = narratives the Right is pushing against Democrats (Raskin's preservation letters, Jeffries's 2013 emails, Slotkin's SCOTUS term limits), GOP establishment/hawks (Tucker Carlson vs. Pete Hegseth, John Thune, Rand Paul's Festivus report, Boozman on China farmland), and cultural/pro-Israel flashpoints (Pablo Torre). Far Left = attacks from the left on Trump, Mar-a-Lago foreign-policy escalation (Eisenkot/Iran, Cuba invasion alarm, NDAA failure), charity ethics (Eric Trump/Mar-a-Lago), and Epstein accountability (MTG, Dershowitz). New since 7 AM ET: Hegseth at Fort Bliss, Rand Paul's $2.05T Festivus Report, Raskin's 6 evidence-preservation letters, Trump signing the 2026 Farm Bill & SNAP fraud EO, and the spoofed kyivindependent.eu Zelensky $30B hoax. Broad queries capture cross-partisan debate, so volume is not agreement with either frame."
+  },
+  "methodology": [
+    "Every count in this evening snapshot was pulled from X's recent-search counts endpoint at hourly granularity for the 168-hour window ending 5:12 PM ET Wednesday, Dec 23, 2026, paired with the live U.S. X trends list pulled at 5:11 PM ET.",
+    "Score = 50% volume index + 30% acceleration index + 20% coverage index. Volume index is 100 × log10(1 + last-24h posts) / log10(1 + the highest last-24h count in this set); the highest this evening is the Eisenkot Mar-a-Lago query at 29,693, so volume indices are scaled to that ceiling. Acceleration index is 100 × min(last-24h / prior daily average, 3) / 3. Prior daily average is (seven-day total − last 24h) / 6. Coverage index is 70 × min(outlets, 7) / 7, plus 30 if the topic sits on the live U.S. X trends list.",
+    "Fifteen active narratives carry over from this morning's 2026-12-23 snapshot so 10-hour momentum shifts compare apples-to-apples, joined by five breaking or surging afternoon/evening narratives."
+  ],
+  "formula": {
+    "volumeWeight": 0.5,
+    "accelWeight": 0.3,
+    "coverageWeight": 0.2,
+    "volumeCeilingPosts": 29693,
+    "accelCap": 3,
+    "coverageOutletCap": 7,
+    "coverageOutletPoints": 70,
+    "trendBonus": 30,
+    "last24hWindow": "5:12 PM ET Dec 22, 2026 through 5:12 PM ET Dec 23, 2026 (exactly 24 hours)",
+    "sevenDayWindow": "a 168-hour window from 5:12 PM ET Dec 16, 2026 through 5:12 PM ET Dec 23, 2026"
+  },
+  "chartCaption": "Composite momentum (0–100) across 20 active narratives as of 5:15 PM ET Wednesday, Dec 23, 2026 — 15 carried over from this morning plus 5 breaking afternoon/evening stories.",
+  "volumeChartCaption": "Rolling 24-hour X post volume (5:12 PM ET Dec 22 – 5:12 PM ET Dec 23, 2026) from X's recent-search counts endpoint.",
+  "dailyChartCaption": "Seven-day daily X post totals (Dec 16* – Dec 23*, 2026 ET; asterisks mark partial boundary days).",
+  "noFactCheckNote": "No independent fact-check rating published on this narrative's core claims as of 5:15 PM ET Dec 23, 2026.",
+  "feedCaption": "Click any narrative to inspect its evening momentum delta, talking points, amplifiers, why it works, audience, TDDR counter-angle, hourly curve, and verified sources.",
+  "disinfo": {
+    "caption": "Spreading political disinformation and active fact-checks flagged across X News, FactCheck.org, Lead Stories, Snopes, and The Kyiv Independent as of 5:15 PM ET Dec 23, 2026 — led by a spoofed kyivindependent.eu hoax falsely claiming Zelensky stole $30B in Western aid.",
+    "caveatLead": "Verification note",
+    "caveatBody": "Impostor news domains (like kyivindependent.eu), altered clips of politicians, and exaggerated SNAP and defense-spending claims continue circulating alongside real breaking news. Only verified debunks and primary reporting are linked below.",
+    "links": [
+      {
+        "title": "Fake website impersonating Kyiv Independent publishes fabricated interview accusing Zelensky of corruption",
+        "site": "The Kyiv Independent",
+        "date": "Dec 23, 2026",
+        "href": "https://kyivindependent.com/fake-website-impersonating-kyiv-independent-publishes-fabricated-interview-accusing-zelensky-of-corruption/"
+      },
+      {
+        "title": "Fact Check: FAKE Fedorov Interview About Zelensky's Net Worth NOT Published by BBC, Kyiv Independent -- Fake Video, Impostor Site",
+        "site": "Lead Stories",
+        "date": "Dec 23, 2026",
+        "href": "https://leadstories.com/hoax-alert/2026/12/fact-check-fedorov-zelensky-net-worth-30-billion.html"
+      },
+      {
+        "title": "Fake Interview Falsely Claims Zelensky Stole $30 Billion in Aid",
+        "site": "X News",
+        "date": "Dec 23, 2026",
+        "href": "https://x.com/i/trending/2135794001546752419"
+      },
+      {
+        "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were 'On the Verge of Losing' SNAP",
+        "site": "FactCheck.org",
+        "date": "Dec 2026",
+        "href": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/"
+      },
+      {
+        "title": "Trump Twists Shared Cost of American Military in South Korea",
+        "site": "FactCheck.org",
+        "date": "Dec 2026",
+        "href": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/"
+      },
+      {
+        "title": "Lutnick's 'Wildly False' Climate Change Video",
+        "site": "FactCheck.org",
+        "date": "Dec 2026",
+        "href": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/"
+      },
+      {
+        "title": "Did Vance say America 'destroyed communism' in 1945?",
+        "site": "Snopes",
+        "date": "Dec 2026",
+        "href": "https://www.snopes.com/fact-check/vance-quote-communism-1945/"
+      },
+      {
+        "title": "Image of MAGA Supporters Boarding Plane Sparks Exit Threats Debate",
+        "site": "X News",
+        "date": "Dec 23, 2026",
+        "href": "https://x.com/i/trending/2135620204071940603"
+      }
+    ]
+  },
+  "sourceListIntro": "All primary news articles, official releases, X News roundups, and fact-checks cited in the Dec 23, 2026 evening snapshot.",
+  "sourceList": [
+    {
+      "title": "Tucker Carlson Warns of Iran Energy Crisis, Questions Hegseth's Adelson Ties",
+      "site": "Benzinga",
+      "date": "Dec 23, 2026",
+      "href": "https://www.benzinga.com/news/politics/26/12/64397536/tucker-carlson-accuses-pete-hegseth-of-pushing-for-strikes-on-irans-civilian-energy-sites-warns-retaliation-could-worsen-conflict-in-gulf"
+    },
+    {
+      "title": "Tucker Carlson Says Hegseth Urged Strikes on Iran's Civilian Energy Sites; Defense Chief Calls Post a 'Shameless Smear'",
+      "site": "IBTimes UK",
+      "date": "Dec 23, 2026",
+      "href": "https://www.ibtimes.co.uk/carlson-hegseth-iran-energy-strikes-allegation-1840537"
+    },
+    {
+      "title": "Tucker Carlson Claims Hegseth Pushed 'Radical Escalation' on Iran, Cites 'Great Depression' Warning",
+      "site": "IBTimes UK",
+      "date": "Dec 23, 2026",
+      "href": "https://www.ibtimes.co.uk/tucker-carlson-claims-hegseth-pushed-radical-escalation-iran-cites-great-depression-warning-1840538"
+    },
+    {
+      "title": "Hegseth urged strikes on Iran energy sites before Jan. 3, Tucker Carlson claims",
+      "site": "Turkiye Today",
+      "date": "Dec 23, 2026",
+      "href": "https://www.turkiyetoday.com/world/hegseth-urged-strikes-on-iran-energy-sites-before-jan-3-tucker-carlson-claims-3235112"
+    },
+    {
+      "title": "Tucker Carlson and Pete Hegseth Trade Barbs Into the Night Over Alleged Iran War Push: 'Fake Garbage'",
+      "site": "Mediaite",
+      "date": "Dec 23, 2026",
+      "href": "https://www.mediaite.com/media/news/tucker-carlson-and-pete-hegseth-trade-barbs-into-the-night-over-alleged-iran-war-push-fake-garbage/"
+    },
+    {
+      "title": "Tucker Carlson Says Pete Hegseth Wants To Strike Iran's Civilian Energy Sites",
+      "site": "The Daily Caller",
+      "date": "Dec 23, 2026",
+      "href": "https://dailycaller.com/2026/12/23/tucker-carlson-pete-hegseth-strike-iran-energy-sites/"
+    },
+    {
+      "title": "Tucker Carlson Takes on Hegseth, Accuses Him Of Pushing For 'Radical Escalation' In Iran. He Denies It.",
+      "site": "IBTimes",
+      "date": "Dec 23, 2026",
+      "href": "https://www.ibtimes.com/carlson-accuses-hegseth-iran-escalation-plan-3811231"
+    },
+    {
+      "title": "Watch live: Pete Hegseth honors troops in Texas with Christmas meal",
+      "site": "The Hill",
+      "date": "Dec 23, 2026",
+      "href": "https://thehill.com/policy/defense/6299622-watch-live-pete-hegseth-us-troops-christmas-meal-fort-bliss-texas/"
+    },
+    {
+      "title": "Defense Secretary Hegseth to visit Fort Bliss, serve troops holiday meals",
+      "site": "KTSM 9 News",
+      "date": "Dec 23, 2026",
+      "href": "https://www.ktsm.com/military-2/defense-secretary-hegseth-to-visit-fort-bliss-serve-troops-holiday-meals/"
+    },
+    {
+      "title": "Secretary of War Hegseth to visit Fort Bliss, serve Christmas meals",
+      "site": "El Paso Times",
+      "date": "Dec 22, 2026",
+      "href": "https://www.elpasotimes.com/story/news/military/ft-bliss/2026/12/22/secretary-of-war-pete-hegseth-to-visit-fort-bliss-serve-meals-to-soldiers/93353091007/"
+    },
+    {
+      "title": "Defense Secretary Hegseth Serves Christmas Meals to Border Troops at Fort Bliss",
+      "site": "X News",
+      "date": "Dec 23, 2026",
+      "href": "https://x.com/i/trending/2135804929298034864"
+    },
+    {
+      "title": "Trump praises Eisenkot after talks on Syria withdrawal, Saudi normalization, Iran",
+      "site": "JTA / The Forward",
+      "date": "Dec 22, 2026",
+      "href": "https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago/"
+    },
+    {
+      "title": "Trump meets with Israeli Prime Minister Gadi Eisenkot: Live updates, reactions, more",
+      "site": "New York Post",
+      "date": "Dec 22, 2026",
+      "href": "https://nypost.com/2026/12/22/us-news/trump-meets-with-israeli-prime-minister-gadi-eisenkot-live-updates-reactions-more/"
+    },
+    {
+      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "site": "Reuters",
+      "date": "Dec 22, 2026",
+      "href": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+    },
+    {
+      "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents",
+      "site": "NPR",
+      "date": "Dec 22, 2026",
+      "href": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents"
+    },
+    {
+      "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+      "site": "Fox News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
+    },
+    {
+      "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in 'whirlwind' visit",
+      "site": "The Times of Israel",
+      "date": "Dec 22, 2026",
+      "href": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+    },
+    {
+      "title": "Netanyahu accuses Eisenkot and Liberman of nixing Iran strike",
+      "site": "JTA",
+      "date": "Dec 21, 2026",
+      "href": "https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike"
+    },
+    {
+      "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+      "site": "Euronews",
+      "date": "Dec 22, 2026",
+      "href": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+    },
+    {
+      "title": "Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says",
+      "site": "CBS News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+    },
+    {
+      "title": "Eisenkot Meets Trump Amid Netanyahu's Strike Accusations",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135157956949782876"
+    },
+    {
+      "title": "Eisenkot Gifts Trump Sculpture from Son's Gaza Death Site",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135479971875586088"
+    },
+    {
+      "title": "Jeffrey Epstein was invited to Dem fundraising dinner and to 'get to know' Hakeem Jeffries by firm working with 'Brooklyn's Barack'",
+      "site": "New York Post",
+      "date": "Nov 18, 2025 (resurfaced Dec 23, 2026)",
+      "href": "https://nypost.com/2025/11/18/us-news/jeffrey-epstein-was-invited-to-dem-fundraising-dinner-and-to-get-to-know-hakeem-jeffries-by-firm-working-with-brooklyns-barack/"
+    },
+    {
+      "title": "What is the full content of the email Republicans posted claiming Jeffries' campaign solicited Epstein?",
+      "site": "Factually",
+      "date": "Dec 2026",
+      "href": "https://factually.co/fact-checks/politics/full-email-republicans-posted-claim-jeffries-campaign-solicited-epstein-06b411"
+    },
+    {
+      "title": "Did Hakeem Jeffries invite Jeffrey Epstein to dinner in 2013 to seek donation? What email trail reveals",
+      "site": "Hindustan Times",
+      "date": "Nov 2025 (resurfaced Dec 2026)",
+      "href": "https://www.hindustantimes.com/world-news/us-news/did-hakeem-jefferies-invite-jeffrey-epstein-to-dinner-in-2013-to-seek-donation-what-email-trail-reveals-101763517990421.html"
+    },
+    {
+      "title": "Leading fundraising group for Democrats solicited Epstein years after he pleaded guilty in Florida",
+      "site": "Just the News",
+      "date": "Nov 2025",
+      "href": "https://justthenews.com/accountability/political-ethics/leading-dems-fundraisers-solicited-jeffrey-epstein-years-after-he"
+    },
+    {
+      "title": "Pablo Torre faces antisemitism accusations for discussion on Jewish sports team owners",
+      "site": "OutKick / Fox News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.foxnews.com/outkick-sports/pablo-torre-faces-antisemitism-accusations-discussion-jewish-sports-team-owners"
+    },
+    {
+      "title": "Sports host Pablo Torre draws backlash over antisemitic attack on Miriam Adelson",
+      "site": "Israel National News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.israelnationalnews.com/news/439342"
+    },
+    {
+      "title": "Politics in U.S. sports: Fines, career threats, and pro-Israel team owners",
+      "site": "The Jerusalem Post",
+      "date": "Dec 22, 2026",
+      "href": "https://www.jpost.com/sports/article-919099"
+    },
+    {
+      "title": "Pablo Torre On Sports, Israel, and Going to College with Vivek Ramaswamy and Mark Zuckerberg",
+      "site": "Zeteo",
+      "date": "Dec 21, 2026",
+      "href": "https://zeteo.com/p/pablo-torre"
+    },
+    {
+      "title": "Sen. Slotkin Proposes Supreme Court Term and Age Limits",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135110727824515197"
+    },
+    {
+      "title": "Alito, 76, and Thomas, 78, are past the bill's age-75 cap",
+      "site": "Nacionale",
+      "date": "Dec 22, 2026",
+      "href": "https://www.nacionale.com/en/articles/would-slotkin-supreme-court-bill-force-alito-thomas-out-term-limits-age-75"
+    },
+    {
+      "title": "Slotkin proposes reforming Supreme Court, introducing term limits",
+      "site": "WILX",
+      "date": "Dec 22, 2026",
+      "href": "https://www.wilx.com/video/2026/12/22/slotkin-proposes-reforming-supreme-court-introducing-term-limits/"
+    },
+    {
+      "title": "Democrat pitches bill to remove conservative Supreme Court justices Samuel Alito, John Roberts, and Clarence Thomas",
+      "site": "New York Post",
+      "date": "Dec 22, 2026",
+      "href": "https://nypost.com/2026/12/22/us-news/senate-democrat-pitches-supreme-court-legislation-that-would-remove-three-conservative-justices/"
+    },
+    {
+      "title": "Senator Rand Paul Releases 2026 'Festivus' Report on Government Waste",
+      "site": "U.S. Senate (paul.senate.gov)",
+      "date": "Dec 23, 2026",
+      "href": "https://www.paul.senate.gov/senator-rand-paul-releases-2026-festivus-report-on-government-waste/"
+    },
+    {
+      "title": "Rand Paul rips GOP for spending over $230K to study wine moms, $2.2M on beagle gastric bypass pills in his $2T Festivus report",
+      "site": "New York Post",
+      "date": "Dec 23, 2026",
+      "href": "https://nypost.com/2026/12/23/us-news/rand-paul-rips-republicans-for-spending-like-joe-biden-was-president-in-2t-festivus-report/"
+    },
+    {
+      "title": "Rand Paul highlights $2 trillion in federal 'waste' in annual Festivus report",
+      "site": "Just The News",
+      "date": "Dec 23, 2026",
+      "href": "https://justthenews.com/government/congress/rand-paul-highlights-2-trillion-federal-waste-annual-festivus-report"
+    },
+    {
+      "title": "Trump Hails SpaceX Shares Landing in Kids' Accounts",
+      "site": "Benzinga",
+      "date": "Dec 22, 2026",
+      "href": "https://www.benzinga.com/markets/tech/26/12/64364195/spacex-shares-trump-accounts-kids-trump-tremendous-advantage-worst-enemies"
+    },
+    {
+      "title": "Most parents have not claimed Trump accounts for their children",
+      "site": "The Washington Post",
+      "date": "Dec 21, 2026",
+      "href": "https://www.washingtonpost.com/politics/2026/12/21/most-parents-have-not-claimed-trump-accounts-their-children/"
+    },
+    {
+      "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+      "site": "NPR",
+      "date": "Dec 22, 2026",
+      "href": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+    },
+    {
+      "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+      "site": "Reuters",
+      "date": "Dec 21, 2026",
+      "href": "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/"
+    },
+    {
+      "title": "Trump Announces New Trump Account Donations From Uber, Fannie Mae And Freddie Mac",
+      "site": "Forbes",
+      "date": "Dec 21, 2026",
+      "href": "https://www.forbes.com/sites/saradorn/2026/12/21/trump-announces-new-trump-account-donations-from-uber-frannie-mae-and-freddie-mac/"
+    },
+    {
+      "title": "Trump boosts child investment accounts as parental sign-ups lag",
+      "site": "NBC News",
+      "date": "Dec 21, 2026",
+      "href": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796"
+    },
+    {
+      "title": "Are Trump Accounts real? Yes. Here is who could have a SpaceX share",
+      "site": "USA Today",
+      "date": "Dec 21, 2026",
+      "href": "https://www.usatoday.com/story/news/politics/2026/12/21/trump-accounts-announcement-eligibility-spacex-share/93329901007/"
+    },
+    {
+      "title": "SpaceX shares hit Trump Accounts today",
+      "site": "Axios",
+      "date": "Dec 21, 2026",
+      "href": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts"
+    },
+    {
+      "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children's Accounts TODAY!",
+      "site": "The White House",
+      "date": "Dec 21, 2026",
+      "href": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/?query-11-page=133"
+    },
+    {
+      "title": "Millions of Kids Receive SpaceX Stock in Trump Accounts",
+      "site": "X News",
+      "date": "Dec 21, 2026",
+      "href": "https://x.com/i/trending/2135037836680425828"
+    },
+    {
+      "title": "Ted Cruz Praises Trump at Trump Accounts Event for Kids' Future",
+      "site": "X News",
+      "date": "Dec 21, 2026",
+      "href": "https://x.com/i/trending/2135121400167833741"
+    },
+    {
+      "title": "The fine print on Musk's Trump Accounts gift",
+      "site": "POLITICO",
+      "date": "Dec 22, 2026",
+      "href": "https://www.politico.com/newsletters/morning-money/2026/12/22/the-fine-print-on-musks-trump-accounts-gift-01223745"
+    },
+    {
+      "title": "Trump Hosts Roundtable on Booming Trump Accounts Program",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135110719440040419"
+    },
+    {
+      "title": "Trump Appears to Doze Off at Mar-a-Lago Trump Accounts Event",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135142669793763653"
+    },
+    {
+      "title": "Ted Cruz Praises Trump's Impact on Kids, Draws Online Mockery",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135479967689650287"
+    },
+    {
+      "title": "Greenland wants prosperity payoff from US and Danish military buildup",
+      "site": "Reuters",
+      "date": "Dec 22, 2026",
+      "href": "https://www.reuters.com/world/europe/greenland-wants-prosperity-payoff-us-danish-military-buildup-2026-12-22/"
+    },
+    {
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "site": "BBC News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.bbc.com/news/articles/c6reed4zxn88o"
+    },
+    {
+      "title": "US, Denmark and Greenland agree Arctic security deal",
+      "site": "Denmark News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.denmarknews.dk/en/us-denmark-and-greenland-agree-arctic-security-deal/688/"
+    },
+    {
+      "title": "Greenland prime minister feared U.S. capture",
+      "site": "Spectrum News",
+      "date": "Dec 22, 2026",
+      "href": "https://spectrumlocalnews.com/us/snplus/international/2026/12/22/greenland-prime-minister-feared-u-s--capture"
+    },
+    {
+      "title": "Trump Hits Back at New York Times on Foreign Policy Wins",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135438729506332893"
+    },
+    {
+      "title": "Raskin zones in on lobbyists and lawyers close to Trump's inner circle",
+      "site": "POLITICO",
+      "date": "Dec 23, 2026",
+      "href": "https://www.politico.com/news/2026/12/23/jamie-raskin-trump-circle-investigation-01225642"
+    },
+    {
+      "title": "Rep. Raskin tells MAGA insiders to preserve evidence as Democrats prepare to launch corruption probes",
+      "site": "CBS News",
+      "date": "Dec 23, 2026",
+      "href": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/"
+    },
+    {
+      "title": "Raskin sends 6 letters to Trump friends saying to preserve evidence",
+      "site": "Breitbart",
+      "date": "Dec 23, 2026",
+      "href": "https://www.breitbart.com/news/raskin-sends-6-letters-to-trump-friends-saying-to-preserve-evidence/"
+    },
+    {
+      "title": "Raskin demands Trump allies preserve records amid looming corruption probe",
+      "site": "The Independent",
+      "date": "Dec 23, 2026",
+      "href": "https://www.independent.co.uk/bulletin/news/trump-raskin-lawyers-lobbyists-records-b3107867.html"
+    },
+    {
+      "title": "Trump Claims Democrats Gave Iran a 'Hope Certificate' After 56-42 Senate Vote on $1.15 Trillion Defence Bill",
+      "site": "IBTimes UK",
+      "date": "Dec 22, 2026",
+      "href": "https://www.ibtimes.co.uk/trump-democrats-iran-defence-bill-senate-setback-1840241"
+    },
+    {
+      "title": "Congress fails to pass annual Pentagon policy bill, ending 65-year streak",
+      "site": "Stars and Stripes",
+      "date": "Dec 21, 2026",
+      "href": "https://www.stripes.com/theaters/us/2026-12-21/defense-policy-bill-not-yet-adopted-23825154.html"
+    },
+    {
+      "title": "Senate kills Pentagon bill as Dems rebuff last-minute push",
+      "site": "Politico",
+      "date": "Dec 20, 2026",
+      "href": "https://www.politico.com/news/2026/12/20/senate-dems-block-last-minute-push-to-pass-pentagon-bill-01222117"
+    },
+    {
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "site": "Al Jazeera",
+      "date": "Dec 20, 2026",
+      "href": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak"
+    },
+    {
+      "title": "US Senate blocks defense policy bill; approves FISA renewal",
+      "site": "Reuters",
+      "date": "Dec 20, 2026",
+      "href": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/"
+    },
+    {
+      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+      "site": "Reuters",
+      "date": "Dec 19, 2026",
+      "href": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/"
+    },
+    {
+      "title": "Senate wraps up votes for the year, leaving defense bill behind",
+      "site": "Politico",
+      "date": "Dec 20, 2026",
+      "href": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122"
+    },
+    {
+      "title": "Senate sinks $1.15 trillion defense bill",
+      "site": "The Hill",
+      "date": "Dec 20, 2026",
+      "href": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+    },
+    {
+      "title": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump",
+      "site": "Fox News",
+      "date": "Dec 20, 2026",
+      "href": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump"
+    },
+    {
+      "title": "Trump says defense bill setback will cost lives as Iran war continues",
+      "site": "CNBC",
+      "date": "Dec 22, 2026",
+      "href": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+    },
+    {
+      "title": "Congress Fails to Pass Defense Bill for First Time in 65 Years, Republicans Push for Post-Christmas Return",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135479971871375530"
+    },
+    {
+      "title": "U.S. Issues Global Alert for Iran-Backed Attacks After Kuwait Strikes",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135438733801324688"
+    },
+    {
+      "title": "Cuba fires back at Trump's toppling threats with 'hell on Earth' warning",
+      "site": "South China Morning Post",
+      "date": "Dec 20, 2026",
+      "href": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning"
+    },
+    {
+      "title": "Cuba 'ready for dialogue', ambassador to UN says",
+      "site": "Al Jazeera",
+      "date": "Dec 20, 2026",
+      "href": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+    },
+    {
+      "title": "X News: Pentagon Reviews Military Options Targeting Cuba Amid Rising Tensions",
+      "site": "X",
+      "date": "Dec 19, 2026",
+      "href": "https://x.com/i/trending/2134345994330677327"
+    },
+    {
+      "title": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials",
+      "site": "ABC News",
+      "date": "Dec 18, 2026",
+      "href": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930"
+    },
+    {
+      "title": "As US rhetoric against Cuba rises, could an invasion be coming?",
+      "site": "PolitiFact",
+      "date": "Dec 18, 2026",
+      "href": "https://politifact.com/article/2026/dec/18/cuba-trump-us-invasion-military-intervention/"
+    },
+    {
+      "title": "Trump could authorize military action against Cuba this month",
+      "site": "Miami Herald",
+      "date": "Dec 18, 2026",
+      "href": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318523440.html"
+    },
+    {
+      "title": "US Military Plans to Remove Cuba's Leadership Draw Scrutiny as Threats of New War Escalate",
+      "site": "Military.com",
+      "date": "Dec 18, 2026",
+      "href": "https://www.military.com/us-military-plans-to-remove-cuba-leadership-draw-scrutiny-threats-new-war-escalate"
+    },
+    {
+      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+      "site": "The Washington Post",
+      "date": "Dec 21, 2026",
+      "href": "https://www.washingtonpost.com/politics/2026/12/21/alaska-senate-peltola-sullivan-lawsuit-certification/1e400c8e-fda7-11f1-80de-af242cb53285_story.html"
+    },
+    {
+      "title": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
+      "site": "PBS News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race"
+    },
+    {
+      "title": "Court refuses to vacate ruling against DOJ in Alaska election case",
+      "site": "UPI",
+      "date": "Dec 22, 2026",
+      "href": "https://www.upi.com/Top_News/US/2026/12/22/appeals-court-Trump-ruling-Alaska-lawsuit/5331797928930/"
+    },
+    {
+      "title": "Trump DOJ fails to erase its defeat in Alaska election interference case",
+      "site": "Democracy Docket",
+      "date": "Dec 22, 2026",
+      "href": "https://www.democracydocket.com/news-alerts/trump-doj-fails-to-erase-its-defeat-in-alaska-election-interference-case/"
+    },
+    {
+      "title": "Mar-a-Lago Charged Eric Trump's Kids-Cancer Charity $232,000 Last Year",
+      "site": "Forbes",
+      "date": "Dec 21, 2026",
+      "href": "https://www.forbes.com/sites/danalexander/2026/12/21/trumps-club-charged-his-sons-kids-cancer-charity-232000-last-year/"
+    },
+    {
+      "title": "Trump's Eye-Popping Bill to Kids' Cancer Charity Exposed",
+      "site": "The Daily Beast",
+      "date": "Dec 21, 2026",
+      "href": "https://www.thedailybeast.com/trumps-eye-popping-bill-to-kids-cancer-charity-exposed"
+    },
+    {
+      "title": "Curious Mar-a-Lago payments from Eric Trump's kids-cancer charity flagged in new report",
+      "site": "Raw Story",
+      "date": "Dec 21, 2026",
+      "href": "https://www.rawstory.com/eric-trump-cancer-charity/"
+    },
+    {
+      "title": "Mar-a-Lago Charged Eric Trump's Charity $232,000 for 2025 Events",
+      "site": "X News",
+      "date": "Dec 21, 2026",
+      "href": "https://x.com/i/trending/2135016440180957465"
+    },
+    {
+      "title": "Eric Trump Charity Paid Mar-a-Lago $232,000 Amid Nazi-Era Family Revelations",
+      "site": "X News",
+      "date": "Dec 21, 2026",
+      "href": "https://x.com/i/trending/2135012069980373395"
+    },
+    {
+      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+      "site": "Reuters",
+      "date": "Dec 19, 2026",
+      "href": "https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/"
+    },
+    {
+      "title": "Thomas Massie refuses to apologise to Melania Trump over Epstein files claim",
+      "site": "PinkNews",
+      "date": "Dec 20, 2026",
+      "href": "https://www.thepinknews.com/2026/12/20/massie-melania-epstein-files-2026/"
+    },
+    {
+      "title": "Melania Trump demands apology from Massie over Epstein allegations",
+      "site": "UPI",
+      "date": "Dec 19, 2026",
+      "href": "https://www.upi.com/Top_News/US/2026/12/19/melania-trump-apology-thomas-massie-jeffrey-epstein/8891797728555/"
+    },
+    {
+      "title": "Massie doesn't apologize for Melania Trump, Epstein files comments",
+      "site": "Cincinnati Enquirer",
+      "date": "Dec 20, 2026",
+      "href": "https://www.cincinnati.com/story/news/politics/2026/12/20/thomas-massie-melania-trump-epstein-files-meet-press/93321185007/"
+    },
+    {
+      "title": "Massie teases 2028 run, continues Melania Trump criticism",
+      "site": "USA Today",
+      "date": "Dec 20, 2026",
+      "href": "https://www.usatoday.com/story/news/politics/2026/12/20/thomas-massie-melania-trump-epstein-files-meet-press/93319855007/"
+    },
+    {
+      "title": "Trump signs farm bill into law",
+      "site": "UPI",
+      "date": "Dec 23, 2026",
+      "href": "https://www.upi.com/Top_News/US/2026/12/23/Trump-signs-farm-bill-into-law/3661798061690/"
+    },
+    {
+      "title": "Trump Signs Farm Bill: USDA on E15, Loans and SNAP Order",
+      "site": "American Ag Network",
+      "date": "Dec 23, 2026",
+      "href": "https://www.americanagnetwork.com/2026/12/23/trump-to-sign-farm-bill-wednesday-as-usda-touts-e15-bigger-loans-and-certainty/"
+    },
+    {
+      "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were 'On the Verge of Losing' SNAP",
+      "site": "FactCheck.org",
+      "date": "Dec 2026",
+      "href": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/"
+    },
+    {
+      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+      "site": "NPR",
+      "date": "Dec 22, 2026",
+      "href": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy"
+    },
+    {
+      "title": "Thune calls Heritage Foundation president 'ill-informed,' 'irrelevant' after criticism",
+      "site": "The Hill",
+      "date": "Dec 19, 2026",
+      "href": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/"
+    },
+    {
+      "title": "Thune calls Heritage president Kevin Roberts 'irrelevant'",
+      "site": "Washington Examiner",
+      "date": "Dec 19, 2026",
+      "href": "https://www.washingtonexaminer.com/news/senate/4840722/thune-roberts-heritage-foundation-into-ground/"
+    },
+    {
+      "title": "Top GOP Senator Shreds Heritage Foundation Prez as 'Increasingly Irrelevant'",
+      "site": "Mediaite",
+      "date": "Dec 19, 2026",
+      "href": "https://www.mediaite.com/politics/top-gop-senator-shreds-heritage-foundation-prez-as-increasingly-irrelevant/"
+    },
+    {
+      "title": "Heritage Foundation forum blames John Thune for GOP midterm losses",
+      "site": "Fox News",
+      "date": "Dec 2026",
+      "href": "https://www.foxnews.com/opinion/david-marcus-heritage-foundation-holds-midterm-postmortem-roast-john-thune"
+    },
+    {
+      "title": "Thune Calls Heritage Foundation's Kevin Roberts 'Ill-Informed' and 'Irrelevant' After 'Laziness' Attack",
+      "site": "Political.org",
+      "date": "Dec 19, 2026",
+      "href": "https://political.org/2026/12/19/thune-calls-heritage-foundations-kevin-roberts-ill-informed-and-irrelevant-after-laziness-attack/"
+    },
+    {
+      "title": "X News: Conservatives Push to Oust Senate Leader John Thune Over SAVE Act Failure",
+      "site": "X",
+      "date": "Dec 20, 2026",
+      "href": "https://x.com/i/trending/2133993269600333975"
+    },
+    {
+      "title": "Thune Faces GOP Backlash Over 119th Congress's Slim Record",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135253335464935581"
+    },
+    {
+      "title": "Fake website impersonating Kyiv Independent publishes fabricated interview accusing Zelensky of corruption",
+      "site": "The Kyiv Independent",
+      "date": "Dec 23, 2026",
+      "href": "https://kyivindependent.com/fake-website-impersonating-kyiv-independent-publishes-fabricated-interview-accusing-zelensky-of-corruption/"
+    },
+    {
+      "title": "Fact Check: FAKE Fedorov Interview About Zelensky's Net Worth NOT Published by BBC, Kyiv Independent -- Fake Video, Impostor Site",
+      "site": "Lead Stories",
+      "date": "Dec 23, 2026",
+      "href": "https://leadstories.com/hoax-alert/2026/12/fact-check-fedorov-zelensky-net-worth-30-billion.html"
+    },
+    {
+      "title": "Fake Interview Falsely Claims Zelensky Stole $30 Billion in Aid",
+      "site": "X News",
+      "date": "Dec 23, 2026",
+      "href": "https://x.com/i/trending/2135794001546752419"
+    },
+    {
+      "title": "Marjorie Taylor Greene Breaks with Trump in 60 Minutes Interview",
+      "site": "X News",
+      "date": "Dec 21, 2026",
+      "href": "https://x.com/i/trending/2135065229008703508"
+    },
+    {
+      "title": "Former Trump Loyalist Marjorie Taylor Greene Thinks He's Implicated in Epstein Files",
+      "site": "The Daily Beast",
+      "date": "Dec 18, 2026",
+      "href": "https://www.thedailybeast.com/former-trump-loyalist-marjorie-taylor-greene-thinks-hes-implicated-in-epstein-files"
+    },
+    {
+      "title": "Marjorie Taylor Greene Says Trump 'Hates' Epstein's Victims",
+      "site": "Mediaite",
+      "date": "Dec 18, 2026",
+      "href": "https://www.mediaite.com/politics/marjorie-taylor-greene-says-trump-hates-jeffrey-epsteins-sex-trafficking-victims-and-wants-nothing-to-do-with-them/"
+    },
+    {
+      "title": "Marjorie Taylor Greene calls Trump 'mob boss' after veto of Epstein transparency bill",
+      "site": "Hindustan Times",
+      "date": "Dec 18, 2026",
+      "href": "https://www.hindustantimes.com/world-news/us-news/marjorie-taylor-greene-calls-trump-mob-boss-after-veto-of-epstein-transparency-bill-he-hates-the-victims-101797688768714.html"
+    },
+    {
+      "title": "'My Friends Will Get Hurt': MTG Reveals What Trump Allegedly Told Her About the New Epstein Bill",
+      "site": "Atlanta Blackstar",
+      "date": "Dec 16, 2026",
+      "href": "https://atlantablackstar.com/2026/12/16/mtg-reveals-what-trump-allegedly-told-her-about-the-new-epstein-bill-and-it-leads-straight-to-mar-a-lago/"
+    },
+    {
+      "title": "‘I Am a Victim!’ Yells Jeffrey Epstein Lawyer Alan Dershowitz After Suggesting He’s About to Be Accused by a Second Woman",
+      "site": "Mediaite",
+      "date": "Dec 21, 2026",
+      "href": "https://www.mediaite.com/media/tv/i-am-a-victim-yells-jeffrey-epstein-lawyer-alan-dershowitz-after-suggesting-hes-about-to-be-accused-by-a-second-woman/"
+    },
+    {
+      "title": "Dershowitz to Newsmax: Epstein Accusations Unfounded",
+      "site": "Newsmax",
+      "date": "Dec 21, 2026",
+      "href": "https://www.newsmax.com/newsmax-tv/alan-dershowitz-accused-connection/2026/12/21/id/1280354"
+    },
+    {
+      "title": "Alan Dershowitz Claims He's an Epstein 'Victim' as New Allegations Loom",
+      "site": "RadarOnline",
+      "date": "Dec 21, 2026",
+      "href": "https://radaronline.com/p/alan-dershowitz-claims-hes-epstein-victim-new-allegations-sarah-ransome/"
+    },
+    {
+      "title": "Alan Dershowitz Calls Himself Epstein Scandal Victim Amid Backlash",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2134670802096152886"
+    },
+    {
+      "title": "Dershowitz Calls Israeli Boycotts Immoral, Draws Epstein Backlash",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135396787959611735"
+    },
+    {
+      "title": "Trump Twists Shared Cost of American Military in South Korea",
+      "site": "FactCheck.org",
+      "date": "Dec 2026",
+      "href": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/"
+    },
+    {
+      "title": "Lutnick's 'Wildly False' Climate Change Video",
+      "site": "FactCheck.org",
+      "date": "Dec 2026",
+      "href": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/"
+    },
+    {
+      "title": "Did Vance say America 'destroyed communism' in 1945?",
+      "site": "Snopes",
+      "date": "Dec 2026",
+      "href": "https://www.snopes.com/fact-check/vance-quote-communism-1945/"
+    },
+    {
+      "title": "Image of MAGA Supporters Boarding Plane Sparks Exit Threats Debate",
+      "site": "X News",
+      "date": "Dec 23, 2026",
+      "href": "https://x.com/i/trending/2135620204071940603"
+    }
+  ],
+  "narratives": [
+    {
+      "id": "tucker-hegseth-iran-adelson",
+      "title": "Tucker Carlson vs. Pete Hegseth explodes (+500% since morning) as 'Tucker' trends #11 on U.S. X over Mar-a-Lago Iran strike claims",
+      "side": "Right",
+      "outlets": 7,
+      "trendingUS": true,
+      "sentiment": "Fractured / populist fury",
+      "sentimentNote": "An explosive MAGA foreign-policy civil war: anti-interventionist conservatives are rallying behind Tucker Carlson's warning of a 'Great Depression'-level energy shock, while administration loyalists echo Hegseth's 'shameless smear' rebuttal.",
+      "summary": "Volume surged 500% since 7 AM ET — jumping from 1,767 to 10,610 posts in 24h (28.01x acceleration) and keeping 'Tucker' at #11 on U.S. X trends (46,968 posts) — after Pete Hegseth publicly dismissed Tucker Carlson's allegation that he pushed for U.S. strikes on Iran's civilian energy infrastructure within 10 days during Tuesday's Mar-a-Lago meeting with Israeli PM Gadi Eisenkot as 'fake garbage.' The feud has split MAGA into dueling camps between America First isolationists and Iran hawks.",
+      "talkingPoints": [
+        "Allege Hegseth used the multi-hour Mar-a-Lago meeting with Eisenkot to lobby for strikes on Iranian civilian energy infrastructure before Democrats take the House on Jan. 3.",
+        "Warn that bombing Iranian energy sites would trigger Gulf retaliation and a 'Great Depression'-scale global energy crisis.",
+        "Tie pro-escalation Cabinet pressure directly to megadonor influence (naming Miriam Adelson) to frame hawks as betraying 'America First.'"
+      ],
+      "amplifiers": "Tucker Carlson Network, America First isolationist influencers, anti-war libertarians, and MAGA commentators clashing with pro-Hegseth Pentagon defenders.",
+      "whyItWorks": "It hits the deepest fault line inside the post-midterm GOP—anti-war populism versus hawkish donor-backed interventionism—while giving listeners a concrete villain (a Cabinet secretary accused of pushing a pre-Jan. 3 escalation) and a tangible economic fear (gas prices and recession).",
+      "audience": "America First populists, anti-war conservatives, and independent voters worried about U.S. entanglement in a wider Middle East energy war.",
+      "counter": "Highlight that the chaos inside Mar-a-Lago proves the administration has no coherent or accountable Iran strategy—and that Congress, not closed-door resort meetings or billionaire donors, has the constitutional war power, making Sen. Jack Reed's Jan. 12 oversight hearings essential.",
+      "factChecks": [],
+      "hourlyNote": "Hourly X volume spiked sharply through Wednesday afternoon ET as Mediaite, Daily Caller, IBTimes, and Benzinga picked up the overnight and morning barbs between Carlson and Hegseth.",
+      "sources": [
+        {
+          "title": "Tucker Carlson Warns of Iran Energy Crisis, Questions Hegseth's Adelson Ties",
+          "site": "Benzinga",
+          "date": "Dec 23, 2026",
+          "href": "https://www.benzinga.com/news/politics/26/12/64397536/tucker-carlson-accuses-pete-hegseth-of-pushing-for-strikes-on-irans-civilian-energy-sites-warns-retaliation-could-worsen-conflict-in-gulf"
+        },
+        {
+          "title": "Tucker Carlson Says Hegseth Urged Strikes on Iran's Civilian Energy Sites; Defense Chief Calls Post a 'Shameless Smear'",
+          "site": "IBTimes UK",
+          "date": "Dec 23, 2026",
+          "href": "https://www.ibtimes.co.uk/carlson-hegseth-iran-energy-strikes-allegation-1840537"
+        },
+        {
+          "title": "Tucker Carlson Claims Hegseth Pushed 'Radical Escalation' on Iran, Cites 'Great Depression' Warning",
+          "site": "IBTimes UK",
+          "date": "Dec 23, 2026",
+          "href": "https://www.ibtimes.co.uk/tucker-carlson-claims-hegseth-pushed-radical-escalation-iran-cites-great-depression-warning-1840538"
+        },
+        {
+          "title": "Hegseth urged strikes on Iran energy sites before Jan. 3, Tucker Carlson claims",
+          "site": "Turkiye Today",
+          "date": "Dec 23, 2026",
+          "href": "https://www.turkiyetoday.com/world/hegseth-urged-strikes-on-iran-energy-sites-before-jan-3-tucker-carlson-claims-3235112"
+        },
+        {
+          "title": "Tucker Carlson and Pete Hegseth Trade Barbs Into the Night Over Alleged Iran War Push: 'Fake Garbage'",
+          "site": "Mediaite",
+          "date": "Dec 23, 2026",
+          "href": "https://www.mediaite.com/media/news/tucker-carlson-and-pete-hegseth-trade-barbs-into-the-night-over-alleged-iran-war-push-fake-garbage/"
+        },
+        {
+          "title": "Tucker Carlson Says Pete Hegseth Wants To Strike Iran's Civilian Energy Sites",
+          "site": "The Daily Caller",
+          "date": "Dec 23, 2026",
+          "href": "https://dailycaller.com/2026/12/23/tucker-carlson-pete-hegseth-strike-iran-energy-sites/"
+        },
+        {
+          "title": "Tucker Carlson Takes on Hegseth, Accuses Him Of Pushing For 'Radical Escalation' In Iran. He Denies It.",
+          "site": "IBTimes",
+          "date": "Dec 23, 2026",
+          "href": "https://www.ibtimes.com/carlson-accuses-hegseth-iran-escalation-plan-3811231"
+        }
+      ],
+      "query": "(\"Tucker Carlson\" OR Tucker) (Hegseth OR Iran OR \"Miriam Adelson\" OR Adelson OR \"Mar-a-Lago\" OR escalation) lang:en",
+      "posts24h": 10610,
+      "posts7d": 12883,
+      "priorDailyAvg": 378.8,
+      "accel": 28.01,
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 164
+        },
+        {
+          "label": "Dec 17",
+          "value": 569
+        },
+        {
+          "label": "Dec 18",
+          "value": 553
+        },
+        {
+          "label": "Dec 19",
+          "value": 256
+        },
+        {
+          "label": "Dec 20",
+          "value": 198
+        },
+        {
+          "label": "Dec 21",
+          "value": 268
+        },
+        {
+          "label": "Dec 22",
+          "value": 299
+        },
+        {
+          "label": "Dec 23*",
+          "value": 10576
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 8
+        },
+        {
+          "label": "7 PM",
+          "value": 5
+        },
+        {
+          "label": "8 PM",
+          "value": 9
+        },
+        {
+          "label": "9 PM",
+          "value": 5
+        },
+        {
+          "label": "10 PM",
+          "value": 3
+        },
+        {
+          "label": "11 PM",
+          "value": 4
+        },
+        {
+          "label": "12 AM",
+          "value": 34
+        },
+        {
+          "label": "1 AM",
+          "value": 181
+        },
+        {
+          "label": "2 AM",
+          "value": 231
+        },
+        {
+          "label": "3 AM",
+          "value": 201
+        },
+        {
+          "label": "4 AM",
+          "value": 266
+        },
+        {
+          "label": "5 AM",
+          "value": 263
+        },
+        {
+          "label": "6 AM",
+          "value": 328
+        },
+        {
+          "label": "7 AM",
+          "value": 394
+        },
+        {
+          "label": "8 AM",
+          "value": 698
+        },
+        {
+          "label": "9 AM",
+          "value": 954
+        },
+        {
+          "label": "10 AM",
+          "value": 1001
+        },
+        {
+          "label": "11 AM",
+          "value": 989
+        },
+        {
+          "label": "12 PM",
+          "value": 836
+        },
+        {
+          "label": "1 PM",
+          "value": 1106
+        },
+        {
+          "label": "2 PM",
+          "value": 1013
+        },
+        {
+          "label": "3 PM",
+          "value": 1002
+        },
+        {
+          "label": "4 PM",
+          "value": 910
+        },
+        {
+          "label": "5 PM",
+          "value": 169
+        }
+      ],
+      "momentum": 95,
+      "volumeIndex": 90,
+      "accelIndex": 100,
+      "coverageIndex": 100,
+      "defaultOpen": true
+    },
+    {
+      "id": "hegseth-fort-bliss-border",
+      "title": "NEW: 'Fort Bliss' trends #35 on U.S. X as Hegseth serves Christmas meals to border troops amid Tucker Carlson feud",
+      "side": "Right",
+      "sentiment": "Patriotic / combative",
+      "sentimentNote": "MAGA and Pentagon-aligned accounts are flooding X with clips of Defense Secretary Pete Hegseth serving Christmas lunch to ~200 Joint Task Force Southern Border troops at Fort Bliss in El Paso, framing the visit as warrior-ethos leadership while critics and Carlson allies juxtapose the holiday optics against Hegseth's clash over Iran strikes.",
+      "summary": "Defense Secretary Pete Hegseth flew to Fort Bliss near El Paso, Texas, on Wednesday to serve Christmas meals to roughly 200 service members assigned to Joint Task Force Southern Border, driving 10,794 posts in 24 hours (1,611x prior daily average) and pushing 'Fort Bliss' to #35 on U.S. X trends (10,826 posts). Right-wing media used the trip to bolster Hegseth's standing with the MAGA base right as his public feud with Tucker Carlson over Iran escalated.",
+      "talkingPoints": [
+        "Hegseth spending pre-Christmas hours with Southern Border troops at Fort Bliss proves the Pentagon is prioritizing homeland defense and border security over D.C. bureaucracy.",
+        "Administration allies are clipping Hegseth's remarks honoring troops and calling him 'Secretary of War' to project strength after the Senate adjourned without passing the NDAA.",
+        "Supporters frame the visit as a direct counter-narrative to Tucker Carlson's 'neocon' attacks, highlighting Hegseth's hands-on focus on the U.S.–Mexico border.",
+        "Critics argue the photo-op is timed to distract from both the failed $1.15T defense bill and the growing MAGA civil war over Iran escalation."
+      ],
+      "amplifiers": "Pentagon/DoD rapid-response accounts, Fox News and The Hill livestreams, El Paso local TV clips, pro-Hegseth MAGA influencers, and border-hawk accounts.",
+      "whyItWorks": "Holiday troop visits deliver high-emotion, flag-waving visuals that are hard to attack directly, giving Hegseth's allies an immediate visual shield during an intraparty feud.",
+      "audience": "Military families, border-security voters, Trump loyalists, and conservative cable viewers.",
+      "counter": "Acknowledge the service members while separating photo-ops from policy: point out that troops at Fort Bliss are going into the holidays after a Republican-led Senate failed to pass the annual NDAA for the first time in 65 years.",
+      "factChecks": [],
+      "hourlyNote": "Volume erupted Wednesday afternoon ET as livestreams and clips from Hegseth's El Paso Christmas meal visit hit X.",
+      "sources": [
+        {
+          "title": "Watch live: Pete Hegseth honors troops in Texas with Christmas meal",
+          "site": "The Hill",
+          "date": "Dec 23, 2026",
+          "href": "https://thehill.com/policy/defense/6299622-watch-live-pete-hegseth-us-troops-christmas-meal-fort-bliss-texas/"
+        },
+        {
+          "title": "Defense Secretary Hegseth to visit Fort Bliss, serve troops holiday meals",
+          "site": "KTSM 9 News",
+          "date": "Dec 23, 2026",
+          "href": "https://www.ktsm.com/military-2/defense-secretary-hegseth-to-visit-fort-bliss-serve-troops-holiday-meals/"
+        },
+        {
+          "title": "Secretary of War Hegseth to visit Fort Bliss, serve Christmas meals",
+          "site": "El Paso Times",
+          "date": "Dec 22, 2026",
+          "href": "https://www.elpasotimes.com/story/news/military/ft-bliss/2026/12/22/secretary-of-war-pete-hegseth-to-visit-fort-bliss-serve-meals-to-soldiers/93353091007/"
+        },
+        {
+          "title": "Defense Secretary Hegseth Serves Christmas Meals to Border Troops at Fort Bliss",
+          "site": "X News",
+          "date": "Dec 23, 2026",
+          "href": "https://x.com/i/trending/2135804929298034864"
+        }
+      ],
+      "momentum": 91,
+      "volumeIndex": 90,
+      "accelIndex": 100,
+      "coverageIndex": 80,
+      "posts24h": 10794,
+      "posts7d": 10834,
+      "priorDailyAvg": 6.7,
+      "accel": 1611.04,
+      "outlets": 5,
+      "trendingUS": true,
+      "query": "\"Fort Bliss\" (Hegseth OR troops OR border OR Christmas OR \"El Paso\" OR meals) lang:en",
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 5
+        },
+        {
+          "label": "Dec 17",
+          "value": 4
+        },
+        {
+          "label": "Dec 18",
+          "value": 7
+        },
+        {
+          "label": "Dec 19",
+          "value": 4
+        },
+        {
+          "label": "Dec 20",
+          "value": 10
+        },
+        {
+          "label": "Dec 21",
+          "value": 6
+        },
+        {
+          "label": "Dec 22",
+          "value": 11
+        },
+        {
+          "label": "Dec 23*",
+          "value": 10787
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 3
+        },
+        {
+          "label": "7 PM",
+          "value": 0
+        },
+        {
+          "label": "8 PM",
+          "value": 1
+        },
+        {
+          "label": "9 PM",
+          "value": 1
+        },
+        {
+          "label": "10 PM",
+          "value": 2
+        },
+        {
+          "label": "11 PM",
+          "value": 0
+        },
+        {
+          "label": "12 AM",
+          "value": 1
+        },
+        {
+          "label": "1 AM",
+          "value": 1
+        },
+        {
+          "label": "2 AM",
+          "value": 0
+        },
+        {
+          "label": "3 AM",
+          "value": 0
+        },
+        {
+          "label": "4 AM",
+          "value": 4
+        },
+        {
+          "label": "5 AM",
+          "value": 2
+        },
+        {
+          "label": "6 AM",
+          "value": 0
+        },
+        {
+          "label": "7 AM",
+          "value": 28
+        },
+        {
+          "label": "8 AM",
+          "value": 431
+        },
+        {
+          "label": "9 AM",
+          "value": 829
+        },
+        {
+          "label": "10 AM",
+          "value": 902
+        },
+        {
+          "label": "11 AM",
+          "value": 599
+        },
+        {
+          "label": "12 PM",
+          "value": 510
+        },
+        {
+          "label": "1 PM",
+          "value": 1213
+        },
+        {
+          "label": "2 PM",
+          "value": 2424
+        },
+        {
+          "label": "3 PM",
+          "value": 1858
+        },
+        {
+          "label": "4 PM",
+          "value": 1678
+        },
+        {
+          "label": "5 PM",
+          "value": 307
+        }
+      ]
+    },
+    {
+      "id": "trump-eisenkot-iran-gaza",
+      "title": "Israeli PM Gadi Eisenkot meets Trump at Mar-a-Lago on Iran and Gaza, gifting sculpture from son's death site amid Netanyahu strike feud",
+      "side": "Far Left",
+      "momentum": 87,
+      "volumeIndex": 100,
+      "accelIndex": 75,
+      "coverageIndex": 70,
+      "posts24h": 29693,
+      "posts7d": 109070,
+      "priorDailyAvg": 13229.5,
+      "accel": 2.24,
+      "outlets": 9,
+      "trendingUS": false,
+      "query": "Eisenkot (Trump OR Iran OR Gaza OR Israel OR Netanyahu OR strike OR sculpture) lang:en",
+      "sentiment": "Anti-war alarm / Skeptical",
+      "sentimentNote": "Progressive and anti-interventionist accounts warn the Mar-a-Lago summit risks locking in another Middle East escalation right after Senate Democrats blocked the NDAA over Iran.",
+      "summary": "Still the highest-volume narrative on X at 29,693 posts in 24 hours (2.24x acceleration, down slightly from 32,181 this morning), as Israeli PM Gadi Eisenkot's Mar-a-Lago meeting with Trump on Iran and Gaza collided with Tucker Carlson's allegation that Pentagon hawks urged a 10-day strike window before the new Democratic House takes office.",
+      "talkingPoints": [
+        "Netanyahu's public accusation that Eisenkot canceled an Iran strike shows how close the region remains to another unilateral war.",
+        "Hosting Eisenkot at Mar-a-Lago days after Senate Democrats blocked the $1.15T NDAA over Iran war limits signals Trump wants a free hand.",
+        "Gaza strikes continue in Nuseirat and Gaza City while U.S. military aid flows without enforceable conditions or congressional oversight."
+      ],
+      "amplifiers": "Foreign-policy reporters, anti-war progressive accounts, Middle East analysts, and Netanyahu/Eisenkot political commentators.",
+      "whyItWorks": "It fuses two live high-stakes stories — Israel's explosive internal fight over an aborted Iran strike and the U.S. Senate's historic NDAA breakdown — into a single visual moment at Mar-a-Lago.",
+      "audience": "Anti-war progressives, foreign-policy realists, and voters fatigued by Middle East military commitments.",
+      "counter": "The Netanyahu-Eisenkot clash actually undercuts the claim of automatic lockstep escalation: Israel's new government reportedly halted a unilateral strike and is consulting Washington face-to-face, which is where diplomacy and congressional war-powers oversight should stay focused.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 2675
+        },
+        {
+          "label": "Dec 17",
+          "value": 10028
+        },
+        {
+          "label": "Dec 18",
+          "value": 9098
+        },
+        {
+          "label": "Dec 19",
+          "value": 10265
+        },
+        {
+          "label": "Dec 20",
+          "value": 11686
+        },
+        {
+          "label": "Dec 21",
+          "value": 17773
+        },
+        {
+          "label": "Dec 22",
+          "value": 28812
+        },
+        {
+          "label": "Dec 23*",
+          "value": 18733
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 2902
+        },
+        {
+          "label": "7 PM",
+          "value": 2380
+        },
+        {
+          "label": "8 PM",
+          "value": 1789
+        },
+        {
+          "label": "9 PM",
+          "value": 1480
+        },
+        {
+          "label": "10 PM",
+          "value": 1255
+        },
+        {
+          "label": "11 PM",
+          "value": 1154
+        },
+        {
+          "label": "12 AM",
+          "value": 1199
+        },
+        {
+          "label": "1 AM",
+          "value": 1123
+        },
+        {
+          "label": "2 AM",
+          "value": 1051
+        },
+        {
+          "label": "3 AM",
+          "value": 980
+        },
+        {
+          "label": "4 AM",
+          "value": 1026
+        },
+        {
+          "label": "5 AM",
+          "value": 992
+        },
+        {
+          "label": "6 AM",
+          "value": 1071
+        },
+        {
+          "label": "7 AM",
+          "value": 1066
+        },
+        {
+          "label": "8 AM",
+          "value": 1339
+        },
+        {
+          "label": "9 AM",
+          "value": 1324
+        },
+        {
+          "label": "10 AM",
+          "value": 1318
+        },
+        {
+          "label": "11 AM",
+          "value": 1182
+        },
+        {
+          "label": "12 PM",
+          "value": 1143
+        },
+        {
+          "label": "1 PM",
+          "value": 971
+        },
+        {
+          "label": "2 PM",
+          "value": 920
+        },
+        {
+          "label": "3 PM",
+          "value": 1021
+        },
+        {
+          "label": "4 PM",
+          "value": 847
+        },
+        {
+          "label": "5 PM",
+          "value": 160
+        }
+      ],
+      "hourlyNote": "Volume remained heavy throughout Wednesday ET, sustained by overlapping fallout from the Eisenkot visit and the Carlson–Hegseth dispute.",
+      "sources": [
+        {
+          "title": "Trump praises Eisenkot after talks on Syria withdrawal, Saudi normalization, Iran",
+          "site": "JTA / The Forward",
+          "date": "Dec 22, 2026",
+          "href": "https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago/"
+        },
+        {
+          "title": "Trump meets with Israeli Prime Minister Gadi Eisenkot: Live updates, reactions, more",
+          "site": "New York Post",
+          "date": "Dec 22, 2026",
+          "href": "https://nypost.com/2026/12/22/us-news/trump-meets-with-israeli-prime-minister-gadi-eisenkot-live-updates-reactions-more/"
+        },
+        {
+          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "site": "Reuters",
+          "date": "Dec 22, 2026",
+          "href": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+        },
+        {
+          "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents",
+          "site": "NPR",
+          "date": "Dec 22, 2026",
+          "href": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents"
+        },
+        {
+          "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+          "site": "Fox News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
+        },
+        {
+          "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in 'whirlwind' visit",
+          "site": "The Times of Israel",
+          "date": "Dec 22, 2026",
+          "href": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+        },
+        {
+          "title": "Netanyahu accuses Eisenkot and Liberman of nixing Iran strike",
+          "site": "JTA",
+          "date": "Dec 21, 2026",
+          "href": "https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike"
+        },
+        {
+          "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+          "site": "Euronews",
+          "date": "Dec 22, 2026",
+          "href": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+        },
+        {
+          "title": "Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says",
+          "site": "CBS News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+        },
+        {
+          "title": "Eisenkot Meets Trump Amid Netanyahu's Strike Accusations",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135157956949782876"
+        },
+        {
+          "title": "Eisenkot Gifts Trump Sculpture from Son's Gaza Death Site",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135479971875586088"
+        }
+      ]
+    },
+    {
+      "id": "jeffries-epstein-2013-emails",
+      "title": "Resurfaced 2013 Consultant Emails Linking Hakeem Jeffries to Epstein Dinner Invite",
+      "side": "Right",
+      "outlets": 5,
+      "trendingUS": false,
+      "sentiment": "Retaliatory / accusatory",
+      "sentimentNote": "Right-wing accounts are weaponizing resurfaced 2013 fundraising emails to blunt Democratic Epstein-files attacks on Trump and Melania, while Democrats and fact-checkers note Epstein never donated to Jeffries.",
+      "summary": "Right-wing outrage over resurfaced 2013 consultant outreach emails linking incoming House Speaker Hakeem Jeffries to an Epstein dinner invite held high at 7,238 posts in 24h (3.62x acceleration, down from 10,589 this morning) even as Jeffries named former DOJ official David O'Neil as House General Counsel today.",
+      "talkingPoints": [
+        "Frame incoming House Democratic leadership as hypocrites on Epstein transparency by citing the 2013 consulting firm outreach.",
+        "Blur the distinction between an outside fundraising firm's mass donor invite and personal solicitation by Jeffries.",
+        "Pair the resurfaced 2013 email with Trump's Epstein veto-override fight to argue 'both sides' are compromised."
+      ],
+      "amplifiers": "MAGA commentary accounts, conservative meme aggregators, and partisan reply threads targeting incoming House Speaker Hakeem Jeffries and Democratic leadership.",
+      "whyItWorks": "It converts a damaging vulnerability for the White House (the Epstein files veto override and Massie feud) into a fast, symmetric 'both-sides' counterpunch aimed directly at the incoming Democratic House leader.",
+      "audience": "Conservative base voters looking for a rebuttal to Democratic Epstein-files headlines, plus anti-establishment populist voters skeptical of both parties' leadership.",
+      "counter": "Separate the facts immediately: the 2013 email came from an outside consulting firm sending fundraising invites, public FEC records show Jeffrey Epstein never donated to Hakeem Jeffries, and resurfacing a 13-year-old third-party invite does not excuse redacting or blocking current federal Epstein files.",
+      "factChecks": [
+        {
+          "claim": "Hakeem Jeffries personally solicited and took campaign donations from Jeffrey Epstein.",
+          "rating": "Needs context / Missing evidence of donation",
+          "detail": "The 2013 email was sent by an outside fundraising consulting firm working for Democrats inviting Epstein to a dinner event; public campaign-finance records show no Epstein donation to Jeffries.",
+          "href": "https://factually.co/fact-checks/politics/full-email-republicans-posted-claim-jeffries-campaign-solicited-epstein-06b411",
+          "outlet": "Factually"
+        }
+      ],
+      "hourlyNote": "Sustained afternoon chatter continued as conservative accounts tied the 2013 emails to Jeffries' transition announcements.",
+      "sources": [
+        {
+          "title": "Jeffrey Epstein was invited to Dem fundraising dinner and to 'get to know' Hakeem Jeffries by firm working with 'Brooklyn's Barack'",
+          "site": "New York Post",
+          "date": "Nov 18, 2025 (resurfaced Dec 23, 2026)",
+          "href": "https://nypost.com/2025/11/18/us-news/jeffrey-epstein-was-invited-to-dem-fundraising-dinner-and-to-get-to-know-hakeem-jeffries-by-firm-working-with-brooklyns-barack/"
+        },
+        {
+          "title": "What is the full content of the email Republicans posted claiming Jeffries' campaign solicited Epstein?",
+          "site": "Factually",
+          "date": "Dec 2026",
+          "href": "https://factually.co/fact-checks/politics/full-email-republicans-posted-claim-jeffries-campaign-solicited-epstein-06b411"
+        },
+        {
+          "title": "Did Hakeem Jeffries invite Jeffrey Epstein to dinner in 2013 to seek donation? What email trail reveals",
+          "site": "Hindustan Times",
+          "date": "Nov 2025 (resurfaced Dec 2026)",
+          "href": "https://www.hindustantimes.com/world-news/us-news/did-hakeem-jefferies-invite-jeffrey-epstein-to-dinner-in-2013-to-seek-donation-what-email-trail-reveals-101763517990421.html"
+        },
+        {
+          "title": "Leading fundraising group for Democrats solicited Epstein years after he pleaded guilty in Florida",
+          "site": "Just the News",
+          "date": "Nov 2025",
+          "href": "https://justthenews.com/accountability/political-ethics/leading-dems-fundraisers-solicited-jeffrey-epstein-years-after-he"
+        }
+      ],
+      "query": "Jeffries (Epstein OR \"2013\" OR emails OR consultants OR outreach OR dinner) lang:en",
+      "posts24h": 7238,
+      "posts7d": 19246,
+      "priorDailyAvg": 2001.3,
+      "accel": 3.62,
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 36
+        },
+        {
+          "label": "Dec 17",
+          "value": 3287
+        },
+        {
+          "label": "Dec 18",
+          "value": 907
+        },
+        {
+          "label": "Dec 19",
+          "value": 525
+        },
+        {
+          "label": "Dec 20",
+          "value": 621
+        },
+        {
+          "label": "Dec 21",
+          "value": 265
+        },
+        {
+          "label": "Dec 22",
+          "value": 9065
+        },
+        {
+          "label": "Dec 23*",
+          "value": 4540
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 455
+        },
+        {
+          "label": "7 PM",
+          "value": 469
+        },
+        {
+          "label": "8 PM",
+          "value": 434
+        },
+        {
+          "label": "9 PM",
+          "value": 491
+        },
+        {
+          "label": "10 PM",
+          "value": 449
+        },
+        {
+          "label": "11 PM",
+          "value": 400
+        },
+        {
+          "label": "12 AM",
+          "value": 311
+        },
+        {
+          "label": "1 AM",
+          "value": 239
+        },
+        {
+          "label": "2 AM",
+          "value": 233
+        },
+        {
+          "label": "3 AM",
+          "value": 186
+        },
+        {
+          "label": "4 AM",
+          "value": 175
+        },
+        {
+          "label": "5 AM",
+          "value": 160
+        },
+        {
+          "label": "6 AM",
+          "value": 213
+        },
+        {
+          "label": "7 AM",
+          "value": 239
+        },
+        {
+          "label": "8 AM",
+          "value": 340
+        },
+        {
+          "label": "9 AM",
+          "value": 380
+        },
+        {
+          "label": "10 AM",
+          "value": 402
+        },
+        {
+          "label": "11 AM",
+          "value": 317
+        },
+        {
+          "label": "12 PM",
+          "value": 269
+        },
+        {
+          "label": "1 PM",
+          "value": 260
+        },
+        {
+          "label": "2 PM",
+          "value": 274
+        },
+        {
+          "label": "3 PM",
+          "value": 255
+        },
+        {
+          "label": "4 PM",
+          "value": 251
+        },
+        {
+          "label": "5 PM",
+          "value": 36
+        }
+      ],
+      "momentum": 83,
+      "volumeIndex": 86,
+      "accelIndex": 100,
+      "coverageIndex": 50
+    },
+    {
+      "id": "adelson-torre-sports-owners",
+      "title": "Pablo Torre antisemitism backlash jumps +441% since morning over Miriam Adelson & Robert Kraft remarks",
+      "side": "Right",
+      "outlets": 5,
+      "trendingUS": false,
+      "sentiment": "Outraged / polarized",
+      "sentimentNote": "Conservative sports media and pro-Israel commentators accuse Pablo Torre of recycling antisemitic tropes on Mehdi Hasan's Zeteo podcast, while defenders argue scrutinizing billionaire political megadonors who own teams is fair journalism.",
+      "summary": "Activity jumped more than fivefold since 7 AM ET — climbing from 1,015 to 5,488 posts in 24 hours (18.16x acceleration) — as clips of sports journalist Pablo Torre telling Mehdi Hasan's Zeteo podcast that Miriam Adelson 'basically bought' Donald Trump and tying sports ownership to U.S.–Israel policy drew sustained condemnation from Right-wing and pro-Israel accounts.",
+      "talkingPoints": [
+        "Accuse Torre and Mehdi Hasan of singling out Jewish sports team owners with classic 'bought foreign policy' tropes.",
+        "Contrast Torre's framing of Adelson and Kraft with media silence on Gulf-state sovereign wealth funding in global sports.",
+        "Use the Zeteo clip to portray progressive sports media as hostile to pro-Israel Jewish Americans."
+      ],
+      "amplifiers": "OutKick, Fox News digital, pro-Israel commentary accounts, and sports-politics crossover threads.",
+      "whyItWorks": "Sports-politics controversies travel faster than pure Beltway stories because they pull in NBA/NFL fanbases, and 'Miriam Adelson' trending simultaneously over the Carlson-Hegseth clash amplified the clip across both feeds.",
+      "audience": "Conservative sports fans, pro-Israel voters, and culture-war media watchers.",
+      "counter": "Distinguish cleanly between critiquing campaign finance and relying on sloppy generalizations: billionaire political megadonors of any background deserve transparent reporting on their lobbying and public stadium subsidies, without collapsing diverse owners into a religious caricature.",
+      "factChecks": [],
+      "hourlyNote": "Hourly X volume accelerated steadily through Wednesday afternoon ET as quote-tweets and commentary multiplied.",
+      "sources": [
+        {
+          "title": "Pablo Torre faces antisemitism accusations for discussion on Jewish sports team owners",
+          "site": "OutKick / Fox News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.foxnews.com/outkick-sports/pablo-torre-faces-antisemitism-accusations-discussion-jewish-sports-team-owners"
+        },
+        {
+          "title": "Sports host Pablo Torre draws backlash over antisemitic attack on Miriam Adelson",
+          "site": "Israel National News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.israelnationalnews.com/news/439342"
+        },
+        {
+          "title": "Politics in U.S. sports: Fines, career threats, and pro-Israel team owners",
+          "site": "The Jerusalem Post",
+          "date": "Dec 22, 2026",
+          "href": "https://www.jpost.com/sports/article-919099"
+        },
+        {
+          "title": "Pablo Torre On Sports, Israel, and Going to College with Vivek Ramaswamy and Mark Zuckerberg",
+          "site": "Zeteo",
+          "date": "Dec 21, 2026",
+          "href": "https://zeteo.com/p/pablo-torre"
+        }
+      ],
+      "query": "(\"Miriam Adelson\" OR \"Pablo Torre\") (Israel OR antisemitism OR Zeteo OR \"Mehdi Hasan\" OR Kraft OR Mavericks OR sports OR Adelson) lang:en",
+      "posts24h": 5488,
+      "posts7d": 7301,
+      "priorDailyAvg": 302.2,
+      "accel": 18.16,
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 256
+        },
+        {
+          "label": "Dec 17",
+          "value": 369
+        },
+        {
+          "label": "Dec 18",
+          "value": 159
+        },
+        {
+          "label": "Dec 19",
+          "value": 153
+        },
+        {
+          "label": "Dec 20",
+          "value": 151
+        },
+        {
+          "label": "Dec 21",
+          "value": 230
+        },
+        {
+          "label": "Dec 22",
+          "value": 686
+        },
+        {
+          "label": "Dec 23*",
+          "value": 5297
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 23
+        },
+        {
+          "label": "7 PM",
+          "value": 25
+        },
+        {
+          "label": "8 PM",
+          "value": 32
+        },
+        {
+          "label": "9 PM",
+          "value": 29
+        },
+        {
+          "label": "10 PM",
+          "value": 33
+        },
+        {
+          "label": "11 PM",
+          "value": 49
+        },
+        {
+          "label": "12 AM",
+          "value": 35
+        },
+        {
+          "label": "1 AM",
+          "value": 51
+        },
+        {
+          "label": "2 AM",
+          "value": 57
+        },
+        {
+          "label": "3 AM",
+          "value": 59
+        },
+        {
+          "label": "4 AM",
+          "value": 52
+        },
+        {
+          "label": "5 AM",
+          "value": 76
+        },
+        {
+          "label": "6 AM",
+          "value": 140
+        },
+        {
+          "label": "7 AM",
+          "value": 184
+        },
+        {
+          "label": "8 AM",
+          "value": 231
+        },
+        {
+          "label": "9 AM",
+          "value": 298
+        },
+        {
+          "label": "10 AM",
+          "value": 479
+        },
+        {
+          "label": "11 AM",
+          "value": 479
+        },
+        {
+          "label": "12 PM",
+          "value": 450
+        },
+        {
+          "label": "1 PM",
+          "value": 605
+        },
+        {
+          "label": "2 PM",
+          "value": 656
+        },
+        {
+          "label": "3 PM",
+          "value": 685
+        },
+        {
+          "label": "4 PM",
+          "value": 646
+        },
+        {
+          "label": "5 PM",
+          "value": 114
+        }
+      ],
+      "momentum": 82,
+      "volumeIndex": 84,
+      "accelIndex": 100,
+      "coverageIndex": 50
+    },
+    {
+      "id": "slotkin-scotus-term-limits",
+      "title": "'Partisan court-rigging' — Right-wing fury surges 49% over Sen. Elissa Slotkin's Supreme Court 18-year term and age-75 limit bill",
+      "side": "Right",
+      "momentum": 81,
+      "volumeIndex": 82,
+      "accelIndex": 100,
+      "coverageIndex": 50,
+      "posts24h": 4574,
+      "posts7d": 12941,
+      "priorDailyAvg": 1394.5,
+      "accel": 3.28,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Slotkin (\"Supreme Court\" OR SCOTUS OR \"term limits\" OR \"age limits\") lang:en",
+      "sentiment": "Indignant / Constitutionalist",
+      "sentimentNote": "Conservatives blast the Reform the Court Act as an unconstitutional Democratic power grab aimed squarely at ousting Clarence Thomas and Samuel Alito.",
+      "summary": "Right-wing backlash against Sen. Elissa Slotkin's Supreme Court 18-year term and age-75 limit proposal ticked slightly higher to 4,574 posts in 24h (+30 vs. morning, 3.28x acceleration), reinforced by afternoon outrage over Chuck Schumer and Chris Van Hollen vowing to block Trump's 'MAGA justices' unless they prove 'fidelity to the rule of law.'",
+      "talkingPoints": [
+        "Article III guarantees lifetime tenure during 'good Behaviour' — Congress cannot impose term or age limits without a constitutional amendment.",
+        "Setting the cutoff at 75 is transparently engineered to force Clarence Thomas (78) and Samuel Alito (76) off the bench first.",
+        "Democrats only attack the Supreme Court's legitimacy when they lose rulings and want to rig the referee ahead of the 120th Congress."
+      ],
+      "amplifiers": "Conservative legal commentators, GOP Senate allies, MAGA influencers, and Sen. Slotkin's own announcement thread on X.",
+      "whyItWorks": "It unites institutionalist constitutional conservatives with populist MAGA voters around a concrete, easy-to-grasp grievance: Democrats trying to change the rules of the Supreme Court right as they take over Congress.",
+      "audience": "Constitutional conservatives, Federalist Society-aligned voters, and GOP base voters worried about a Democratic 120th Congress.",
+      "counter": "Acknowledge the Article III hurdle honestly — binding term limits almost certainly require a constitutional amendment, not an ordinary bill — while noting that 18-year staggered terms are a mainstream bipartisan reform idea designed to stop both parties from gaming retirements and death watches.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 0
+        },
+        {
+          "label": "Dec 17",
+          "value": 9
+        },
+        {
+          "label": "Dec 18",
+          "value": 2
+        },
+        {
+          "label": "Dec 19",
+          "value": 2
+        },
+        {
+          "label": "Dec 20",
+          "value": 1
+        },
+        {
+          "label": "Dec 21",
+          "value": 4035
+        },
+        {
+          "label": "Dec 22",
+          "value": 5578
+        },
+        {
+          "label": "Dec 23*",
+          "value": 3314
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 214
+        },
+        {
+          "label": "7 PM",
+          "value": 255
+        },
+        {
+          "label": "8 PM",
+          "value": 266
+        },
+        {
+          "label": "9 PM",
+          "value": 234
+        },
+        {
+          "label": "10 PM",
+          "value": 164
+        },
+        {
+          "label": "11 PM",
+          "value": 127
+        },
+        {
+          "label": "12 AM",
+          "value": 91
+        },
+        {
+          "label": "1 AM",
+          "value": 53
+        },
+        {
+          "label": "2 AM",
+          "value": 56
+        },
+        {
+          "label": "3 AM",
+          "value": 32
+        },
+        {
+          "label": "4 AM",
+          "value": 35
+        },
+        {
+          "label": "5 AM",
+          "value": 39
+        },
+        {
+          "label": "6 AM",
+          "value": 48
+        },
+        {
+          "label": "7 AM",
+          "value": 85
+        },
+        {
+          "label": "8 AM",
+          "value": 290
+        },
+        {
+          "label": "9 AM",
+          "value": 406
+        },
+        {
+          "label": "10 AM",
+          "value": 487
+        },
+        {
+          "label": "11 AM",
+          "value": 460
+        },
+        {
+          "label": "12 PM",
+          "value": 344
+        },
+        {
+          "label": "1 PM",
+          "value": 287
+        },
+        {
+          "label": "2 PM",
+          "value": 237
+        },
+        {
+          "label": "3 PM",
+          "value": 165
+        },
+        {
+          "label": "4 PM",
+          "value": 159
+        },
+        {
+          "label": "5 PM",
+          "value": 40
+        }
+      ],
+      "hourlyNote": "Volume stayed elevated through Wednesday afternoon as judicial-confirmation clips from Schumer and Slotkin circulated together.",
+      "sources": [
+        {
+          "title": "Sen. Slotkin Proposes Supreme Court Term and Age Limits",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135110727824515197"
+        },
+        {
+          "title": "Alito, 76, and Thomas, 78, are past the bill's age-75 cap",
+          "site": "Nacionale",
+          "date": "Dec 22, 2026",
+          "href": "https://www.nacionale.com/en/articles/would-slotkin-supreme-court-bill-force-alito-thomas-out-term-limits-age-75"
+        },
+        {
+          "title": "Slotkin proposes reforming Supreme Court, introducing term limits",
+          "site": "WILX",
+          "date": "Dec 22, 2026",
+          "href": "https://www.wilx.com/video/2026/12/22/slotkin-proposes-reforming-supreme-court-introducing-term-limits/"
+        },
+        {
+          "title": "Democrat pitches bill to remove conservative Supreme Court justices Samuel Alito, John Roberts, and Clarence Thomas",
+          "site": "New York Post",
+          "date": "Dec 22, 2026",
+          "href": "https://nypost.com/2026/12/22/us-news/senate-democrat-pitches-supreme-court-legislation-that-would-remove-three-conservative-justices/"
+        }
+      ]
+    },
+    {
+      "id": "rand-paul-festivus-waste",
+      "title": "NEW: 'Festivus' trends #44 on U.S. X as Rand Paul's $2.05T federal waste report rips GOP for spending 'like Joe Biden was president'",
+      "side": "Right",
+      "sentiment": "Sarcastic / populist-fiscal outrage",
+      "sentimentNote": "Libertarian and fiscal-hawk X accounts are gleefully sharing viral line items from Sen. Rand Paul's 12th annual Festivus Report — $237K on 'wine mom' brain chemistry, $2.2M on beagle gastric bypass pills, and $2M+ on prisoner yoga — while blasting both parties over a $40 trillion national debt.",
+      "summary": "Sen. Rand Paul released his 12th annual Festivus Report on Wednesday, tallying $2,053,983,667,631 in questionable federal spending and debt interest amid a national debt surpassing $40 trillion. The report drove 1,182 targeted posts in 24 hours (13.40x acceleration) and helped push 'Festivus' to #44 on U.S. X trends (11,754 posts), fueling populist anger at GOP congressional leadership.",
+      "talkingPoints": [
+        "Washington burned through $2.05 trillion in waste and interest in 2026 — including $237,595 to study 'wine mom' brain chemistry and $2.2 million for beagle gastric bypass pills.",
+        "Rand Paul's blunt jab that Republicans spent 'like Joe Biden was president' is being echoed by MAGA fiscal hawks angry at Senate leadership.",
+        "With the national debt topping $40 trillion, debt interest alone is now the headline line item in federal outlays — proof that neither party is serious about cuts.",
+        "Grassroots conservatives are pairing the Festivus Report with the anti-John Thune backlash to demand real spending caps in the next Congress."
+      ],
+      "amplifiers": "Sen. Rand Paul's official account, New York Post, Just The News, libertarian X commentators, and MAGA fiscal-hawk accounts.",
+      "whyItWorks": "Absurd micro-grants ('wine mom' studies, beagle pills) are tailor-made for viral outrage and screenshots, letting fiscal hawks attack D.C. spending without getting bogged down in entitlement math.",
+      "audience": "Libertarians, tea-party/MAGA fiscal hawks, independent taxpayers, and populist X users.",
+      "counter": "Agree that bizarre federal grants deserve scrutiny, but point out the math: tiny research grants are rounding errors compared to the $2T total dominated by debt interest and unpaid tax cuts — and Republicans just controlled both chambers and the White House for two years.",
+      "factChecks": [],
+      "hourlyNote": "Volume surged Wednesday afternoon ET right after Paul's office published the 2026 report and New York Post ran its tabloid breakdown.",
+      "sources": [
+        {
+          "title": "Senator Rand Paul Releases 2026 'Festivus' Report on Government Waste",
+          "site": "U.S. Senate (paul.senate.gov)",
+          "date": "Dec 23, 2026",
+          "href": "https://www.paul.senate.gov/senator-rand-paul-releases-2026-festivus-report-on-government-waste/"
+        },
+        {
+          "title": "Rand Paul rips GOP for spending over $230K to study wine moms, $2.2M on beagle gastric bypass pills in his $2T Festivus report",
+          "site": "New York Post",
+          "date": "Dec 23, 2026",
+          "href": "https://nypost.com/2026/12/23/us-news/rand-paul-rips-republicans-for-spending-like-joe-biden-was-president-in-2t-festivus-report/"
+        },
+        {
+          "title": "Rand Paul highlights $2 trillion in federal 'waste' in annual Festivus report",
+          "site": "Just The News",
+          "date": "Dec 23, 2026",
+          "href": "https://justthenews.com/government/congress/rand-paul-highlights-2-trillion-federal-waste-annual-festivus-report"
+        }
+      ],
+      "momentum": 81,
+      "volumeIndex": 69,
+      "accelIndex": 100,
+      "coverageIndex": 80,
+      "posts24h": 1182,
+      "posts7d": 1711,
+      "priorDailyAvg": 88.2,
+      "accel": 13.4,
+      "outlets": 5,
+      "trendingUS": true,
+      "query": "(\"Rand Paul\" OR Festivus) (waste OR trillion OR spending OR \"Festivus Report\" OR debt) lang:en",
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 5
+        },
+        {
+          "label": "Dec 17",
+          "value": 7
+        },
+        {
+          "label": "Dec 18",
+          "value": 12
+        },
+        {
+          "label": "Dec 19",
+          "value": 400
+        },
+        {
+          "label": "Dec 20",
+          "value": 75
+        },
+        {
+          "label": "Dec 21",
+          "value": 24
+        },
+        {
+          "label": "Dec 22",
+          "value": 10
+        },
+        {
+          "label": "Dec 23*",
+          "value": 1178
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 0
+        },
+        {
+          "label": "7 PM",
+          "value": 0
+        },
+        {
+          "label": "8 PM",
+          "value": 0
+        },
+        {
+          "label": "9 PM",
+          "value": 0
+        },
+        {
+          "label": "10 PM",
+          "value": 2
+        },
+        {
+          "label": "11 PM",
+          "value": 2
+        },
+        {
+          "label": "12 AM",
+          "value": 2
+        },
+        {
+          "label": "1 AM",
+          "value": 2
+        },
+        {
+          "label": "2 AM",
+          "value": 0
+        },
+        {
+          "label": "3 AM",
+          "value": 0
+        },
+        {
+          "label": "4 AM",
+          "value": 1
+        },
+        {
+          "label": "5 AM",
+          "value": 3
+        },
+        {
+          "label": "6 AM",
+          "value": 3
+        },
+        {
+          "label": "7 AM",
+          "value": 3
+        },
+        {
+          "label": "8 AM",
+          "value": 6
+        },
+        {
+          "label": "9 AM",
+          "value": 92
+        },
+        {
+          "label": "10 AM",
+          "value": 136
+        },
+        {
+          "label": "11 AM",
+          "value": 120
+        },
+        {
+          "label": "12 PM",
+          "value": 124
+        },
+        {
+          "label": "1 PM",
+          "value": 196
+        },
+        {
+          "label": "2 PM",
+          "value": 126
+        },
+        {
+          "label": "3 PM",
+          "value": 128
+        },
+        {
+          "label": "4 PM",
+          "value": 187
+        },
+        {
+          "label": "5 PM",
+          "value": 49
+        }
+      ]
+    },
+    {
+      "id": "trump-accounts-spacex",
+      "title": "'Trump Accounts' hit 9M+ claims as SpaceX trends #2 on U.S. X — MAGA hails ownership while critics spotlight fine print and viral dozing clip",
+      "side": "Right",
+      "momentum": 76,
+      "volumeIndex": 97,
+      "accelIndex": 46,
+      "coverageIndex": 70,
+      "posts24h": 21237,
+      "posts7d": 114140,
+      "priorDailyAvg": 15483.8,
+      "accel": 1.37,
+      "outlets": 10,
+      "trendingUS": false,
+      "query": "\"Trump Accounts\" (SpaceX OR Musk OR Uber OR Fannie OR Freddie OR kids OR shares OR Trump) lang:en",
+      "sentiment": "Triumphant / promotional",
+      "sentimentNote": "Relevancy-sorted Monday afternoon posts are dominated by MAGA accounts and White House allies celebrating SpaceX stock deposits and Uber/Fannie/Freddie matches as a historic alternative to Democratic welfare programs, while critics question taxpayer self-branding and lagging enrollment.",
+      "summary": "Volume cooled 36% from this morning's peak (33,320 → 21,237 posts in 24h, 1.37x acceleration) as SpaceX dropped off the live U.S. trends list, though MAGA accounts continue celebrating 9M+ claimed child accounts and Elon Musk's SpaceX share deposits while critics highlight fine print and lagging enrollment.",
+      "talkingPoints": [
+        "Over 70 million Trump Accounts now hold more than $13 billion, with 9.2 million children receiving two free SpaceX shares each — framed as giving every American child real capital ownership rather than a government welfare check.",
+        "Uber's $1,000 match and Fannie Mae/Freddie Mac's $2,500 employee matching prove the private sector is rallying behind Trump's ownership agenda.",
+        "Sen. Ted Cruz's Mar-a-Lago praise calling Trump 'the greatest civil rights president of the century' is being clipped across Right media to reframe Trumpism around family wealth.",
+        "Counter-frame from critics and NBC News: parental sign-ups remain sluggish, and slapping a sitting president's name on taxpayer-seeded accounts turns public policy into billionaire-subsidized personal branding."
+      ],
+      "amplifiers": "White House official accounts, Elon Musk and SpaceX booster accounts, Sen. Ted Cruz, Just The News, Fox Business clips, and MAGA finance influencers.",
+      "whyItWorks": "Free stock in SpaceX for kids is tangible, viral, and easy to screenshot — it lets the Right contrast 'ownership' with 'welfare' while riding Elon Musk's massive platform reach.",
+      "audience": "Young parents, retail investors, Elon Musk fans, and working-class voters skeptical of traditional social programs.",
+      "counter": "Separate the mechanics of child savings accounts from personal branding: point out that universal child savings accounts (baby bonds) were championed by Democrats for years, that sign-ups are lagging because access is uneven, and that tying children's savings to single-company corporate PR gifts is no substitute for broad economic security.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 693
+        },
+        {
+          "label": "Dec 17",
+          "value": 2419
+        },
+        {
+          "label": "Dec 18",
+          "value": 2277
+        },
+        {
+          "label": "Dec 19",
+          "value": 1521
+        },
+        {
+          "label": "Dec 20",
+          "value": 1795
+        },
+        {
+          "label": "Dec 21",
+          "value": 51111
+        },
+        {
+          "label": "Dec 22",
+          "value": 41082
+        },
+        {
+          "label": "Dec 23*",
+          "value": 13242
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 1509
+        },
+        {
+          "label": "7 PM",
+          "value": 1409
+        },
+        {
+          "label": "8 PM",
+          "value": 1367
+        },
+        {
+          "label": "9 PM",
+          "value": 1536
+        },
+        {
+          "label": "10 PM",
+          "value": 1243
+        },
+        {
+          "label": "11 PM",
+          "value": 931
+        },
+        {
+          "label": "12 AM",
+          "value": 712
+        },
+        {
+          "label": "1 AM",
+          "value": 490
+        },
+        {
+          "label": "2 AM",
+          "value": 393
+        },
+        {
+          "label": "3 AM",
+          "value": 293
+        },
+        {
+          "label": "4 AM",
+          "value": 268
+        },
+        {
+          "label": "5 AM",
+          "value": 277
+        },
+        {
+          "label": "6 AM",
+          "value": 462
+        },
+        {
+          "label": "7 AM",
+          "value": 607
+        },
+        {
+          "label": "8 AM",
+          "value": 944
+        },
+        {
+          "label": "9 AM",
+          "value": 1244
+        },
+        {
+          "label": "10 AM",
+          "value": 1151
+        },
+        {
+          "label": "11 AM",
+          "value": 1094
+        },
+        {
+          "label": "12 PM",
+          "value": 1018
+        },
+        {
+          "label": "1 PM",
+          "value": 1001
+        },
+        {
+          "label": "2 PM",
+          "value": 1188
+        },
+        {
+          "label": "3 PM",
+          "value": 994
+        },
+        {
+          "label": "4 PM",
+          "value": 945
+        },
+        {
+          "label": "5 PM",
+          "value": 161
+        }
+      ],
+      "hourlyNote": "Hourly volume tapered gradually from Tuesday's Mar-a-Lago roundtable peak while remaining one of the highest-volume topics on X.",
+      "sources": [
+        {
+          "title": "Trump Hails SpaceX Shares Landing in Kids' Accounts",
+          "site": "Benzinga",
+          "date": "Dec 22, 2026",
+          "href": "https://www.benzinga.com/markets/tech/26/12/64364195/spacex-shares-trump-accounts-kids-trump-tremendous-advantage-worst-enemies"
+        },
+        {
+          "title": "Most parents have not claimed Trump accounts for their children",
+          "site": "The Washington Post",
+          "date": "Dec 21, 2026",
+          "href": "https://www.washingtonpost.com/politics/2026/12/21/most-parents-have-not-claimed-trump-accounts-their-children/"
+        },
+        {
+          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+          "site": "NPR",
+          "date": "Dec 22, 2026",
+          "href": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+        },
+        {
+          "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+          "site": "Reuters",
+          "date": "Dec 21, 2026",
+          "href": "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/"
+        },
+        {
+          "title": "Trump Announces New Trump Account Donations From Uber, Fannie Mae And Freddie Mac",
+          "site": "Forbes",
+          "date": "Dec 21, 2026",
+          "href": "https://www.forbes.com/sites/saradorn/2026/12/21/trump-announces-new-trump-account-donations-from-uber-frannie-mae-and-freddie-mac/"
+        },
+        {
+          "title": "Trump boosts child investment accounts as parental sign-ups lag",
+          "site": "NBC News",
+          "date": "Dec 21, 2026",
+          "href": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796"
+        },
+        {
+          "title": "Are Trump Accounts real? Yes. Here is who could have a SpaceX share",
+          "site": "USA Today",
+          "date": "Dec 21, 2026",
+          "href": "https://www.usatoday.com/story/news/politics/2026/12/21/trump-accounts-announcement-eligibility-spacex-share/93329901007/"
+        },
+        {
+          "title": "SpaceX shares hit Trump Accounts today",
+          "site": "Axios",
+          "date": "Dec 21, 2026",
+          "href": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts"
+        },
+        {
+          "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children's Accounts TODAY!",
+          "site": "The White House",
+          "date": "Dec 21, 2026",
+          "href": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/?query-11-page=133"
+        },
+        {
+          "title": "Millions of Kids Receive SpaceX Stock in Trump Accounts",
+          "site": "X News",
+          "date": "Dec 21, 2026",
+          "href": "https://x.com/i/trending/2135037836680425828"
+        },
+        {
+          "title": "Ted Cruz Praises Trump at Trump Accounts Event for Kids' Future",
+          "site": "X News",
+          "date": "Dec 21, 2026",
+          "href": "https://x.com/i/trending/2135121400167833741"
+        },
+        {
+          "title": "The fine print on Musk's Trump Accounts gift",
+          "site": "POLITICO",
+          "date": "Dec 22, 2026",
+          "href": "https://www.politico.com/newsletters/morning-money/2026/12/22/the-fine-print-on-musks-trump-accounts-gift-01223745"
+        },
+        {
+          "title": "Trump Hosts Roundtable on Booming Trump Accounts Program",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135110719440040419"
+        },
+        {
+          "title": "Trump Appears to Doze Off at Mar-a-Lago Trump Accounts Event",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135142669793763653"
+        },
+        {
+          "title": "Ted Cruz Praises Trump's Impact on Kids, Draws Online Mockery",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135479967689650287"
+        }
+      ]
+    },
+    {
+      "id": "greenland-denmark-defense-pact",
+      "title": "NEW: 'Denmark' trends #5 on U.S. X as Trump touts zero-cost Greenland pact and Greenland's PM reveals U.S.-capture contingency plan",
+      "side": "Right",
+      "momentum": 74,
+      "volumeIndex": 77,
+      "accelIndex": 78,
+      "coverageIndex": 60,
+      "posts24h": 2806,
+      "posts7d": 10015,
+      "priorDailyAvg": 1201.5,
+      "accel": 2.34,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "Greenland (Denmark OR Trump OR \"defense pact\" OR capture OR seized OR Arctic) lang:en",
+      "sentiment": "Triumphalist Right vs. Alarmed Foreign-Policy Critics",
+      "sentimentNote": "MAGA accounts celebrate Trump's Truth Social victory lap over the NYT on a zero-cost Denmark/Greenland defense pact, while critics fixate on Greenland's PM admitting he feared U.S. capture.",
+      "summary": "Discussion of Trump's touted zero-cost Greenland defense pact and Greenland's PM revealing a U.S.-capture contingency plan eased modestly to 2,806 posts in 24h (2.34x acceleration, down from 3,551 this morning) as 'Denmark' cycled off the U.S. X trends list.",
+      "talkingPoints": [
+        "Trump and MAGA surrogates spin the U.S.-Denmark-Greenland Arctic security deal as a 'zero-cost' masterstroke proving his hardball leverage worked.",
+        "Foreign-policy critics and European voices highlight BBC reporting that Greenland's PM feared U.S. capture, calling it a lasting stain on NATO trust.",
+        "Reuters notes Greenlandic leaders are now demanding concrete economic prosperity payoffs from the U.S.-Danish military buildup rather than pure security concessions.",
+        "Trump tied the Greenland boast directly to Venezuela and Cuba in his NYT rebuttal, framing his hemisphere doctrine as an unbroken winning streak."
+      ],
+      "amplifiers": "Trump Truth Social reposts, MAGA foreign-policy influencers, X News, BBC, Reuters, and European security commentators.",
+      "whyItWorks": "It combines an unmistakable meme-ready geopolitical spectacle (Greenland and Denmark) with a sharp contrast between Trump's 'Art of the Deal' framing and an allied leader openly admitting he planned for U.S. abduction.",
+      "audience": "America First base voters who reward strongman leverage, NATO-skeptic Right accounts, and internationalist/moderate voters alarmed by allied coercion.",
+      "counter": "Separate security cooperation from coercive theater: the U.S. already had basing rights in Greenland through NATO, and making a democratic ally draw up anti-abduction plans weakens deterrence against Russia and China.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 754
+        },
+        {
+          "label": "Dec 17",
+          "value": 956
+        },
+        {
+          "label": "Dec 18",
+          "value": 247
+        },
+        {
+          "label": "Dec 19",
+          "value": 319
+        },
+        {
+          "label": "Dec 20",
+          "value": 347
+        },
+        {
+          "label": "Dec 21",
+          "value": 2236
+        },
+        {
+          "label": "Dec 22",
+          "value": 3454
+        },
+        {
+          "label": "Dec 23*",
+          "value": 1702
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 204
+        },
+        {
+          "label": "7 PM",
+          "value": 219
+        },
+        {
+          "label": "8 PM",
+          "value": 185
+        },
+        {
+          "label": "9 PM",
+          "value": 174
+        },
+        {
+          "label": "10 PM",
+          "value": 178
+        },
+        {
+          "label": "11 PM",
+          "value": 144
+        },
+        {
+          "label": "12 AM",
+          "value": 97
+        },
+        {
+          "label": "1 AM",
+          "value": 72
+        },
+        {
+          "label": "2 AM",
+          "value": 75
+        },
+        {
+          "label": "3 AM",
+          "value": 71
+        },
+        {
+          "label": "4 AM",
+          "value": 65
+        },
+        {
+          "label": "5 AM",
+          "value": 87
+        },
+        {
+          "label": "6 AM",
+          "value": 89
+        },
+        {
+          "label": "7 AM",
+          "value": 121
+        },
+        {
+          "label": "8 AM",
+          "value": 123
+        },
+        {
+          "label": "9 AM",
+          "value": 107
+        },
+        {
+          "label": "10 AM",
+          "value": 104
+        },
+        {
+          "label": "11 AM",
+          "value": 109
+        },
+        {
+          "label": "12 PM",
+          "value": 130
+        },
+        {
+          "label": "1 PM",
+          "value": 156
+        },
+        {
+          "label": "2 PM",
+          "value": 106
+        },
+        {
+          "label": "3 PM",
+          "value": 94
+        },
+        {
+          "label": "4 PM",
+          "value": 81
+        },
+        {
+          "label": "5 PM",
+          "value": 15
+        }
+      ],
+      "hourlyNote": "Hourly posts cooled through Wednesday afternoon ET after peaking overnight.",
+      "sources": [
+        {
+          "title": "Greenland wants prosperity payoff from US and Danish military buildup",
+          "site": "Reuters",
+          "date": "Dec 22, 2026",
+          "href": "https://www.reuters.com/world/europe/greenland-wants-prosperity-payoff-us-danish-military-buildup-2026-12-22/"
+        },
+        {
+          "title": "Greenland's PM says plan made in case he was seized by US",
+          "site": "BBC News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.bbc.com/news/articles/c6reed4zxn88o"
+        },
+        {
+          "title": "US, Denmark and Greenland agree Arctic security deal",
+          "site": "Denmark News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.denmarknews.dk/en/us-denmark-and-greenland-agree-arctic-security-deal/688/"
+        },
+        {
+          "title": "Greenland prime minister feared U.S. capture",
+          "site": "Spectrum News",
+          "date": "Dec 22, 2026",
+          "href": "https://spectrumlocalnews.com/us/snplus/international/2026/12/22/greenland-prime-minister-feared-u-s--capture"
+        },
+        {
+          "title": "Trump Hits Back at New York Times on Foreign Policy Wins",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135438729506332893"
+        }
+      ]
+    },
+    {
+      "id": "raskin-trump-evidence-letters",
+      "title": "NEW: Incoming Judiciary Chair Jamie Raskin fires evidence-preservation letters to 6 Trump lawyers & lobbyists, sparking Right-wing 'lawfare 2.0' fury",
+      "side": "Right",
+      "sentiment": "Combative / indignant",
+      "sentimentNote": "Conservative accounts and MAGA legal influencers are blasting Rep. Jamie Raskin's six evidence-preservation notices to Boris Epshteyn, Brian Ballard, Mike Davis, Brad Bondi, and others as a 'lawfare 2.0' witch hunt before Democrats even take the House gavel on Jan. 3, while Democrats hail the start of corruption oversight.",
+      "summary": "Ahead of assuming the House Judiciary Committee chairmanship on January 3, 2027, Rep. Jamie Raskin sent evidence-preservation letters Wednesday to six Trump-connected lawyers and lobbyists — including Boris Epshteyn, Brian Ballard, Mike Davis, and Brad Bondi — citing felony obstruction penalties and signaling sweeping corruption probes. The news drove a 37.68x surge on X (667 posts in 24h) and drew immediate national coverage from Politico, CBS News, Breitbart, and The Independent.",
+      "talkingPoints": [
+        "Democrats haven't even been sworn into the new House majority yet and Jamie Raskin is already threatening Trump allies and family-linked lawyers with felony obstruction notices.",
+        "Right-wing media frames the six letters as proof that incoming House Democrats have no agenda beyond endless subpoenas, impeachments, and 'lawfare 2.0.'",
+        "MAGA legal commentators are rallying around Mike Davis and Boris Epshteyn, arguing the letters aim to chill conservative advocacy and drain Trump's inner circle with legal fees.",
+        "Democratic allies counter that preserving records on lobbying and potential conflicts of interest is baseline congressional oversight after two years of zero GOP accountability."
+      ],
+      "amplifiers": "Breitbart, Politico Playbook/Congress reporters, CBS News, MAGA legal influencers (Article III Project ecosystem), and House Judiciary GOP/Dem rapid-response accounts.",
+      "whyItWorks": "It crystallizes the incoming divided-government battle lines in one clean headline: Democrats returning to subpoena power vs. MAGA's well-honed 'weaponized government' narrative.",
+      "audience": "MAGA base voters, conservative talk-radio/X followers, and politically engaged Democratic oversight supporters.",
+      "counter": "Remind voters that preservation letters are standard, non-coercive legal notices routinely used by both parties before taking committee gavels — and ask why Trump's inner circle would fear basic transparency if everything is above board.",
+      "factChecks": [],
+      "hourlyNote": "Volume jumped sharply Wednesday afternoon ET immediately after Politico and CBS News broke the list of six recipients.",
+      "sources": [
+        {
+          "title": "Raskin zones in on lobbyists and lawyers close to Trump's inner circle",
+          "site": "POLITICO",
+          "date": "Dec 23, 2026",
+          "href": "https://www.politico.com/news/2026/12/23/jamie-raskin-trump-circle-investigation-01225642"
+        },
+        {
+          "title": "Rep. Raskin tells MAGA insiders to preserve evidence as Democrats prepare to launch corruption probes",
+          "site": "CBS News",
+          "date": "Dec 23, 2026",
+          "href": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/"
+        },
+        {
+          "title": "Raskin sends 6 letters to Trump friends saying to preserve evidence",
+          "site": "Breitbart",
+          "date": "Dec 23, 2026",
+          "href": "https://www.breitbart.com/news/raskin-sends-6-letters-to-trump-friends-saying-to-preserve-evidence/"
+        },
+        {
+          "title": "Raskin demands Trump allies preserve records amid looming corruption probe",
+          "site": "The Independent",
+          "date": "Dec 23, 2026",
+          "href": "https://www.independent.co.uk/bulletin/news/trump-raskin-lawyers-lobbyists-records-b3107867.html"
+        }
+      ],
+      "momentum": 74,
+      "volumeIndex": 63,
+      "accelIndex": 100,
+      "coverageIndex": 60,
+      "posts24h": 667,
+      "posts7d": 773,
+      "priorDailyAvg": 17.7,
+      "accel": 37.68,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "Raskin (Epshteyn OR Ballard OR \"Mike Davis\" OR \"Brad Bondi\" OR \"preserve\" OR \"preservation\" OR \"evidence\") lang:en",
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 11
+        },
+        {
+          "label": "Dec 17",
+          "value": 22
+        },
+        {
+          "label": "Dec 18",
+          "value": 30
+        },
+        {
+          "label": "Dec 19",
+          "value": 9
+        },
+        {
+          "label": "Dec 20",
+          "value": 11
+        },
+        {
+          "label": "Dec 21",
+          "value": 11
+        },
+        {
+          "label": "Dec 22",
+          "value": 19
+        },
+        {
+          "label": "Dec 23*",
+          "value": 660
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 3
+        },
+        {
+          "label": "7 PM",
+          "value": 1
+        },
+        {
+          "label": "8 PM",
+          "value": 0
+        },
+        {
+          "label": "9 PM",
+          "value": 1
+        },
+        {
+          "label": "10 PM",
+          "value": 1
+        },
+        {
+          "label": "11 PM",
+          "value": 1
+        },
+        {
+          "label": "12 AM",
+          "value": 0
+        },
+        {
+          "label": "1 AM",
+          "value": 1
+        },
+        {
+          "label": "2 AM",
+          "value": 0
+        },
+        {
+          "label": "3 AM",
+          "value": 0
+        },
+        {
+          "label": "4 AM",
+          "value": 3
+        },
+        {
+          "label": "5 AM",
+          "value": 5
+        },
+        {
+          "label": "6 AM",
+          "value": 45
+        },
+        {
+          "label": "7 AM",
+          "value": 80
+        },
+        {
+          "label": "8 AM",
+          "value": 67
+        },
+        {
+          "label": "9 AM",
+          "value": 76
+        },
+        {
+          "label": "10 AM",
+          "value": 72
+        },
+        {
+          "label": "11 AM",
+          "value": 47
+        },
+        {
+          "label": "12 PM",
+          "value": 49
+        },
+        {
+          "label": "1 PM",
+          "value": 44
+        },
+        {
+          "label": "2 PM",
+          "value": 57
+        },
+        {
+          "label": "3 PM",
+          "value": 66
+        },
+        {
+          "label": "4 PM",
+          "value": 40
+        },
+        {
+          "label": "5 PM",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "iran-war-probe-ndaa",
+      "title": "NDAA fails for first time in 65 years as Trump warns it 'will cost lives' and U.S. issues global alert after Kuwait strikes",
+      "side": "Far Left",
+      "momentum": 73,
+      "volumeIndex": 93,
+      "accelIndex": 42,
+      "coverageIndex": 70,
+      "posts24h": 13950,
+      "posts7d": 79793,
+      "priorDailyAvg": 10973.8,
+      "accel": 1.27,
+      "outlets": 9,
+      "trendingUS": false,
+      "query": "Iran (\"war\" OR strikes OR NDAA OR \"defense bill\" OR funding OR probe OR Coons OR Kuwait OR \"Hope Certificate\") (Trump OR Senate OR Democrats OR Congress OR US) lang:en",
+      "sentiment": "Urgent & anti-war",
+      "sentimentNote": "Relevancy-sorted sample of original posts splits between progressive and anti-war voices celebrating the 56–42 Senate blockade of the NDAA as an overdue war-powers check on Trump's Iran conflict—paired with Sen. Chris Coons's Jan. 3 probe—and GOP hawks warning Democrats broke a 65-year defense streak.",
+      "summary": "Volume held rock-steady at 13,950 posts in 24h (+19 vs. morning, 1.27x acceleration) as outrage over the Senate adjourning without passing the $1.15 trillion NDAA for the first time in 65 years merged with afternoon fallout from Tucker Carlson's Iran strike allegations.",
+      "talkingPoints": [
+        "Congress never authorized an open-ended war in Iran, and blocking a blank-check $1.15T defense bill is the bare minimum to reassert constitutional war powers.",
+        "Incoming Foreign Relations Chair Chris Coons's January 3 hearing must expose the legal and intelligence basis for the February 28 strikes that started the conflict.",
+        "Throwing $1.15 trillion at the Pentagon while refusing to restrict unauthorized offensive strikes in Iran puts U.S. troops and taxpayers on the hook for escalation."
+      ],
+      "amplifiers": "Anti-war progressive groups, Democratic Senate allies, foreign-policy commentators, and breaking-news accounts covering the overnight 56–42 vote.",
+      "whyItWorks": "Combines a concrete legislative cliffhanger (halting a 65-year NDAA streak overnight) with an institutional accountability hook (a January 3 Senate war-origins probe), uniting anti-war progressives and constitutional war-powers critics.",
+      "audience": "Anti-war progressives, Democratic base voters eager to see incoming committee chairs use subpoena power, and war-weary independents.",
+      "counter": "Frame the fight around constitutional war powers and troop safety—not 'defunding the military'—while noting that Democrats still passed routine national security items and are demanding congressional authorization before further escalation in Iran.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 1678
+        },
+        {
+          "label": "Dec 17",
+          "value": 8455
+        },
+        {
+          "label": "Dec 18",
+          "value": 12649
+        },
+        {
+          "label": "Dec 19",
+          "value": 9501
+        },
+        {
+          "label": "Dec 20",
+          "value": 9801
+        },
+        {
+          "label": "Dec 21",
+          "value": 14786
+        },
+        {
+          "label": "Dec 22",
+          "value": 13352
+        },
+        {
+          "label": "Dec 23*",
+          "value": 9571
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 575
+        },
+        {
+          "label": "7 PM",
+          "value": 998
+        },
+        {
+          "label": "8 PM",
+          "value": 926
+        },
+        {
+          "label": "9 PM",
+          "value": 759
+        },
+        {
+          "label": "10 PM",
+          "value": 623
+        },
+        {
+          "label": "11 PM",
+          "value": 498
+        },
+        {
+          "label": "12 AM",
+          "value": 474
+        },
+        {
+          "label": "1 AM",
+          "value": 418
+        },
+        {
+          "label": "2 AM",
+          "value": 442
+        },
+        {
+          "label": "3 AM",
+          "value": 425
+        },
+        {
+          "label": "4 AM",
+          "value": 335
+        },
+        {
+          "label": "5 AM",
+          "value": 427
+        },
+        {
+          "label": "6 AM",
+          "value": 493
+        },
+        {
+          "label": "7 AM",
+          "value": 525
+        },
+        {
+          "label": "8 AM",
+          "value": 788
+        },
+        {
+          "label": "9 AM",
+          "value": 758
+        },
+        {
+          "label": "10 AM",
+          "value": 671
+        },
+        {
+          "label": "11 AM",
+          "value": 718
+        },
+        {
+          "label": "12 PM",
+          "value": 596
+        },
+        {
+          "label": "1 PM",
+          "value": 573
+        },
+        {
+          "label": "2 PM",
+          "value": 587
+        },
+        {
+          "label": "3 PM",
+          "value": 575
+        },
+        {
+          "label": "4 PM",
+          "value": 648
+        },
+        {
+          "label": "5 PM",
+          "value": 118
+        }
+      ],
+      "hourlyNote": "Steady afternoon volume as conservative and progressive accounts alike traded blame for the stalled defense bill.",
+      "sources": [
+        {
+          "title": "Trump Claims Democrats Gave Iran a 'Hope Certificate' After 56-42 Senate Vote on $1.15 Trillion Defence Bill",
+          "site": "IBTimes UK",
+          "date": "Dec 22, 2026",
+          "href": "https://www.ibtimes.co.uk/trump-democrats-iran-defence-bill-senate-setback-1840241"
+        },
+        {
+          "title": "Congress fails to pass annual Pentagon policy bill, ending 65-year streak",
+          "site": "Stars and Stripes",
+          "date": "Dec 21, 2026",
+          "href": "https://www.stripes.com/theaters/us/2026-12-21/defense-policy-bill-not-yet-adopted-23825154.html"
+        },
+        {
+          "title": "Senate kills Pentagon bill as Dems rebuff last-minute push",
+          "site": "Politico",
+          "date": "Dec 20, 2026",
+          "href": "https://www.politico.com/news/2026/12/20/senate-dems-block-last-minute-push-to-pass-pentagon-bill-01222117"
+        },
+        {
+          "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+          "site": "Al Jazeera",
+          "date": "Dec 20, 2026",
+          "href": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak"
+        },
+        {
+          "title": "US Senate blocks defense policy bill; approves FISA renewal",
+          "site": "Reuters",
+          "date": "Dec 20, 2026",
+          "href": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/"
+        },
+        {
+          "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+          "site": "Reuters",
+          "date": "Dec 19, 2026",
+          "href": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/"
+        },
+        {
+          "title": "Senate wraps up votes for the year, leaving defense bill behind",
+          "site": "Politico",
+          "date": "Dec 20, 2026",
+          "href": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122"
+        },
+        {
+          "title": "Senate sinks $1.15 trillion defense bill",
+          "site": "The Hill",
+          "date": "Dec 20, 2026",
+          "href": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+        },
+        {
+          "title": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump",
+          "site": "Fox News",
+          "date": "Dec 20, 2026",
+          "href": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump"
+        },
+        {
+          "title": "Trump says defense bill setback will cost lives as Iran war continues",
+          "site": "CNBC",
+          "date": "Dec 22, 2026",
+          "href": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+        },
+        {
+          "title": "Congress Fails to Pass Defense Bill for First Time in 65 Years, Republicans Push for Post-Christmas Return",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135479971871375530"
+        },
+        {
+          "title": "U.S. Issues Global Alert for Iran-Backed Attacks After Kuwait Strikes",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135438733801324688"
+        }
+      ]
+    },
+    {
+      "id": "cuba-invasion-rhetoric",
+      "title": "'Could an invasion be coming?' — Pentagon Cuba planning and Trump's 'failed nation' threat spark new-war alarm",
+      "side": "Far Left",
+      "momentum": 72,
+      "volumeIndex": 97,
+      "accelIndex": 33,
+      "coverageIndex": 70,
+      "posts24h": 20753,
+      "posts7d": 147072,
+      "priorDailyAvg": 21053.2,
+      "accel": 0.99,
+      "outlets": 8,
+      "trendingUS": false,
+      "query": "Cuba (invasion OR invade OR Trump OR Rubio OR military OR \"failed nation\") lang:en",
+      "sentiment": "Alarmed / anti-war",
+      "sentimentNote": "Relevancy-sorted original posts (Dec 18–19) mix anti-war outrage over reported Pentagon and JSOC planning for a Venezuela-style Cuba operation with viral 'HIGH ALERT' rumors about Guantánamo troop movements and fact-checking pushback clarifying no invasion order has been given.",
+      "summary": "Anti-interventionist alarm over Pentagon Cuba planning and Trump's 'failed nation' threat stayed near 21,000 posts in 24 hours (20,753 vs. 21,707 this morning, 0.99x acceleration), keeping foreign-entanglement fears near the top of Far-Left X discourse.",
+      "talkingPoints": [
+        "After the January 2026 Maduro raid in Venezuela and an ongoing war in Iran, the Trump Pentagon and Marco Rubio are openly drawing up regime-change plans for Cuba without congressional authorization.",
+        "Deploying extra troops to Guantánamo and tightening an oil blockade while calling Cuba a 'failed nation' is textbook pre-war escalation.",
+        "The 'no new wars' president is using foreign military adventures to distract from midterm losses and the Epstein veto override."
+      ],
+      "amplifiers": "Anti-war progressive commentators, Latin America policy journalists, breaking-news X aggregators, and Cuban-exile hawks cheering regime-change rhetoric from the opposite side.",
+      "whyItWorks": "It hits Trump on his own signature 'no new wars' brand while connecting directly to a real precedent voters already saw in 2026 (the Maduro capture in Venezuela) and the unpopular Iran conflict.",
+      "audience": "Anti-war leftists, progressive Democrats, Latin America watchers, and war-weary independents skeptical of new military entanglements.",
+      "counter": "Stick to what is verified: the Pentagon routinely updates contingency plans, and while troops are deploying to Guantánamo for exercises and rhetoric is sharp, no military order has been issued — and analysts note the ongoing Iran conflict constrains a major new operation. Demand congressional war-powers oversight without amplifying unverified 'imminent invasion' panic posts.",
+      "factChecks": [
+        {
+          "claim": "The U.S. is on the verge of launching a holiday-season military invasion of Cuba.",
+          "rating": "Context / Unconfirmed",
+          "detail": "PolitiFact reported that while Trump called Cuba a 'failed nation' and the Pentagon is sending additional troops to Guantánamo for exercises, no invasion order exists; analysts say a narrow Venezuela-style action is plausible in coming weeks, though the ongoing Iran war could deter a major intervention.",
+          "href": "https://politifact.com/article/2026/dec/18/cuba-trump-us-invasion-military-intervention/",
+          "outlet": "PolitiFact"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 3161
+        },
+        {
+          "label": "Dec 17",
+          "value": 14146
+        },
+        {
+          "label": "Dec 18",
+          "value": 23890
+        },
+        {
+          "label": "Dec 19",
+          "value": 23819
+        },
+        {
+          "label": "Dec 20",
+          "value": 24802
+        },
+        {
+          "label": "Dec 21",
+          "value": 22961
+        },
+        {
+          "label": "Dec 22",
+          "value": 21394
+        },
+        {
+          "label": "Dec 23*",
+          "value": 12899
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 1168
+        },
+        {
+          "label": "7 PM",
+          "value": 1756
+        },
+        {
+          "label": "8 PM",
+          "value": 1532
+        },
+        {
+          "label": "9 PM",
+          "value": 1214
+        },
+        {
+          "label": "10 PM",
+          "value": 1178
+        },
+        {
+          "label": "11 PM",
+          "value": 1006
+        },
+        {
+          "label": "12 AM",
+          "value": 820
+        },
+        {
+          "label": "1 AM",
+          "value": 640
+        },
+        {
+          "label": "2 AM",
+          "value": 561
+        },
+        {
+          "label": "3 AM",
+          "value": 556
+        },
+        {
+          "label": "4 AM",
+          "value": 425
+        },
+        {
+          "label": "5 AM",
+          "value": 463
+        },
+        {
+          "label": "6 AM",
+          "value": 528
+        },
+        {
+          "label": "7 AM",
+          "value": 590
+        },
+        {
+          "label": "8 AM",
+          "value": 819
+        },
+        {
+          "label": "9 AM",
+          "value": 825
+        },
+        {
+          "label": "10 AM",
+          "value": 823
+        },
+        {
+          "label": "11 AM",
+          "value": 783
+        },
+        {
+          "label": "12 PM",
+          "value": 758
+        },
+        {
+          "label": "1 PM",
+          "value": 971
+        },
+        {
+          "label": "2 PM",
+          "value": 946
+        },
+        {
+          "label": "3 PM",
+          "value": 999
+        },
+        {
+          "label": "4 PM",
+          "value": 1163
+        },
+        {
+          "label": "5 PM",
+          "value": 229
+        }
+      ],
+      "hourlyNote": "Consistent afternoon flow alongside broader Middle East and Western Hemisphere escalation anxieties.",
+      "sources": [
+        {
+          "title": "Cuba fires back at Trump's toppling threats with 'hell on Earth' warning",
+          "site": "South China Morning Post",
+          "date": "Dec 20, 2026",
+          "href": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning"
+        },
+        {
+          "title": "Cuba 'ready for dialogue', ambassador to UN says",
+          "site": "Al Jazeera",
+          "date": "Dec 20, 2026",
+          "href": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+        },
+        {
+          "title": "X News: Pentagon Reviews Military Options Targeting Cuba Amid Rising Tensions",
+          "site": "X",
+          "date": "Dec 19, 2026",
+          "href": "https://x.com/i/trending/2134345994330677327"
+        },
+        {
+          "title": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials",
+          "site": "ABC News",
+          "date": "Dec 18, 2026",
+          "href": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930"
+        },
+        {
+          "title": "As US rhetoric against Cuba rises, could an invasion be coming?",
+          "site": "PolitiFact",
+          "date": "Dec 18, 2026",
+          "href": "https://politifact.com/article/2026/dec/18/cuba-trump-us-invasion-military-intervention/"
+        },
+        {
+          "title": "Trump could authorize military action against Cuba this month",
+          "site": "Miami Herald",
+          "date": "Dec 18, 2026",
+          "href": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318523440.html"
+        },
+        {
+          "title": "US Military Plans to Remove Cuba's Leadership Draw Scrutiny as Threats of New War Escalate",
+          "site": "Military.com",
+          "date": "Dec 18, 2026",
+          "href": "https://www.military.com/us-military-plans-to-remove-cuba-leadership-draw-scrutiny-threats-new-war-escalate"
+        }
+      ]
+    },
+    {
+      "id": "alaska-senate-peltola-lawsuit",
+      "title": "Appeals Court Dismisses Trump DOJ Lawsuit Over Mary Peltola's Alaska Senate Win",
+      "side": "Far Left",
+      "outlets": 6,
+      "trendingUS": false,
+      "sentiment": "Vindicated / mocking",
+      "sentimentNote": "Progressives and pro-democracy accounts are celebrating a unanimous defeat for Trump's DOJ by a panel of three Republican-appointed judges—including two Trump appointees—while mocking GOP midterm losses.",
+      "summary": "Celebration on the Left and grumbling on the Right over the appeals court dismissing the Trump DOJ lawsuit challenging Mary Peltola's Alaska Senate win eased from 2,826 to 1,956 posts in 24h (2.21x acceleration).",
+      "talkingPoints": [
+        "Emphasize that three Republican-appointed appellate judges—including two Trump appointees—shut down the DOJ's attempt to overturn or erase its defeat in Alaska.",
+        "Frame the lawsuit as one of the administration's most extraordinary attempts to use the Justice Department to interfere in a certified Senate election.",
+        "Link the Alaska loss to broader 2026 GOP midterm setbacks in red-leaning states."
+      ],
+      "amplifiers": "Voting-rights accounts, Democracy Docket, progressive legal commentators, and Democratic celebration threads.",
+      "whyItWorks": "A defeat handed down by Trump's own judicial appointees strips away the 'partisan judge' defense and gives critics a clean, verifiable rule-of-law win right before the new Congress is sworn in.",
+      "audience": "Pro-democracy voters, legal-news followers, and energized Democrats celebrating the incoming Senate majority.",
+      "counter": "Keep the spotlight on institutional accountability rather than gloating: voters in Alaska chose Mary Peltola, conservative appellate judges enforced the law, and Congress should pass durable guardrails preventing future DOJ politicization of certified elections.",
+      "factChecks": [],
+      "hourlyNote": "Gradual afternoon cool-down after Tuesday's appeals court ruling.",
+      "sources": [
+        {
+          "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+          "site": "The Washington Post",
+          "date": "Dec 21, 2026",
+          "href": "https://www.washingtonpost.com/politics/2026/12/21/alaska-senate-peltola-sullivan-lawsuit-certification/1e400c8e-fda7-11f1-80de-af242cb53285_story.html"
+        },
+        {
+          "title": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
+          "site": "PBS News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race"
+        },
+        {
+          "title": "Court refuses to vacate ruling against DOJ in Alaska election case",
+          "site": "UPI",
+          "date": "Dec 22, 2026",
+          "href": "https://www.upi.com/Top_News/US/2026/12/22/appeals-court-Trump-ruling-Alaska-lawsuit/5331797928930/"
+        },
+        {
+          "title": "Trump DOJ fails to erase its defeat in Alaska election interference case",
+          "site": "Democracy Docket",
+          "date": "Dec 22, 2026",
+          "href": "https://www.democracydocket.com/news-alerts/trump-doj-fails-to-erase-its-defeat-in-alaska-election-interference-case/"
+        }
+      ],
+      "query": "(Peltola OR Alaska) (Trump OR lawsuit OR \"appeals court\" OR Senate OR dismissed) lang:en",
+      "posts24h": 1956,
+      "posts7d": 7268,
+      "priorDailyAvg": 885.3,
+      "accel": 2.21,
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 925
+        },
+        {
+          "label": "Dec 17",
+          "value": 1221
+        },
+        {
+          "label": "Dec 18",
+          "value": 143
+        },
+        {
+          "label": "Dec 19",
+          "value": 164
+        },
+        {
+          "label": "Dec 20",
+          "value": 287
+        },
+        {
+          "label": "Dec 21",
+          "value": 674
+        },
+        {
+          "label": "Dec 22",
+          "value": 2708
+        },
+        {
+          "label": "Dec 23*",
+          "value": 1146
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 149
+        },
+        {
+          "label": "7 PM",
+          "value": 151
+        },
+        {
+          "label": "8 PM",
+          "value": 139
+        },
+        {
+          "label": "9 PM",
+          "value": 148
+        },
+        {
+          "label": "10 PM",
+          "value": 119
+        },
+        {
+          "label": "11 PM",
+          "value": 104
+        },
+        {
+          "label": "12 AM",
+          "value": 99
+        },
+        {
+          "label": "1 AM",
+          "value": 62
+        },
+        {
+          "label": "2 AM",
+          "value": 46
+        },
+        {
+          "label": "3 AM",
+          "value": 51
+        },
+        {
+          "label": "4 AM",
+          "value": 33
+        },
+        {
+          "label": "5 AM",
+          "value": 51
+        },
+        {
+          "label": "6 AM",
+          "value": 42
+        },
+        {
+          "label": "7 AM",
+          "value": 55
+        },
+        {
+          "label": "8 AM",
+          "value": 79
+        },
+        {
+          "label": "9 AM",
+          "value": 69
+        },
+        {
+          "label": "10 AM",
+          "value": 108
+        },
+        {
+          "label": "11 AM",
+          "value": 111
+        },
+        {
+          "label": "12 PM",
+          "value": 90
+        },
+        {
+          "label": "1 PM",
+          "value": 69
+        },
+        {
+          "label": "2 PM",
+          "value": 75
+        },
+        {
+          "label": "3 PM",
+          "value": 59
+        },
+        {
+          "label": "4 PM",
+          "value": 40
+        },
+        {
+          "label": "5 PM",
+          "value": 7
+        }
+      ],
+      "momentum": 71,
+      "volumeIndex": 74,
+      "accelIndex": 74,
+      "coverageIndex": 60
+    },
+    {
+      "id": "eric-trump-charity-maralago",
+      "title": "'Cashing in on children with cancer' — Forbes reveals Mar-a-Lago billed Eric Trump's charity $232,000 despite '100% free' pledge",
+      "side": "Far Left",
+      "momentum": 70,
+      "volumeIndex": 73,
+      "accelIndex": 70,
+      "coverageIndex": 60,
+      "posts24h": 1919,
+      "posts7d": 7391,
+      "priorDailyAvg": 912,
+      "accel": 2.1,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "(\"Eric Trump\" OR Curetivity) (\"Mar-a-Lago\" OR charity OR 232000 OR \"232,000\" OR Forbes OR cancer) lang:en",
+      "sentiment": "Outraged / disgusted",
+      "sentimentNote": "High-engagement posts from progressive and anti-Trump accounts express visceral disgust, juxtaposing Eric Trump's 2017 '100% free of charge' quote with the $232,000 Mar-a-Lago invoice uncovered in tax filings.",
+      "summary": "Anti-Trump outrage over Forbes's report that Mar-a-Lago billed Eric Trump's charity $232,000 despite a '100% free' pledge gained momentum Wednesday afternoon, rising 19% since morning (1,616 → 1,919 posts in 24h, 2.10x acceleration).",
+      "talkingPoints": [
+        "Tax filings show Mar-a-Lago billed Curetivity $232,000 in 2025 — the largest single-year payment on record — directly contradicting Eric Trump's 2017 pledge of '100% free' venue use.",
+        "Roughly $900,000 in donor money intended for children with cancer has flowed into Trump-owned properties over the charity's history.",
+        "The timing — breaking the exact same afternoon Trump hosted a Mar-a-Lago event boasting about 'helping kids' through Trump Accounts — makes the self-dealing contrast devastating."
+      ],
+      "amplifiers": "Forbes investigative reporters, progressive commentators, anti-Trump watchdog accounts, The Daily Beast, Raw Story, and The Independent.",
+      "whyItWorks": "Self-dealing off a pediatric cancer charity is one of the few corruption stories that requires zero legal jargon to feel morally indefensible, and the exact $232,000 figure from tax filings is ironclad.",
+      "audience": "Suburban swing voters, mainstream anti-corruption audiences, and progressive online networks.",
+      "counter": "Tie the Forbes tax-filing facts directly to the incoming Democratic House Oversight agenda and to today's Mar-a-Lago Trump Accounts PR event: real accountability means enforcing nonprofit self-dealing rules, not letting public office turn private clubs into profit centers.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 11
+        },
+        {
+          "label": "Dec 17",
+          "value": 151
+        },
+        {
+          "label": "Dec 18",
+          "value": 156
+        },
+        {
+          "label": "Dec 19",
+          "value": 8
+        },
+        {
+          "label": "Dec 20",
+          "value": 2
+        },
+        {
+          "label": "Dec 21",
+          "value": 3699
+        },
+        {
+          "label": "Dec 22",
+          "value": 1852
+        },
+        {
+          "label": "Dec 23*",
+          "value": 1512
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 73
+        },
+        {
+          "label": "7 PM",
+          "value": 53
+        },
+        {
+          "label": "8 PM",
+          "value": 83
+        },
+        {
+          "label": "9 PM",
+          "value": 94
+        },
+        {
+          "label": "10 PM",
+          "value": 64
+        },
+        {
+          "label": "11 PM",
+          "value": 40
+        },
+        {
+          "label": "12 AM",
+          "value": 30
+        },
+        {
+          "label": "1 AM",
+          "value": 24
+        },
+        {
+          "label": "2 AM",
+          "value": 31
+        },
+        {
+          "label": "3 AM",
+          "value": 20
+        },
+        {
+          "label": "4 AM",
+          "value": 23
+        },
+        {
+          "label": "5 AM",
+          "value": 20
+        },
+        {
+          "label": "6 AM",
+          "value": 33
+        },
+        {
+          "label": "7 AM",
+          "value": 68
+        },
+        {
+          "label": "8 AM",
+          "value": 78
+        },
+        {
+          "label": "9 AM",
+          "value": 98
+        },
+        {
+          "label": "10 AM",
+          "value": 106
+        },
+        {
+          "label": "11 AM",
+          "value": 118
+        },
+        {
+          "label": "12 PM",
+          "value": 182
+        },
+        {
+          "label": "1 PM",
+          "value": 193
+        },
+        {
+          "label": "2 PM",
+          "value": 151
+        },
+        {
+          "label": "3 PM",
+          "value": 167
+        },
+        {
+          "label": "4 PM",
+          "value": 142
+        },
+        {
+          "label": "5 PM",
+          "value": 28
+        }
+      ],
+      "hourlyNote": "Picked up fresh afternoon traction as progressive accounts paired the Forbes charity report with Jamie Raskin's looming House corruption probes.",
+      "sources": [
+        {
+          "title": "Mar-a-Lago Charged Eric Trump's Kids-Cancer Charity $232,000 Last Year",
+          "site": "Forbes",
+          "date": "Dec 21, 2026",
+          "href": "https://www.forbes.com/sites/danalexander/2026/12/21/trumps-club-charged-his-sons-kids-cancer-charity-232000-last-year/"
+        },
+        {
+          "title": "Trump's Eye-Popping Bill to Kids' Cancer Charity Exposed",
+          "site": "The Daily Beast",
+          "date": "Dec 21, 2026",
+          "href": "https://www.thedailybeast.com/trumps-eye-popping-bill-to-kids-cancer-charity-exposed"
+        },
+        {
+          "title": "Curious Mar-a-Lago payments from Eric Trump's kids-cancer charity flagged in new report",
+          "site": "Raw Story",
+          "date": "Dec 21, 2026",
+          "href": "https://www.rawstory.com/eric-trump-cancer-charity/"
+        },
+        {
+          "title": "Mar-a-Lago Charged Eric Trump's Charity $232,000 for 2025 Events",
+          "site": "X News",
+          "date": "Dec 21, 2026",
+          "href": "https://x.com/i/trending/2135016440180957465"
+        },
+        {
+          "title": "Eric Trump Charity Paid Mar-a-Lago $232,000 Amid Nazi-Era Family Revelations",
+          "site": "X News",
+          "date": "Dec 21, 2026",
+          "href": "https://x.com/i/trending/2135012069980373395"
+        }
+      ]
+    },
+    {
+      "id": "melania-massie-epstein",
+      "title": "'Your accusations and innuendo are lies' — Melania Trump torches Rep. Thomas Massie over Epstein files claim as MAGA rallies",
+      "side": "Right",
+      "momentum": 69,
+      "volumeIndex": 98,
+      "accelIndex": 21,
+      "coverageIndex": 70,
+      "posts24h": 23945,
+      "posts7d": 248697,
+      "priorDailyAvg": 37458.7,
+      "accel": 0.64,
+      "outlets": 9,
+      "trendingUS": false,
+      "query": "(Melania OR FLOTUS) (Massie OR Epstein OR \"Theo Von\" OR lies OR apology) lang:en",
+      "sentiment": "Furious / retaliatory",
+      "sentimentNote": "Relevancy-sorted posts from 2–5 PM ET Saturday are overwhelmingly pro-Melania MAGA accounts calling Massie a 'traitor' and 'RINO' and urging defamation suits, with a smaller counter-current backing Massie's Epstein transparency push.",
+      "summary": "Still the second-highest raw volume query on X at 23,945 posts in 24 hours (down 28% from 33,470 this morning, 0.64x acceleration) as MAGA loyalists continued amplifying Melania Trump's rare public rebuke of Rep. Thomas Massie's Theo Von podcast Epstein comments.",
+      "talkingPoints": [
+        "Massie went on 'Meet the Press' Sunday, refused to apologize to Melania Trump, and admitted his veto-shielding insinuation came from unverified urging rather than proof — confirming MAGA's 'baseless lies' frame.",
+        "Melania's demand ('Quote a single passage') still has no documentary answer from Massie, turning a GOP defector's podcast jab into a loyalty test.",
+        "Massie teasing a 2028 presidential run on NBC after attacking the First Lady is being cast by MAGA influencers as clout-chasing from a lame-duck critic.",
+        "Counter-frame from Massie and critics: Trump's veto of the Epstein Files Transparency Act II and Melania's fierce pushback keep the underlying files front and center."
+      ],
+      "amplifiers": "Melania Trump (@MELANIATRUMP / @FLOTUS), Gateway Pundit, Catturd, Townhall, Fox News, New York Post, and high-engagement MAGA influencers.",
+      "whyItWorks": "Going after a First Lady without citing a single document lets MAGA flip a bruising Epstein veto override into a clean 'put up or shut up' loyalty test against one of Trump's loudest GOP critics.",
+      "audience": "Core MAGA voters, Trump loyalists angry at Republican defectors over the Epstein override, and conservative media audiences.",
+      "counter": "Separate Massie's unsubstantiated podcast speculation from the bipartisan law Congress just passed over Trump's veto: nobody needs to smear Melania to demand full DOJ compliance with the Epstein Files Transparency Act II, and MAGA is using Massie's overreach to distract from why Trump tried to veto disclosure in the first place.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 318
+        },
+        {
+          "label": "Dec 17",
+          "value": 14970
+        },
+        {
+          "label": "Dec 18",
+          "value": 15984
+        },
+        {
+          "label": "Dec 19",
+          "value": 70100
+        },
+        {
+          "label": "Dec 20",
+          "value": 64722
+        },
+        {
+          "label": "Dec 21",
+          "value": 33569
+        },
+        {
+          "label": "Dec 22",
+          "value": 34758
+        },
+        {
+          "label": "Dec 23*",
+          "value": 14276
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 2064
+        },
+        {
+          "label": "7 PM",
+          "value": 1850
+        },
+        {
+          "label": "8 PM",
+          "value": 1628
+        },
+        {
+          "label": "9 PM",
+          "value": 1548
+        },
+        {
+          "label": "10 PM",
+          "value": 1447
+        },
+        {
+          "label": "11 PM",
+          "value": 1132
+        },
+        {
+          "label": "12 AM",
+          "value": 918
+        },
+        {
+          "label": "1 AM",
+          "value": 753
+        },
+        {
+          "label": "2 AM",
+          "value": 711
+        },
+        {
+          "label": "3 AM",
+          "value": 641
+        },
+        {
+          "label": "4 AM",
+          "value": 609
+        },
+        {
+          "label": "5 AM",
+          "value": 561
+        },
+        {
+          "label": "6 AM",
+          "value": 652
+        },
+        {
+          "label": "7 AM",
+          "value": 833
+        },
+        {
+          "label": "8 AM",
+          "value": 945
+        },
+        {
+          "label": "9 AM",
+          "value": 978
+        },
+        {
+          "label": "10 AM",
+          "value": 915
+        },
+        {
+          "label": "11 AM",
+          "value": 920
+        },
+        {
+          "label": "12 PM",
+          "value": 766
+        },
+        {
+          "label": "1 PM",
+          "value": 926
+        },
+        {
+          "label": "2 PM",
+          "value": 838
+        },
+        {
+          "label": "3 PM",
+          "value": 1074
+        },
+        {
+          "label": "4 PM",
+          "value": 1063
+        },
+        {
+          "label": "5 PM",
+          "value": 173
+        }
+      ],
+      "hourlyNote": "Volume tapered steadily through Wednesday afternoon while remaining above 23K posts over the rolling 24-hour window.",
+      "sources": [
+        {
+          "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+          "site": "Reuters",
+          "date": "Dec 19, 2026",
+          "href": "https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/"
+        },
+        {
+          "title": "Thomas Massie refuses to apologise to Melania Trump over Epstein files claim",
+          "site": "PinkNews",
+          "date": "Dec 20, 2026",
+          "href": "https://www.thepinknews.com/2026/12/20/massie-melania-epstein-files-2026/"
+        },
+        {
+          "title": "Melania Trump demands apology from Massie over Epstein allegations",
+          "site": "UPI",
+          "date": "Dec 19, 2026",
+          "href": "https://www.upi.com/Top_News/US/2026/12/19/melania-trump-apology-thomas-massie-jeffrey-epstein/8891797728555/"
+        },
+        {
+          "title": "Massie doesn't apologize for Melania Trump, Epstein files comments",
+          "site": "Cincinnati Enquirer",
+          "date": "Dec 20, 2026",
+          "href": "https://www.cincinnati.com/story/news/politics/2026/12/20/thomas-massie-melania-trump-epstein-files-meet-press/93321185007/"
+        },
+        {
+          "title": "Massie teases 2028 run, continues Melania Trump criticism",
+          "site": "USA Today",
+          "date": "Dec 20, 2026",
+          "href": "https://www.usatoday.com/story/news/politics/2026/12/20/thomas-massie-melania-trump-epstein-files-meet-press/93319855007/"
+        }
+      ]
+    },
+    {
+      "id": "farm-bill-snap-order",
+      "title": "NEW: '2026 Farm Bill' trends #37 on U.S. X as Trump signs $1.4T law, issues SNAP fraud repayment order, and teases 'We'll run again'",
+      "side": "Right",
+      "sentiment": "Mixed / triumphant & fractious",
+      "sentimentNote": "MAGA and ag-state accounts are celebrating Trump signing the first five-year Farm Bill since 2018 alongside a tough executive order forcing states to repay SNAP fraud losses, while America First hardliners blast Sen. John Boozman for dropping a China farmland ban and critics seize on Trump's 'We'll run again' remark.",
+      "summary": "President Trump signed the $1.4 trillion five-year 2026 Farm Bill at Mar-a-Lago on Wednesday alongside an executive order requiring states to repay SNAP benefits lost to fraud or negligence (banning self-attestation and tightening ID/immigration checks), pushing '2026 Farm Bill' to #37 on U.S. X trends (3,541 posts in 24h). The signing also sparked a Right-wing revolt against Sen. John Boozman over the dropped China farmland ban, a viral clip of Trump teasing 'We'll run again,' and a FactCheck.org check on Hakeem Jeffries's SNAP claims.",
+      "talkingPoints": [
+        "Trump delivered the first full five-year Farm Bill since 2018 — locking in E15 fuel expansion, bigger farm loans, and crop supports — while signing an executive order holding states financially liable for SNAP fraud.",
+        "America First accounts are slamming Senate Ag Chair John Boozman after the final bill dropped a proposed ban on China and foreign adversaries buying U.S. farmland in favor of disclosures and CFIUS reviews.",
+        "A Mar-a-Lago clip of Trump joking 'We'll run again' after signing the bill immediately went viral across both MAGA booster feeds and anti-Trump accounts warning about third-term talk.",
+        "FactCheck.org flagged incoming Speaker Hakeem Jeffries for exaggerating how many Americans were 'on the verge of losing' SNAP benefits when touting the bill's two-year delay on SNAP cuts."
+      ],
+      "amplifiers": "White House rapid-response accounts, agricultural trade groups, America First border/China hawks, UPI/Boston Globe political reporters, and FactCheck.org.",
+      "whyItWorks": "It bundles rural kitchen-table economics (farmers, E15), a culture-war welfare crackdown (SNAP fraud/immigration checks), China-farmland nationalism, and a viral Trump third-term tease in a single event.",
+      "audience": "Rural and farm-state voters, MAGA economic populists, welfare-reform conservatives, and anti-Trump political watchers.",
+      "counter": "Cut through the Mar-a-Lago spectacle: highlight that the bipartisan bill actually delays SNAP cuts for two years (contradicting hardline claims), note that Republicans themselves dropped the China farmland ban, and treat 'We'll run again' as classic distraction bait.",
+      "factChecks": [
+        {
+          "claim": "House Democratic Leader Hakeem Jeffries claimed millions of Americans were 'on the verge of losing' SNAP benefits without the Farm Bill's delay.",
+          "rating": "Exaggerated",
+          "detail": "FactCheck.org found Jeffries overstated the number of recipients immediately facing benefit loss, noting that the state cost-sharing and administrative changes being delayed would not have abruptly cut off everyone cited in his framing.",
+          "href": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
+          "outlet": "FactCheck.org"
+        }
+      ],
+      "hourlyNote": "Volume jumped Wednesday afternoon ET during Trump's Mar-a-Lago signing ceremony and accompanying SNAP executive order announcement.",
+      "sources": [
+        {
+          "title": "Trump signs farm bill into law",
+          "site": "UPI",
+          "date": "Dec 23, 2026",
+          "href": "https://www.upi.com/Top_News/US/2026/12/23/Trump-signs-farm-bill-into-law/3661798061690/"
+        },
+        {
+          "title": "Trump Signs Farm Bill: USDA on E15, Loans and SNAP Order",
+          "site": "American Ag Network",
+          "date": "Dec 23, 2026",
+          "href": "https://www.americanagnetwork.com/2026/12/23/trump-to-sign-farm-bill-wednesday-as-usda-touts-e15-bigger-loans-and-certainty/"
+        },
+        {
+          "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were 'On the Verge of Losing' SNAP",
+          "site": "FactCheck.org",
+          "date": "Dec 2026",
+          "href": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/"
+        }
+      ],
+      "momentum": 66,
+      "volumeIndex": 79,
+      "accelIndex": 20,
+      "coverageIndex": 100,
+      "posts24h": 3541,
+      "posts7d": 39131,
+      "priorDailyAvg": 5931.7,
+      "accel": 0.6,
+      "outlets": 7,
+      "trendingUS": true,
+      "query": "(\"Farm Bill\" OR \"2026 Farm Bill\") (Trump OR SNAP OR fraud OR Boozman OR China OR E15) lang:en",
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 2046
+        },
+        {
+          "label": "Dec 17",
+          "value": 5653
+        },
+        {
+          "label": "Dec 18",
+          "value": 15486
+        },
+        {
+          "label": "Dec 19",
+          "value": 8085
+        },
+        {
+          "label": "Dec 20",
+          "value": 1639
+        },
+        {
+          "label": "Dec 21",
+          "value": 1657
+        },
+        {
+          "label": "Dec 22",
+          "value": 1327
+        },
+        {
+          "label": "Dec 23*",
+          "value": 3238
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 87
+        },
+        {
+          "label": "7 PM",
+          "value": 58
+        },
+        {
+          "label": "8 PM",
+          "value": 43
+        },
+        {
+          "label": "9 PM",
+          "value": 30
+        },
+        {
+          "label": "10 PM",
+          "value": 45
+        },
+        {
+          "label": "11 PM",
+          "value": 40
+        },
+        {
+          "label": "12 AM",
+          "value": 23
+        },
+        {
+          "label": "1 AM",
+          "value": 15
+        },
+        {
+          "label": "2 AM",
+          "value": 9
+        },
+        {
+          "label": "3 AM",
+          "value": 11
+        },
+        {
+          "label": "4 AM",
+          "value": 13
+        },
+        {
+          "label": "5 AM",
+          "value": 12
+        },
+        {
+          "label": "6 AM",
+          "value": 24
+        },
+        {
+          "label": "7 AM",
+          "value": 42
+        },
+        {
+          "label": "8 AM",
+          "value": 75
+        },
+        {
+          "label": "9 AM",
+          "value": 135
+        },
+        {
+          "label": "10 AM",
+          "value": 175
+        },
+        {
+          "label": "11 AM",
+          "value": 283
+        },
+        {
+          "label": "12 PM",
+          "value": 278
+        },
+        {
+          "label": "1 PM",
+          "value": 374
+        },
+        {
+          "label": "2 PM",
+          "value": 291
+        },
+        {
+          "label": "3 PM",
+          "value": 379
+        },
+        {
+          "label": "4 PM",
+          "value": 773
+        },
+        {
+          "label": "5 PM",
+          "value": 326
+        }
+      ]
+    },
+    {
+      "id": "oust-thune-save-act",
+      "title": "MAGA backlash against John Thune intensifies as 119th Congress closes with 164 laws — fewest since the Civil War",
+      "side": "Right",
+      "momentum": 65,
+      "volumeIndex": 79,
+      "accelIndex": 37,
+      "coverageIndex": 70,
+      "posts24h": 3534,
+      "posts7d": 22443,
+      "priorDailyAvg": 3151.5,
+      "accel": 1.12,
+      "outlets": 8,
+      "trendingUS": false,
+      "query": "Thune (\"SAVE Act\" OR \"SAVE America Act\" OR oust OR resign OR replace OR leadership OR Heritage OR \"164\" OR \"Civil War\") lang:en",
+      "sentiment": "Furious & mutinous",
+      "sentimentNote": "Relevancy-sorted sample of original posts is overwhelmingly hostile toward Senate Majority Leader John Thune from the populist right, furious that he told Fox News voters 'have to move on' from the SAVE America Act and dismissed Heritage Foundation President Kevin Roberts as 'ill-informed' and 'irrelevant.'",
+      "summary": "Conservative fury at Senate Majority Leader John Thune over the 119th Congress passing just 164 public laws (fewest since the Civil War) and adjourning without the NDAA held steady at 3,534 posts in 24h (1.12x acceleration), reinforced by fresh X News coverage Wednesday afternoon.",
+      "talkingPoints": [
+        "John Thune sat on hundreds of House-passed conservative bills and refused to force a talking filibuster to pass the SAVE America Act before losing the majority.",
+        "Telling Republican voters to 'move on' and insulting the Heritage Foundation proves Senate GOP leadership is out of touch with the base that elected them.",
+        "Senate Republicans need a wartime leader who fights for election integrity instead of cutting deals with Democrats."
+      ],
+      "amplifiers": "Heritage Foundation President Kevin Roberts, Sen. Mike Lee's base allies, MAGA influencers, and populist-right media.",
+      "whyItWorks": "After a bruising midterm loss, populist conservatives need a clear institutional scapegoat; attacking 'weak Senate leadership' channels base anger without blaming Trump directly while keeping election-integrity turnout rhetoric hot.",
+      "audience": "Populist-right activists, Heritage-aligned conservatives, and MAGA voters frustrated by legislative gridlock in the outgoing 119th Congress.",
+      "counter": "Note that noncitizen voting in federal elections is already illegal and vanishingly rare, and that the Senate held multiple procedural votes on SAVE Act measures that failed to reach 60 votes—meaning the 'oust Thune' fight is mostly an intra-GOP power struggle over who takes the blame for the midterms.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 249
+        },
+        {
+          "label": "Dec 17",
+          "value": 2110
+        },
+        {
+          "label": "Dec 18",
+          "value": 1801
+        },
+        {
+          "label": "Dec 19",
+          "value": 4091
+        },
+        {
+          "label": "Dec 20",
+          "value": 4381
+        },
+        {
+          "label": "Dec 21",
+          "value": 3485
+        },
+        {
+          "label": "Dec 22",
+          "value": 4318
+        },
+        {
+          "label": "Dec 23*",
+          "value": 2008
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 128
+        },
+        {
+          "label": "7 PM",
+          "value": 128
+        },
+        {
+          "label": "8 PM",
+          "value": 200
+        },
+        {
+          "label": "9 PM",
+          "value": 411
+        },
+        {
+          "label": "10 PM",
+          "value": 429
+        },
+        {
+          "label": "11 PM",
+          "value": 230
+        },
+        {
+          "label": "12 AM",
+          "value": 125
+        },
+        {
+          "label": "1 AM",
+          "value": 95
+        },
+        {
+          "label": "2 AM",
+          "value": 55
+        },
+        {
+          "label": "3 AM",
+          "value": 46
+        },
+        {
+          "label": "4 AM",
+          "value": 51
+        },
+        {
+          "label": "5 AM",
+          "value": 62
+        },
+        {
+          "label": "6 AM",
+          "value": 91
+        },
+        {
+          "label": "7 AM",
+          "value": 133
+        },
+        {
+          "label": "8 AM",
+          "value": 179
+        },
+        {
+          "label": "9 AM",
+          "value": 184
+        },
+        {
+          "label": "10 AM",
+          "value": 170
+        },
+        {
+          "label": "11 AM",
+          "value": 174
+        },
+        {
+          "label": "12 PM",
+          "value": 178
+        },
+        {
+          "label": "1 PM",
+          "value": 140
+        },
+        {
+          "label": "2 PM",
+          "value": 98
+        },
+        {
+          "label": "3 PM",
+          "value": 93
+        },
+        {
+          "label": "4 PM",
+          "value": 106
+        },
+        {
+          "label": "5 PM",
+          "value": 28
+        }
+      ],
+      "hourlyNote": "Sustained afternoon criticism from MAGA influencers pairing the 164-laws tally with Rand Paul's $2T Festivus waste report.",
+      "sources": [
+        {
+          "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+          "site": "NPR",
+          "date": "Dec 22, 2026",
+          "href": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy"
+        },
+        {
+          "title": "Thune calls Heritage Foundation president 'ill-informed,' 'irrelevant' after criticism",
+          "site": "The Hill",
+          "date": "Dec 19, 2026",
+          "href": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/"
+        },
+        {
+          "title": "Thune calls Heritage president Kevin Roberts 'irrelevant'",
+          "site": "Washington Examiner",
+          "date": "Dec 19, 2026",
+          "href": "https://www.washingtonexaminer.com/news/senate/4840722/thune-roberts-heritage-foundation-into-ground/"
+        },
+        {
+          "title": "Top GOP Senator Shreds Heritage Foundation Prez as 'Increasingly Irrelevant'",
+          "site": "Mediaite",
+          "date": "Dec 19, 2026",
+          "href": "https://www.mediaite.com/politics/top-gop-senator-shreds-heritage-foundation-prez-as-increasingly-irrelevant/"
+        },
+        {
+          "title": "Heritage Foundation forum blames John Thune for GOP midterm losses",
+          "site": "Fox News",
+          "date": "Dec 2026",
+          "href": "https://www.foxnews.com/opinion/david-marcus-heritage-foundation-holds-midterm-postmortem-roast-john-thune"
+        },
+        {
+          "title": "Thune Calls Heritage Foundation's Kevin Roberts 'Ill-Informed' and 'Irrelevant' After 'Laziness' Attack",
+          "site": "Political.org",
+          "date": "Dec 19, 2026",
+          "href": "https://political.org/2026/12/19/thune-calls-heritage-foundations-kevin-roberts-ill-informed-and-irrelevant-after-laziness-attack/"
+        },
+        {
+          "title": "X News: Conservatives Push to Oust Senate Leader John Thune Over SAVE Act Failure",
+          "site": "X",
+          "date": "Dec 20, 2026",
+          "href": "https://x.com/i/trending/2133993269600333975"
+        },
+        {
+          "title": "Thune Faces GOP Backlash Over 119th Congress's Slim Record",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135253335464935581"
+        }
+      ]
+    },
+    {
+      "id": "zelensky-30b-fake-interview",
+      "title": "NEW (Disinfo): Fabricated 'kyivindependent.eu' interview falsely claims Zelensky stole $30B in Western aid",
+      "side": "Right",
+      "sentiment": "Conspiratorial / anti-aid",
+      "sentimentNote": "Anti-Ukraine-aid accounts on X are amplifying a spoofed December 21 article and fake video clip hosted on the impostor domain kyivindependent.eu, falsely quoting former Ukrainian official Mykhailo Fedorov saying 40% of U.S. and European aid vanished into offshore accounts benefiting Zelensky.",
+      "summary": "A coordinated disinformation hoax using an impostor website (`kyivindependent.eu`) and a fabricated video interview falsely claiming President Volodymyr Zelensky stole $30 billion (40% of Western aid) spread across anti-aid X feeds Wednesday, driving 453 posts in 24 hours (2.75x acceleration). The real Kyiv Independent, Lead Stories, and The Insider all debunked the interview as a complete fabrication.",
+      "talkingPoints": [
+        "Viral posts share screenshots and a forged clip from 'kyivindependent.eu' claiming ex-defense minister Mykhailo Fedorov exposed a $30 billion offshore slush fund tied to Zelensky.",
+        "Anti-Ukraine-aid influencers use the hoax to argue Congress should permanently halt all funding and demand retroactive audits.",
+        "The real Kyiv Independent confirmed it never published the interview and that `kyivindependent.eu` is a spoofed impostor domain designed to mimic its branding.",
+        "Lead Stories verified that neither the BBC nor the Kyiv Independent produced the video, identifying it as a fabricated Russian-linked information operation."
+      ],
+      "amplifiers": "Anti-Ukraine-aid X accounts, pro-Kremlin aggregator networks, and partisan outrage accounts sharing unverified screenshots without checking the `.eu` domain.",
+      "whyItWorks": "It weaponizes domain-spoofing (`kyivindependent.eu` vs. `.com`) and an eye-popping round number ($30 billion) to confirm pre-existing skepticism of foreign aid before most readers ever check the URL.",
+      "audience": "America First anti-aid voters, skeptical taxpayers, and low-information social-media scrollers.",
+      "counter": "Point directly to the fake `.eu` domain and the immediate debunks from the real Kyiv Independent and Lead Stories: legitimate debate over Ukraine aid oversight shouldn't rely on spoofed websites and forged quotes.",
+      "factChecks": [
+        {
+          "claim": "A Kyiv Independent / BBC interview with Mykhailo Fedorov revealed Volodymyr Zelensky stole $30 billion (40% of Western aid) into offshore accounts.",
+          "rating": "False / Fabricated",
+          "detail": "Both the real Kyiv Independent and Lead Stories confirmed the article and video are completely fabricated and hosted on an impostor domain (`kyivindependent.eu`), not published by the Kyiv Independent or BBC.",
+          "href": "https://leadstories.com/hoax-alert/2026/12/fact-check-fedorov-zelensky-net-worth-30-billion.html",
+          "outlet": "Lead Stories"
+        }
+      ],
+      "hourlyNote": "Volume picked up Wednesday afternoon ET as X News flagged the hoax and fact-checkers published debunks.",
+      "sources": [
+        {
+          "title": "Fake website impersonating Kyiv Independent publishes fabricated interview accusing Zelensky of corruption",
+          "site": "The Kyiv Independent",
+          "date": "Dec 23, 2026",
+          "href": "https://kyivindependent.com/fake-website-impersonating-kyiv-independent-publishes-fabricated-interview-accusing-zelensky-of-corruption/"
+        },
+        {
+          "title": "Fact Check: FAKE Fedorov Interview About Zelensky's Net Worth NOT Published by BBC, Kyiv Independent -- Fake Video, Impostor Site",
+          "site": "Lead Stories",
+          "date": "Dec 23, 2026",
+          "href": "https://leadstories.com/hoax-alert/2026/12/fact-check-fedorov-zelensky-net-worth-30-billion.html"
+        },
+        {
+          "title": "Fake Interview Falsely Claims Zelensky Stole $30 Billion in Aid",
+          "site": "X News",
+          "date": "Dec 23, 2026",
+          "href": "https://x.com/i/trending/2135794001546752419"
+        }
+      ],
+      "momentum": 65,
+      "volumeIndex": 59,
+      "accelIndex": 92,
+      "coverageIndex": 40,
+      "posts24h": 453,
+      "posts7d": 1441,
+      "priorDailyAvg": 164.7,
+      "accel": 2.75,
+      "outlets": 4,
+      "trendingUS": false,
+      "query": "Zelensky (\"30 billion\" OR \"$30\" OR Fedorov OR \"kyivindependent.eu\" OR \"40%\" OR offshore) lang:en",
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 9
+        },
+        {
+          "label": "Dec 17",
+          "value": 52
+        },
+        {
+          "label": "Dec 18",
+          "value": 45
+        },
+        {
+          "label": "Dec 19",
+          "value": 47
+        },
+        {
+          "label": "Dec 20",
+          "value": 36
+        },
+        {
+          "label": "Dec 21",
+          "value": 54
+        },
+        {
+          "label": "Dec 22",
+          "value": 793
+        },
+        {
+          "label": "Dec 23*",
+          "value": 405
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 8
+        },
+        {
+          "label": "7 PM",
+          "value": 5
+        },
+        {
+          "label": "8 PM",
+          "value": 10
+        },
+        {
+          "label": "9 PM",
+          "value": 9
+        },
+        {
+          "label": "10 PM",
+          "value": 7
+        },
+        {
+          "label": "11 PM",
+          "value": 9
+        },
+        {
+          "label": "12 AM",
+          "value": 8
+        },
+        {
+          "label": "1 AM",
+          "value": 9
+        },
+        {
+          "label": "2 AM",
+          "value": 12
+        },
+        {
+          "label": "3 AM",
+          "value": 11
+        },
+        {
+          "label": "4 AM",
+          "value": 8
+        },
+        {
+          "label": "5 AM",
+          "value": 12
+        },
+        {
+          "label": "6 AM",
+          "value": 26
+        },
+        {
+          "label": "7 AM",
+          "value": 21
+        },
+        {
+          "label": "8 AM",
+          "value": 22
+        },
+        {
+          "label": "9 AM",
+          "value": 22
+        },
+        {
+          "label": "10 AM",
+          "value": 19
+        },
+        {
+          "label": "11 AM",
+          "value": 28
+        },
+        {
+          "label": "12 PM",
+          "value": 24
+        },
+        {
+          "label": "1 PM",
+          "value": 41
+        },
+        {
+          "label": "2 PM",
+          "value": 37
+        },
+        {
+          "label": "3 PM",
+          "value": 47
+        },
+        {
+          "label": "4 PM",
+          "value": 45
+        },
+        {
+          "label": "5 PM",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "id": "mtg-60-minutes-epstein",
+      "title": "'He hates the victims' — Resurfaced Marjorie Taylor Greene 60 Minutes Epstein break goes viral alongside her 'mob boss' veto attack",
+      "side": "Far Left",
+      "momentum": 57,
+      "volumeIndex": 74,
+      "accelIndex": 32,
+      "coverageIndex": 50,
+      "posts24h": 2105,
+      "posts7d": 15207,
+      "priorDailyAvg": 2183.7,
+      "accel": 0.96,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "(\"Marjorie Taylor Greene\" OR MTG) (\"60 Minutes\" OR Epstein OR Trump) lang:en",
+      "sentiment": "Gleeful / schadenfreude",
+      "sentimentNote": "Viral anti-Trump and progressive accounts are aggressively reposting Marjorie Taylor Greene's '60 Minutes' Epstein interview with 'Trump is very upset... do not repost' framing, blending her Dec 2025 CBS sit-down with her fresh December 2026 attacks calling Trump a 'mob boss' over the Epstein bill veto.",
+      "summary": "Resurfaced clips of Marjorie Taylor Greene's 60 Minutes Epstein break eased to 2,105 posts in 24h (down from 3,308 this morning, 0.96x acceleration) as the day's focus shifted to the Carlson–Hegseth feud and Raskin's preservation letters.",
+      "talkingPoints": [
+        "Even one of Trump's fiercest former MAGA loyalists says he grew furious at her push to release the Epstein files and warned her 'my friends will get hurt.'",
+        "Viral posts urge followers to amplify the '60 Minutes' clip because 'Trump is very upset' — turning an intra-MAGA split into a maximum-embarrassment meme.",
+        "Greene's fresh Dec 2026 remarks calling Trump a 'mob boss' who 'hates the victims' after his Epstein transparency veto validate Democratic claims of a White House cover-up.",
+        "Context check: the viral '60 Minutes' interview clip itself originally aired December 7, 2025, though Greene's latest veto attacks are from this week."
+      ],
+      "amplifiers": "Resistance and progressive X aggregators, Daily Beast, Mediaite, anti-Trump PAC accounts, and X News.",
+      "whyItWorks": "A former ultra-loyalist turning on Trump over Jeffrey Epstein is catnip for anti-Trump feeds because it bypasses partisan dismissal — and 'do not repost' reverse-psychology prompts drive massive engagement.",
+      "audience": "Online progressives, anti-Trump independents, and disaffected populist voters fixated on Epstein transparency.",
+      "counter": "Keep the focus on verifiable facts and timeline accuracy: note clearly that the 60 Minutes clip is from December 2025 while anchoring the substantive argument on Congress's bipartisan December 2026 override of Trump's Epstein veto and the survivors' active lawsuit against DOJ.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 68
+        },
+        {
+          "label": "Dec 17",
+          "value": 1101
+        },
+        {
+          "label": "Dec 18",
+          "value": 1854
+        },
+        {
+          "label": "Dec 19",
+          "value": 728
+        },
+        {
+          "label": "Dec 20",
+          "value": 481
+        },
+        {
+          "label": "Dec 21",
+          "value": 6264
+        },
+        {
+          "label": "Dec 22",
+          "value": 3466
+        },
+        {
+          "label": "Dec 23*",
+          "value": 1245
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 146
+        },
+        {
+          "label": "7 PM",
+          "value": 170
+        },
+        {
+          "label": "8 PM",
+          "value": 140
+        },
+        {
+          "label": "9 PM",
+          "value": 149
+        },
+        {
+          "label": "10 PM",
+          "value": 145
+        },
+        {
+          "label": "11 PM",
+          "value": 110
+        },
+        {
+          "label": "12 AM",
+          "value": 116
+        },
+        {
+          "label": "1 AM",
+          "value": 83
+        },
+        {
+          "label": "2 AM",
+          "value": 80
+        },
+        {
+          "label": "3 AM",
+          "value": 101
+        },
+        {
+          "label": "4 AM",
+          "value": 67
+        },
+        {
+          "label": "5 AM",
+          "value": 71
+        },
+        {
+          "label": "6 AM",
+          "value": 64
+        },
+        {
+          "label": "7 AM",
+          "value": 93
+        },
+        {
+          "label": "8 AM",
+          "value": 86
+        },
+        {
+          "label": "9 AM",
+          "value": 98
+        },
+        {
+          "label": "10 AM",
+          "value": 85
+        },
+        {
+          "label": "11 AM",
+          "value": 71
+        },
+        {
+          "label": "12 PM",
+          "value": 80
+        },
+        {
+          "label": "1 PM",
+          "value": 40
+        },
+        {
+          "label": "2 PM",
+          "value": 33
+        },
+        {
+          "label": "3 PM",
+          "value": 27
+        },
+        {
+          "label": "4 PM",
+          "value": 40
+        },
+        {
+          "label": "5 PM",
+          "value": 10
+        }
+      ],
+      "hourlyNote": "Gradual afternoon decline after Tuesday's viral resurfacing.",
+      "sources": [
+        {
+          "title": "Marjorie Taylor Greene Breaks with Trump in 60 Minutes Interview",
+          "site": "X News",
+          "date": "Dec 21, 2026",
+          "href": "https://x.com/i/trending/2135065229008703508"
+        },
+        {
+          "title": "Former Trump Loyalist Marjorie Taylor Greene Thinks He's Implicated in Epstein Files",
+          "site": "The Daily Beast",
+          "date": "Dec 18, 2026",
+          "href": "https://www.thedailybeast.com/former-trump-loyalist-marjorie-taylor-greene-thinks-hes-implicated-in-epstein-files"
+        },
+        {
+          "title": "Marjorie Taylor Greene Says Trump 'Hates' Epstein's Victims",
+          "site": "Mediaite",
+          "date": "Dec 18, 2026",
+          "href": "https://www.mediaite.com/politics/marjorie-taylor-greene-says-trump-hates-jeffrey-epsteins-sex-trafficking-victims-and-wants-nothing-to-do-with-them/"
+        },
+        {
+          "title": "Marjorie Taylor Greene calls Trump 'mob boss' after veto of Epstein transparency bill",
+          "site": "Hindustan Times",
+          "date": "Dec 18, 2026",
+          "href": "https://www.hindustantimes.com/world-news/us-news/marjorie-taylor-greene-calls-trump-mob-boss-after-veto-of-epstein-transparency-bill-he-hates-the-victims-101797688768714.html"
+        },
+        {
+          "title": "'My Friends Will Get Hurt': MTG Reveals What Trump Allegedly Told Her About the New Epstein Bill",
+          "site": "Atlanta Blackstar",
+          "date": "Dec 16, 2026",
+          "href": "https://atlantablackstar.com/2026/12/16/mtg-reveals-what-trump-allegedly-told-her-about-the-new-epstein-bill-and-it-leads-straight-to-mar-a-lago/"
+        }
+      ]
+    },
+    {
+      "id": "dershowitz-epstein-victim",
+      "title": "NEW: 'I am a victim!' — Alan Dershowitz sparks viral backlash after calling himself an Epstein scandal victim on Newsmax",
+      "side": "Far Left",
+      "momentum": 56,
+      "volumeIndex": 70,
+      "accelIndex": 37,
+      "coverageIndex": 50,
+      "posts24h": 1333,
+      "posts7d": 8480,
+      "priorDailyAvg": 1191.2,
+      "accel": 1.12,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Dershowitz (Epstein OR Newsmax OR victim OR boycott OR Israel OR \"Martha's Vineyard\") lang:en",
+      "sentiment": "Mocking / Outraged",
+      "sentimentNote": "Overwhelmingly derisive across Left and anti-establishment X accounts, with clips of Dershowitz yelling 'I am a victim!' paired with renewed Epstein-files scrutiny.",
+      "summary": "Backlash over Alan Dershowitz calling himself a 'victim' of the Epstein scandal on Newsmax cooled to 1,333 posts in 24h (down from 2,132 this morning, 1.12x acceleration).",
+      "talkingPoints": [
+        "Critics recirculate the Newsmax clip of Dershowitz shouting 'I am a victim!' as peak elite self-pity amid renewed Epstein transparency fights.",
+        "Mediaite and RadarOnline highlight Dershowitz preemptively addressing potential new allegations while insisting federal prosecutors never contacted him.",
+        "Left-wing and anti-establishment accounts link Dershowitz's defense of Trump's Epstein-law objections to a broader cover-up narrative.",
+        "When Dershowitz published a Substack attacking boycotts of Israel, quote-posts overwhelmingly pivoted back to his Epstein legal ties."
+      ],
+      "amplifiers": "Mediaite clips, progressive and anti-establishment X accounts, Newsmax interview excerpts, and X News trending cards.",
+      "whyItWorks": "A high-profile Epstein defense lawyer claiming victimhood on cable TV is instant viral fuel — it validates anti-elite cynicism across both the Far Left and populist Right.",
+      "audience": "Epstein-files trackers, progressive media critics, and anti-establishment commentators across the ideological spectrum.",
+      "counter": "Keep the focus on verifiable records and survivors rather than cable-TV shouting matches — demand transparent, lawful disclosure of Epstein-related records without endorsing unverified social-media claims.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 16*",
+          "value": 21
+        },
+        {
+          "label": "Dec 17",
+          "value": 762
+        },
+        {
+          "label": "Dec 18",
+          "value": 1166
+        },
+        {
+          "label": "Dec 19",
+          "value": 730
+        },
+        {
+          "label": "Dec 20",
+          "value": 1442
+        },
+        {
+          "label": "Dec 21",
+          "value": 1192
+        },
+        {
+          "label": "Dec 22",
+          "value": 2362
+        },
+        {
+          "label": "Dec 23*",
+          "value": 805
+        }
+      ],
+      "hourly": [
+        {
+          "label": "6 PM",
+          "value": 117
+        },
+        {
+          "label": "7 PM",
+          "value": 116
+        },
+        {
+          "label": "8 PM",
+          "value": 119
+        },
+        {
+          "label": "9 PM",
+          "value": 74
+        },
+        {
+          "label": "10 PM",
+          "value": 51
+        },
+        {
+          "label": "11 PM",
+          "value": 51
+        },
+        {
+          "label": "12 AM",
+          "value": 53
+        },
+        {
+          "label": "1 AM",
+          "value": 35
+        },
+        {
+          "label": "2 AM",
+          "value": 38
+        },
+        {
+          "label": "3 AM",
+          "value": 41
+        },
+        {
+          "label": "4 AM",
+          "value": 37
+        },
+        {
+          "label": "5 AM",
+          "value": 38
+        },
+        {
+          "label": "6 AM",
+          "value": 44
+        },
+        {
+          "label": "7 AM",
+          "value": 48
+        },
+        {
+          "label": "8 AM",
+          "value": 49
+        },
+        {
+          "label": "9 AM",
+          "value": 65
+        },
+        {
+          "label": "10 AM",
+          "value": 59
+        },
+        {
+          "label": "11 AM",
+          "value": 45
+        },
+        {
+          "label": "12 PM",
+          "value": 74
+        },
+        {
+          "label": "1 PM",
+          "value": 64
+        },
+        {
+          "label": "2 PM",
+          "value": 37
+        },
+        {
+          "label": "3 PM",
+          "value": 40
+        },
+        {
+          "label": "4 PM",
+          "value": 33
+        },
+        {
+          "label": "5 PM",
+          "value": 5
+        }
+      ],
+      "hourlyNote": "Tapered through Wednesday afternoon ET after peaking overnight.",
+      "sources": [
+        {
+          "title": "‘I Am a Victim!’ Yells Jeffrey Epstein Lawyer Alan Dershowitz After Suggesting He’s About to Be Accused by a Second Woman",
+          "site": "Mediaite",
+          "date": "Dec 21, 2026",
+          "href": "https://www.mediaite.com/media/tv/i-am-a-victim-yells-jeffrey-epstein-lawyer-alan-dershowitz-after-suggesting-hes-about-to-be-accused-by-a-second-woman/"
+        },
+        {
+          "title": "Dershowitz to Newsmax: Epstein Accusations Unfounded",
+          "site": "Newsmax",
+          "date": "Dec 21, 2026",
+          "href": "https://www.newsmax.com/newsmax-tv/alan-dershowitz-accused-connection/2026/12/21/id/1280354"
+        },
+        {
+          "title": "Alan Dershowitz Claims He's an Epstein 'Victim' as New Allegations Loom",
+          "site": "RadarOnline",
+          "date": "Dec 21, 2026",
+          "href": "https://radaronline.com/p/alan-dershowitz-claims-hes-epstein-victim-new-allegations-sarah-ransome/"
+        },
+        {
+          "title": "Alan Dershowitz Calls Himself Epstein Scandal Victim Amid Backlash",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2134670802096152886"
+        },
+        {
+          "title": "Dershowitz Calls Israeli Boycotts Immoral, Draws Epstein Backlash",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135396787959611735"
+        }
+      ]
+    }
+  ]
+}
