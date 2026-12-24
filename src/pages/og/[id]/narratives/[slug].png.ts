@@ -1,18 +1,16 @@
 import type { APIRoute, GetStaticPaths } from "astro";
 import type { Narrative, Snapshot } from "../../../../data/schema";
-import { allSnapshots } from "../../../../lib/snapshots";
+import { latestSnapshot } from "../../../../lib/snapshots";
 import { narrativeCard } from "../../../../lib/og-cards";
 import { pngResponse, renderOgPng } from "../../../../lib/og-image";
 
-/** One preview image per narrative: /og/<snapshot-id>/narratives/<narrative-id>.png */
+/** Preview images for narratives in the latest snapshot: /og/<latest-id>/narratives/<narrative-id>.png */
 export const getStaticPaths = (async () => {
-  const snapshots = await allSnapshots();
-  return snapshots.flatMap((entry) =>
-    entry.data.narratives.map((narrative) => ({
-      params: { id: entry.data.id, slug: narrative.id },
-      props: { snapshot: entry.data, narrative },
-    })),
-  );
+  const latest = await latestSnapshot();
+  return latest.data.narratives.map((narrative) => ({
+    params: { id: latest.data.id, slug: narrative.id },
+    props: { snapshot: latest.data, narrative },
+  }));
 }) satisfies GetStaticPaths;
 
 export const GET: APIRoute = async ({ props }) => {

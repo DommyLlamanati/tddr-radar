@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ChevronRight } from "lucide-react";
-import type { Narrative } from "@/data/schema";
+import type { NarrativeBoardItem } from "@/lib/board";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { fmt } from "@/lib/format";
 import { isNewNarrative, stripNewPrefix } from "@/lib/share";
@@ -20,7 +20,7 @@ export default function NarrativeBoard({
   narratives,
   narrativeBase,
 }: {
-  narratives: Narrative[];
+  narratives: NarrativeBoardItem[];
   narrativeBase: string;
 }) {
   const [side, setSide] = useState<SideFilter>("all");

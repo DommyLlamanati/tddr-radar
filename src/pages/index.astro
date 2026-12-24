@@ -2,7 +2,8 @@
 import Radar from "../layouts/Radar.astro";
 import HomeView from "../components/radar/HomeView.astro";
 import { latestSnapshot } from "../lib/snapshots";
-import { homeShare, ogImagePath, rankedNarratives, shortTitle } from "../lib/share";
+import { snapshotOgImage } from "../lib/og-paths";
+import { homeShare, rankedNarratives, shortTitle } from "../lib/share";
 
 const snapshot = (await latestSnapshot()).data;
 const share = homeShare(snapshot);
@@ -14,7 +15,7 @@ const imageAlt = `TDDR Radar: top rising narrative, ${shortTitle(top.title)} (${
   title="Rising narratives"
   description={share.description}
   shareTitle={share.title}
-  image={ogImagePath(snapshot.id)}
+  image={await snapshotOgImage(snapshot)}
   imageAlt={imageAlt}
   snapshotId={snapshot.id}
 >

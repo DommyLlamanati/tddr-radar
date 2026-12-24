@@ -1,0 +1,84 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { dashboardPath, disinfoPath, isEveningSnapshot, shortSnapshotDate, snapshotSwitchLabel } from "../../lib/dates";
+
+interface Props {
+  snapshots: CollectionEntry<"snapshots">[];
+  activeId: string;
+  latestId: string;
+  onDisinfo: boolean;
+}
+
+const { snapshots, activeId, latestId, onDisinfo } = Astro.props;
+const ids = snapshots.map((entry) => entry.data.id);
+const activeIndex = Math.max(0, ids.indexOf(activeId));
+const older = snapshots[activeIndex + 1];
+const newer = activeIndex > 0 ? snapshots[activeIndex - 1] : undefined;
+
+function editionHref(id: string): string {
+  if (onDisinfo) return id === latestId ? "/disinfo" : disinfoPath(id);
+  return dashboardPath(id, latestId);
+}
+
+function editionLabel(index: number): string {
+  const id = ids[index];
+  const label = snapshotSwitchLabel(ids, index);
+  return label === shortSnapshotDate(id) ? `${label} ${isEveningSnapshot(id) ? "PM" : "AM"}` : label;
+}
+
+const step =
+  "inline-flex size-8 shrink-0 items-center justify-center rounded-md border text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground aria-disabled:pointer-events-none aria-disabled:opacity-35";
+---
+
+<nav class="mx-auto flex max-w-6xl items-center gap-2 px-4 py-2 sm:px-6" aria-label="Edition">
+  <span class="hidden shrink-0 font-mono text-[0.65rem] uppercase tracking-widest text-muted-foreground sm:inline">Edition</span>
+  {
+    older ? (
+      <a class={step} href={editionHref(older.data.id)} aria-label={`Previous edition, ${editionLabel(activeIndex + 1)}`}>
+        <span aria-hidden="true">←</span>
+      </a>
+    ) : (
+      <span class={step} aria-disabled="true" aria-label="No previous edition">
+        <span aria-hidden="true">←</span>
+      </span>
+    )
+  }
+  <label class="sr-only" for="edition-switcher">Current edition</label>
+  <select
+    id="edition-switcher"
+    class="h-8 min-w-0 flex-1 rounded-md border bg-muted px-2 font-mono text-xs text-foreground sm:max-w-xs sm:flex-none"
+    data-edition-switcher
+  >
+    {
+      snapshots.map((entry, index) => (
+        <option value={editionHref(entry.data.id)} selected={entry.data.id === activeId}>
+          {editionLabel(index)}
+        </option>
+      ))
+    }
+  </select>
+  {
+    newer ? (
+      <a class={step} href={editionHref(newer.data.id)} aria-label={`Next edition, ${editionLabel(activeIndex - 1)}`}>
+        <span aria-hidden="true">→</span>
+      </a>
+    ) : (
+      <span class={step} aria-disabled="true" aria-label="No next edition">
+        <span aria-hidden="true">→</span>
+      </span>
+    )
+  }
+  <a
+    class="shrink-0 rounded-md px-2.5 py-1.5 font-mono text-xs text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+    href="/snapshots"
+  >
+    Archive
+  </a>
+</nav>
+
+<script>
+  const select = document.querySelector<HTMLSelectElement>("[data-edition-switcher]");
+  select?.addEventListener("change", () => {
+    if (select.value) window.location.assign(select.value);
+  });
+</script>

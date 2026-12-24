@@ -113,7 +113,7 @@ export function disinfoShare(snapshot: Snapshot) {
 }
 
 /** Snapshot titles flag fresh narratives with a leading "NEW:". */
-export function isNewNarrative(narrative: Narrative): boolean {
+export function isNewNarrative(narrative: Pick<Narrative, "title">): boolean {
   return /^new\s*[:—–-]\s*/i.test(narrative.title);
 }
 

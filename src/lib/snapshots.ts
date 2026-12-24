@@ -1,10 +1,18 @@
 import { getCollection } from "astro:content";
 
-export async function allSnapshots() {
+let snapshotsCache: ReturnType<typeof loadSnapshots> | undefined;
+
+async function loadSnapshots() {
   const snapshots = await getCollection("snapshots");
   return snapshots.sort(
     (a, b) => Date.parse(b.data.updatedAt) - Date.parse(a.data.updatedAt),
   );
+}
+
+/** Newest-first snapshot list. Sorted once per build. */
+export async function allSnapshots() {
+  snapshotsCache ??= loadSnapshots();
+  return snapshotsCache;
 }
 
 export async function latestSnapshot() {

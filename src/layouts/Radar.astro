@@ -14,8 +14,9 @@ import "@fontsource/ibm-plex-mono/latin-400";
 import "@fontsource/ibm-plex-mono/latin-500";
 import { Image } from "astro:assets";
 import mascot from "../assets/og/mascot.png";
+import EditionSwitcher from "../components/radar/EditionSwitcher.astro";
 import { allSnapshots } from "../lib/snapshots";
-import { dashboardPath, disinfoPath, isEveningSnapshot, shortSnapshotDate, snapshotSwitchLabel } from "../lib/dates";
+import { dashboardPath, disinfoPath } from "../lib/dates";
 import {
   DEFAULT_OG_IMAGE,
   OG_HEIGHT,
@@ -43,7 +44,6 @@ const snapshots = await allSnapshots();
 const latest = snapshots[0];
 if (!latest) throw new Error("No snapshots found.");
 const active = snapshots.find((entry) => entry.data.id === snapshotId) ?? latest;
-const ids = snapshots.map((entry) => entry.data.id);
 const fullTitle = title.includes("TDDR") ? title : `${title} · TDDR Narrative Tracker`;
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 const narrativesHref = dashboardPath(active.data.id, latest.data.id);
@@ -57,24 +57,10 @@ const onAbout = path === "/about";
 const onHistory = path === "/narratives" || path.startsWith("/narratives/");
 const onPeople = path === "/people" || path.startsWith("/people/");
 const onNarratives = !onDisinfo && !onAbout && !onHistory && !onPeople && path !== "/snapshots";
-
-/** Same labels as the old switch; bare dates get AM/PM so morning and evening editions are distinct. */
-function pillLabel(index: number): string {
-  const id = ids[index];
-  const label = snapshotSwitchLabel(ids, index);
-  return label === shortSnapshotDate(id) ? `${label} ${isEveningSnapshot(id) ? "PM" : "AM"}` : label;
-}
-
-function onDay(id: string): boolean {
-  if (path === "/snapshots") return false;
-  if (path === `/snapshots/${id}` || path.startsWith(`/snapshots/${id}/`)) return true;
-  return id === latest!.data.id && (path === "/" || path === "/disinfo");
-}
+const showEditionSwitcher = Boolean(snapshotId);
 
 const navLink =
   "rounded-md px-3 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground aria-[current=page]:bg-muted aria-[current=page]:text-foreground";
-const pill =
-  "shrink-0 rounded-full border px-3 py-1 font-mono text-xs whitespace-nowrap text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground aria-[current=page]:border-primary aria-[current=page]:bg-primary aria-[current=page]:font-medium aria-[current=page]:text-primary-foreground";
 ---
 
 <!doctype html>
@@ -142,19 +128,13 @@ const pill =
         <a class={navLink} href={disinfoHref} aria-current={onDisinfo ? "page" : undefined}>Disinfo</a>
         <a class={navLink} href="/people" aria-current={onPeople ? "page" : undefined}>People</a>
       </nav>
-      <div class="border-t">
-        <nav class="scrollbar-none mx-auto flex max-w-6xl items-center gap-2 overflow-x-auto px-4 py-2 sm:px-6" aria-label="Snapshots">
-          <span class="shrink-0 font-mono text-[0.65rem] uppercase tracking-widest text-muted-foreground">Editions</span>
-          {
-            snapshots.map((entry, index) => (
-              <a class={pill} href={dashboardPath(entry.data.id, latest.data.id)} aria-current={onDay(entry.data.id) ? "page" : undefined}>
-                {pillLabel(index)}
-              </a>
-            ))
-          }
-          <a class={pill} href="/snapshots" aria-current={path === "/snapshots" ? "page" : undefined}>Archive</a>
-        </nav>
-      </div>
+      {
+        showEditionSwitcher ? (
+          <div class="border-t">
+            <EditionSwitcher snapshots={snapshots} activeId={active.data.id} latestId={latest.data.id} onDisinfo={onDisinfo} />
+          </div>
+        ) : null
+      }
     </header>
 
     <main id="content" class="mx-auto max-w-6xl px-4 pb-20 pt-8 sm:px-6 sm:pt-12">

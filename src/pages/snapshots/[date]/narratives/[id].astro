@@ -1,6 +1,7 @@
 ---
 import Radar from "../../../../layouts/Radar.astro";
-import { narrativeShare, ogNarrativeImagePath } from "../../../../lib/share";
+import { storyOgImage } from "../../../../lib/og-paths";
+import { narrativeShare } from "../../../../lib/share";
 import StoryView from "../../../../components/radar/StoryView.astro";
 import { allSnapshots } from "../../../../lib/snapshots";
 
@@ -30,7 +31,7 @@ const share = narrativeShare(snapshot, narrative);
   title={narrative.title}
   description={share.description}
   shareTitle={share.title}
-  image={ogNarrativeImagePath(snapshot.id, narrative.id)}
+  image={await storyOgImage(snapshot.id, narrative.id)}
   imageAlt={share.imageAlt}
   ogType="article"
   snapshotId={snapshot.id}
