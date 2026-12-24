@@ -40,7 +40,7 @@ Filters and sorting are a React island. Side and sort are also written to the qu
 
 ## Data schema
 
-Snapshots live in `src/data/snapshots/`. One JSON file per snapshot. The filename (without `.json`) must equal the `id` field, which is `YYYY-MM-DD`, or `YYYY-MM-DD-pm` for a second, evening snapshot on the same day. The homepage, `/disinfo`, and `/narratives/[id]` render the snapshot with the latest `updatedAt`. Every file also gets `/snapshots/[date]`, a disinformation page, and narrative pages. Adding a file does not require a page change. The header switches among Today (Tonight for an evening file), This morning when an earlier file shares the day, the previous night when that file is the prior calendar day, and older dates.
+Snapshots live in `src/data/snapshots/`. One JSON file per snapshot. The filename (without `.json`) must equal the `id` field, which is `YYYY-MM-DD`, or `YYYY-MM-DD-pm` for a second, evening snapshot on the same day. The homepage, `/disinfo`, and `/narratives/[id]` render the snapshot with the latest `updatedAt`. Every file also gets `/snapshots/[date]`, a disinformation page, and narrative pages. Adding a file does not require a page change. Edition pages show a compact switcher: previous edition, a current-edition menu, next edition, and Archive. History, People, Archive, and About omit that switcher.
 
 `updatedAt` is an ISO timestamp with a numeric offset (`2026-11-11T05:58:00-05:00`). `updatedLabel` is the Eastern Time string the UI prints (`Wednesday, Nov 11, 2026, 5:58 AM ET`). `timezone` is always `America/New_York`. The site displays `updatedLabel` rather than reformatting the instant, so the label stays the one the researcher wrote.
 
@@ -154,12 +154,13 @@ Astro 7, TypeScript, React islands for filtering and sorting, Tailwind 4. Narrat
 Every page ships Open Graph and Twitter card tags (`src/layouts/Radar.astro`, text in `src/lib/share.ts`). All pages use the shadcn/ui + Tailwind redesign (`src/components/ui/`, `src/components/radar/`, `src/styles/radar.css`).
 Preview images (1200x630 PNG) are rendered at build time with satori and resvg:
 
-- `/og/<snapshot-id>.png` for each snapshot page and the homepage
-- `/og/<snapshot-id>/disinfo.png` for each disinformation page
-- `/og/default.png` for the archive, methodology, and other pages
+- `/og/<latest-snapshot-id>.png` for the homepage and the latest snapshot page
+- `/og/<latest-snapshot-id>/disinfo.png` for the latest disinformation page
+- `/og/<latest-snapshot-id>/narratives/<narrative-id>.png` for stories in the latest edition
+- `/og/narratives/<slug>.png` for narrative history pages, and for archived story pages
+- `/og/default.png` for the archive, methodology, people, archived disinformation pages, and other pages that are not edition-specific
 
-Fonts and the mascot watermark live in `src/assets/og/`, so the build makes no network calls.
-New snapshot JSON files get their own images and meta automatically.
+Archived snapshot pages point `og:image` at the history card of that edition’s top narrative. Archived editions no longer pre-render their own PNG set, so build output stays bounded as the archive grows. Fonts and the mascot watermark live in `src/assets/og/`, so the build makes no network calls.
 
 ## Narrative history and What's new
 

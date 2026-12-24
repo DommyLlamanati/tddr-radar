@@ -1,6 +1,7 @@
 ---
 import Radar from "../../../layouts/Radar.astro";
-import { disinfoShare, editionLabel, factCheckTotal, ogDisinfoImagePath } from "../../../lib/share";
+import { disinfoOgImage } from "../../../lib/og-paths";
+import { disinfoShare, editionLabel, factCheckTotal } from "../../../lib/share";
 import DisinfoView from "../../../components/radar/DisinfoView.astro";
 import { allSnapshots } from "../../../lib/snapshots";
 
@@ -21,7 +22,7 @@ const imageAlt = `TDDR Radar disinformation tracker, ${editionLabel(snapshot.id)
   title={`Disinformation · ${snapshot.id}`}
   description={share.description}
   shareTitle={share.title}
-  image={ogDisinfoImagePath(snapshot.id)}
+  image={await disinfoOgImage(snapshot.id)}
   imageAlt={imageAlt}
   snapshotId={snapshot.id}
 >

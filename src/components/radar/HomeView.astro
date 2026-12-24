@@ -9,6 +9,7 @@ import WhatsNewStrip from "./WhatsNewStrip.astro";
 import { MomentumBar, MomentumScore, NewBadge, SideBadge, Sparkline, TrendBadge } from "./bits";
 import { countSides, factCheckCount, fmt } from "../../lib/format";
 import { disinfoPath, isEveningSnapshot, narrativePath } from "../../lib/dates";
+import { toNarrativeBoardItems } from "../../lib/board";
 import { clip, isNewNarrative, rankedNarratives, shortTitle, stripNewPrefix } from "../../lib/share";
 
 interface Props {
@@ -157,7 +158,7 @@ const statLabel = "font-mono text-[0.68rem] uppercase tracking-widest text-muted
     <span class="flex items-center gap-1.5"><span class="h-1.5 w-6 rounded-full bg-side-left"></span> Far Left</span>
     <span>Bar = momentum score (0–100) · arrow = 24h pace vs. prior daily average · line = daily X posts</span>
   </div>
-  <NarrativeBoard client:load narratives={snapshot.narratives} narrativeBase={narrativeBase} />
+  <NarrativeBoard client:load narratives={toNarrativeBoardItems(snapshot.narratives)} narrativeBase={narrativeBase} />
 </section>
 
 <section class="mt-10" aria-label="What opposition means">
