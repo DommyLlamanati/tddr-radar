@@ -1,0 +1,14 @@
+{
+  "id": "disrespected-trucker",
+  "displayName": "The Disrespected Trucker",
+  "type": "influencer",
+  "lean": "Right",
+  "shortBio": "Anti-mandate activist account; organizer of the 2022 People's Convoy.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@DisrespectedThe",
+      "url": "https://x.com/DisrespectedThe"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+---
+import { ArrowRight, Radio } from "lucide-react";
+import type { Spreader } from "../../data/schema";
+import { Badge } from "../ui/badge";
+import { ROLE_LABEL, compactNumber, peopleIndex, personPath } from "../../lib/people";
+
+interface Props {
+  spreaders?: Spreader[];
+}
+
+const { spreaders = [] } = Astro.props;
+const { byId } = await peopleIndex();
+const order = { originator: 0, amplifier: 1, debunker: 2 } as const;
+const items = spreaders
+  .map((s) => ({ s, person: byId.get(s.personId) }))
+  .filter((x): x is { s: Spreader; person: NonNullable<typeof x.person> } => Boolean(x.person))
+  .sort((a, b) => order[a.s.role] - order[b.s.role] || (b.s.reach ?? 0) - (a.s.reach ?? 0));
+const roleVariant = { originator: "danger", amplifier: "warning", debunker: "accent" } as const;
+---
+
+{
+  items.length > 0 && (
+    <section class="flex flex-col gap-3" aria-labelledby="pushing">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 id="pushing" class="flex items-center gap-2 font-display text-2xl font-extrabold uppercase tracking-wide">
+          <Radio className="size-5 text-primary" /> Who's pushing this
+        </h2>
+        <a href="/people" class="inline-flex items-center gap-1 font-mono text-xs text-muted-foreground hover:text-primary">All people <ArrowRight className="size-3.5" /></a>
+      </div>
+      <ul class="scrollbar-none -mx-1 flex gap-2.5 overflow-x-auto px-1 pb-1">
+        {items.map(({ s, person }) => (
+          <li class="shrink-0">
+            <a href={personPath(person.id)} class="group flex w-52 flex-col gap-2 rounded-xl border bg-card p-3 transition-colors hover:border-primary/50">
+              <span class="flex items-center justify-between gap-2">
+                <Badge variant={roleVariant[s.role]}>{ROLE_LABEL[s.role]}</Badge>
+                {s.reach ? <span class="font-mono text-[0.7rem] text-muted-foreground">{compactNumber(s.reach)}</span> : null}
+              </span>
+              <span class="truncate font-semibold leading-snug group-hover:text-primary">{person.displayName}</span>
+              <span class="truncate font-mono text-[0.7rem] text-muted-foreground">{person.accounts[0]?.handle}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

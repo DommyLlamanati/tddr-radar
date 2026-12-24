@@ -13,6 +13,7 @@ import { editionLabel, isNewNarrative, stripNewPrefix } from "../../lib/share";
 import { allSnapshots, narrativeHistory } from "../../lib/snapshots";
 import { historyPath } from "../../lib/history";
 import { History } from "lucide-react";
+import SpreadersStrip from "./SpreadersStrip.astro";
 
 interface Props {
   snapshot: Snapshot;
@@ -136,6 +137,8 @@ const dt = "font-mono text-[0.68rem] uppercase tracking-widest text-muted-foregr
       </ol>
       <p class="text-sm leading-relaxed text-muted-foreground"><span class="font-semibold text-foreground">Who is amplifying it: </span>{n.amplifiers}</p>
     </section>
+
+    <SpreadersStrip spreaders={n.spreaders} />
 
     <section class="flex flex-col gap-4" aria-labelledby="fc">
       <h2 id="fc" class={`${h2} flex items-center gap-2`}><ShieldAlert className="size-5 text-primary" /> Fact-checks</h2>

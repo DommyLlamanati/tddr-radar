@@ -1,0 +1,14 @@
+{
+  "id": "jb-pritzker",
+  "displayName": "Gov. JB Pritzker",
+  "type": "politician",
+  "lean": "Left",
+  "shortBio": "Governor of Illinois (D).",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@GovPritzker",
+      "url": "https://x.com/GovPritzker"
+    }
+  ]
+}

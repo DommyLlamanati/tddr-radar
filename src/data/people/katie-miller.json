@@ -1,0 +1,14 @@
+{
+  "id": "katie-miller",
+  "displayName": "Katie Miller",
+  "type": "pundit",
+  "lean": "Right",
+  "shortBio": "Conservative podcast host and former Trump administration communications official.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@KatieMiller",
+      "url": "https://x.com/KatieMiller"
+    }
+  ]
+}

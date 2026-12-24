@@ -1,0 +1,14 @@
+{
+  "id": "allchronology",
+  "displayName": "News to Remember",
+  "type": "influencer",
+  "lean": "Left",
+  "shortBio": "Breaking-news and politics aggregator account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@allchronology",
+      "url": "https://x.com/allchronology"
+    }
+  ]
+}

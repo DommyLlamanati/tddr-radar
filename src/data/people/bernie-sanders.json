@@ -1,0 +1,19 @@
+{
+  "id": "bernie-sanders",
+  "displayName": "Sen. Bernie Sanders",
+  "type": "politician",
+  "lean": "Left",
+  "shortBio": "U.S. Senator (I-VT).",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@BernieSanders",
+      "url": "https://x.com/BernieSanders"
+    },
+    {
+      "platform": "x",
+      "handle": "@SenSanders",
+      "url": "https://x.com/SenSanders"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kari-lake",
+  "displayName": "Kari Lake",
+  "type": "politician",
+  "lean": "Right",
+  "shortBio": "Trump administration official leading the U.S. Agency for Global Media (USAGM).",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@KariLake",
+      "url": "https://x.com/KariLake"
+    }
+  ]
+}

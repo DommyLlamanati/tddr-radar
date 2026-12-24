@@ -1,0 +1,14 @@
+{
+  "id": "jjauthor",
+  "displayName": "Janie Johnson",
+  "type": "influencer",
+  "lean": "Right",
+  "shortBio": "Conservative commentary account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@jjauthor",
+      "url": "https://x.com/jjauthor"
+    }
+  ]
+}

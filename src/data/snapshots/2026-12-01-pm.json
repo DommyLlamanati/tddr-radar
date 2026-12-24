@@ -3074,6 +3074,20 @@
         "Fetterman wants an exit ramp; let him take it."
       ],
       "amplifiers": "Far Left and progressive: @commons96055467 (409 likes), @joshforprogress, @matsoR ('both Senators from… Michigan back Chris Van Hollen'), plus Sens. Bernie Sanders and Jeff Merkley and Sens.-elect Abdul El-Sayed and Peggy Flanagan. Reporters and aggregators: @jsolomonReports, @JustTheNews, @CraigCaplan, @LauraEWeiss16, @TIME. On the other side, Schumer's backers include Sen. Angela Alsobrooks.",
+      "spreaders": [
+        {
+          "personId": "bernie-sanders",
+          "role": "amplifier",
+          "reach": 14974999
+        },
+        {
+          "personId": "commons96055467",
+          "role": "amplifier",
+          "firstSeen": "2026-11-20T03:14:00Z",
+          "topPostUrl": "https://x.com/commons96055467/status/2123615815945900355",
+          "reach": 50364
+        }
+      ],
       "whyItWorks": "Each new endorsement is a fresh, concrete news peg in a race with a date, a vote count (28) and a clear villain for the left: a 76-year-old leader who has led Democrats since 2017. Slotkin is a moderate, so her backing lets the left argue the challenge is mainstream, not fringe. The filibuster clip gives supporters a simple promise to share.",
       "audience": "Progressive and younger Democrats, Sanders and El-Sayed voters, activists who blame Schumer for past compromises, and political-insider audiences following the whip count.",
       "counter": "Treat it as a normal leadership race, not a crisis: the caucus votes by secret ballot on Dec. 1 and most senators have not declared (The Washington Post; The Hill). Keep the focus on the agenda both candidates say they want, lower costs and a faster Senate, and note that Van Hollen himself says rules changes are the caucus's call (Roll Call).",
@@ -4233,6 +4247,22 @@
         "Celebrity humanitarians are paid shills for the aid industry."
       ],
       "amplifiers": "Right: @thewakeninq (the most-viewed post), @AshSavesUSA and copy-paste accounts (@HuntAllLeaks, @monicaxrpqfs, @MarinaJacobi, @DKH013), with Elon Musk's 2025 'liar/idiot' line recirculating. Pushing back: @MaxPrimorac (who argues the death claims are wrong from the other direction — that aid continued), @chowoohpolice, @DSFisAddlepated and Grok replies.",
+      "spreaders": [
+        {
+          "personId": "thewakeninq",
+          "role": "amplifier",
+          "firstSeen": "2026-11-29T14:47:58Z",
+          "topPostUrl": "https://x.com/thewakeninq/status/2127051949916704831",
+          "reach": 37807
+        },
+        {
+          "personId": "ashsavesusa",
+          "role": "amplifier",
+          "firstSeen": "2026-11-29T18:16:29Z",
+          "topPostUrl": "https://x.com/AshSavesUSA/status/2127104423935553862",
+          "reach": 109406
+        }
+      ],
       "whyItWorks": "It is a celebrity humiliation clip on the biggest podcast in the country, so it spreads as entertainment, and it lets viewers hear Bono hedge his own number ('it's not proven'), which feels like a confession. It pairs a famous rich progressive face with the 'USAID Files' and the fake celebrity-payments story already in feeds, so it reads as one more piece of the same scandal. Cutting the clip before Rogan says the cuts went too far turns a mixed exchange into a clean win.",
       "audience": "Rogan's audience and podcast-clip viewers; Republican base voters primed by the USAID Files; DOGE and Musk supporters; people skeptical of celebrity activism and of foreign aid. Corrections mostly reach aid supporters.",
       "counter": "Play the rest of the clip: Rogan himself said 'no way that should have been cut out' about wells and medicine and that 'there's got to be a way to keep aid and not have fraud' (Mediaite). Bono's 300,000 was a published model from Boston University's Brooke Nichols, not a body count, and he said so; peer-reviewed work in The Lancet projects millions of additional deaths by 2030 if the cuts stay (BU School of Public Health; NBC News). 'Zero people have died' has no evidence behind it either. Ask what fraud case the 'money laundering' line refers to — it is an assertion, not a finding.",
@@ -4492,6 +4522,27 @@
         "Deliver popular policies like Medicare for All, or the Republican majority comes back."
       ],
       "amplifiers": "Left: Sen.-elect Abdul El-Sayed (@AbdulElSayed), Sen. Bernie Sanders, Rep. Alexandria Ocasio-Cortez ('first phase' push, per X News), streamer Hasan Piker (via @socialistadri, 24,287 views), Common Dreams and Daily Kos. Aggregators: @Popstonox (372,266 views). Trump himself amplified the pitch on Truth Social. Opposition from parts of Trump's base in replies.",
+      "spreaders": [
+        {
+          "personId": "bernie-sanders",
+          "role": "amplifier",
+          "reach": 14974999
+        },
+        {
+          "personId": "popstonox",
+          "role": "amplifier",
+          "firstSeen": "2026-11-21T20:52:19Z",
+          "topPostUrl": "https://x.com/Popstonox/status/2124244539426922598",
+          "reach": 30949
+        },
+        {
+          "personId": "socialistadri",
+          "role": "amplifier",
+          "firstSeen": "2026-11-21T20:41:01Z",
+          "topPostUrl": "https://x.com/socialistadri/status/2124241696145785059",
+          "reach": 39591
+        }
+      ],
       "whyItWorks": "It is a rare moment when the left's signature demand seems to have the president's blessing, so it turns an old wish into a test of the new Democratic majority: if Trump is open, any delay looks like leadership's choice. The gold-card gag is funny, visual and easy to share, and the left gets to troll Trump and pressure Jeffries and Schumer in the same post. Broad public support for guaranteed coverage in polls gives it a majority-sounding frame.",
       "audience": "Progressive and DSA-aligned voters, Sanders and El-Sayed supporters, young voters who follow streamers like Hasan Piker, and health-cost-stressed independents; Trump's base is the hostile audience in replies.",
       "counter": "Take the opening seriously and make Trump own it: ask him to back specific steps Democrats can pass in the first 100 days, such as restoring the ACA tax credits and lowering drug prices, and then build toward broader coverage. Be honest that a repost is not a bill and that a full single-payer system needs 60 Senate votes or a rules change. The win for Democrats is a health-cost vote Trump can't veto without breaking his own word.",
@@ -5037,6 +5088,22 @@
         "This is classic fraud — so who goes to jail?"
       ],
       "amplifiers": "Right: @EricLDaugh, @MikeBenzCyber, Edward Coristine (announced the release) and Elon Musk (boosted it), @scotthortonshow, @Whiplash437, @ConstitustionX and copy-paste reposts (@TurnSeattleRed, @JackStr42679640).",
+      "spreaders": [
+        {
+          "personId": "eric-daugherty",
+          "role": "amplifier",
+          "firstSeen": "2026-11-25T02:32:33Z",
+          "topPostUrl": "https://x.com/EricLDaugh/status/2125417324849009050",
+          "reach": 1260379
+        },
+        {
+          "personId": "mike-benz",
+          "role": "amplifier",
+          "firstSeen": "2026-11-25T04:56:42Z",
+          "topPostUrl": "https://x.com/MikeBenzCyber/status/2125453601686360501",
+          "reach": 1164476
+        }
+      ],
       "whyItWorks": "It has the feel of a primary-source leak: real documents, file titles that sound sinister, and an official government website hosting them. It rewards people who said 'censorship-industrial complex' for years, and it retroactively justifies a popular-on-the-Right shutdown of a foreign-aid agency. Almost nobody will read 2,100 pages, so the first viral summary becomes the story.",
       "audience": "Free-speech and anti-Big Tech conservatives, DOGE supporters, libertarians, and online independents who distrust content moderation.",
       "counter": "Don't deny the documents; ask what they actually show. A concept note is a proposal, and GDI's list was a tool advertisers used to decide where to buy ads (The Boston Report). Ask which American outlets were targeted, what USAID actually funded, and whether any post was removed at the government's request. Note that the release was curated and captioned by the administration that closed the agency, with its own 'radical agenda' framing.",
@@ -5979,6 +6046,34 @@
         "Ban her from voting in Congress while she's under investigation."
       ],
       "amplifiers": "Right: @WallStreetApes (the most-viewed post) and copy-paste accounts (@JohnFKenneiid8, @GrannyBridget1, @QorAThoughts17, @WeaverClayton); @NathanielSami and @steevestrange relaying Rep. James Comer; @nextnews quoting John Yoo; Breitbart, PJ Media and Newsmax clips (shared by @TRUMPGIRL_STL); @MichaelARothman.",
+      "spreaders": [
+        {
+          "personId": "nathaniel-sami",
+          "role": "amplifier",
+          "firstSeen": "2026-11-29T02:36:21Z",
+          "topPostUrl": "https://x.com/NathanielSami/status/2126867835507056648",
+          "reach": 187294
+        },
+        {
+          "personId": "next-news-network",
+          "role": "amplifier",
+          "firstSeen": "2026-11-28T22:17:59Z",
+          "topPostUrl": "https://x.com/nextnews/status/2127089661679952362",
+          "reach": 157722
+        },
+        {
+          "personId": "wall-street-apes",
+          "role": "amplifier",
+          "firstSeen": "2026-11-28T22:42:32Z",
+          "topPostUrl": "https://x.com/WallStreetApes/status/2126808992165015611",
+          "reach": 1455565
+        },
+        {
+          "personId": "ma-rothman",
+          "role": "amplifier",
+          "reach": 94006
+        }
+      ],
       "whyItWorks": "It rests on real, official-sounding facts — a search warrant, unsealed court records, a grand jury — so the leap to 'guilty' feels like a short step. The decades-old birthdate and name questions have circulated on the Right since 2016, so the audience already knows the story. And it gives Republicans a target inside the incoming Democratic majority at a moment when they have few other levers.",
       "audience": "The Republican base and immigration hawks; Minnesota conservatives already focused on Somali fraud cases; and voters who have followed the Omar marriage and birthdate claims for years.",
       "counter": "Stick to the record: no charges have been filed, the specific offenses are redacted, and a grand jury hearing evidence doesn't mean an indictment will follow (Fox News; Star Tribune). An earlier federal inquiry in Minnesota closed without charges. A member-elect can't be kept from being sworn in because of an investigation, and denaturalization requires a separate court case. Let the process run, and ask why GOP leaders are predicting charges before prosecutors bring any.",
@@ -6456,6 +6551,13 @@
         "Imagine what's about to drop next about Hollywood and the media."
       ],
       "amplifiers": "Right: Sen. Mike Lee and his chief strategist Dan Hauser (posts since deleted), Richard Grenell, an American Thinker column by Clarice Feldman, @gjm2700 and other copy-paste reply accounts. Pushing back: Ben Stiller, CNN's Andrew Kaczynski (per KSL), Grok replies and fact-check links.",
+      "spreaders": [
+        {
+          "personId": "mike-lee",
+          "role": "amplifier",
+          "reach": 696337
+        }
+      ],
       "whyItWorks": "It puts precise, famous-name dollar figures on a real agency that has just been in the headlines for the 'USAID Files,' so it feels like one more document from the dump. It confirms an existing story — Hollywood is bought, foreign aid is a scam — and it travels as a single copy-paste sentence that needs no link. A U.S. senator's share gave it fresh credibility, and the deletion is easy to miss.",
       "audience": "Republican base voters primed by the USAID Files coverage; Ukraine-aid skeptics; audiences hostile to Hollywood and to celebrities who back Democrats. Corrections reach Ukraine supporters and the actors' fans.",
       "counter": "Name the source: a fake 2025 video dressed up as E! News, which E! said it never made (Reuters; PolitiFact rated it Pants on Fire). Stiller paid his own way with the U.N. refugee agency, which says its goodwill ambassadors are unpaid (Snopes; AFP), and federal spending records show no USAID payments to the stars named (AFP; The Dispatch). Then the tell: the senator who shared it deleted it within a day (KSL). Real USAID waste and fraud cases are worth discussing — this isn't one.",
@@ -6734,6 +6836,20 @@
         "Democrats stole America."
       ],
       "amplifiers": "Right: Joe Hoft (joehoft.com) and Unite4Freedom's Harry Haury; @jjauthor (the most-engaged post in our sample); Kari Lake ('Do not certify until you VERIFY the vote,' earlier this month); activists such as Kevin Sorbo, Gunther Eagleman and Scott Presler, whom X News named in the related push against Senate Republicans; and many small accounts quote-posting Hoft.",
+      "spreaders": [
+        {
+          "personId": "kari-lake",
+          "role": "amplifier",
+          "reach": 3105786
+        },
+        {
+          "personId": "jjauthor",
+          "role": "amplifier",
+          "firstSeen": "2026-11-24T00:25:03Z",
+          "topPostUrl": "https://x.com/jjauthor/status/2125433900109533458",
+          "reach": 254505
+        }
+      ],
       "whyItWorks": "A huge round number sounds like an audit finding, and the article borrows the language of federal law (NVRA, HAVA) and accounting ('material' errors). It hands disappointed voters one concrete demand with a deadline — don't certify — as states finish their canvasses this month. It joins the Michigan Wi-Fi and forensic-audit claims into one story, and the size of the Democratic wave makes a stolen election feel plausible to people who never saw it coming.",
       "audience": "Trump voters stunned by the landslide; election-integrity activists; Republican county and state officials facing certification deadlines; low-trust voters who read messy voter rolls as proof of illegal votes.",
       "counter": "Use their own source. Unite4Freedom says the 38 million are records 'flagged for further investigation,' not proven illegal registrations, and a voter roll with people who moved or died is not a ballot cast illegally. Certification is a legal duty, not a vote of confidence, and Iowa's Republican secretary of state defended his state's results. Point out who isn't buying it: Cleta Mitchell, Michael Flynn and Stop the Steal's Ali Alexander all said this landslide was real (Democracy Docket).",
@@ -7050,6 +7166,36 @@
         "Minnesota has no chance unless they're thrown out."
       ],
       "amplifiers": "Right: @wpmnewsdask and copy-paste 'paid leave' posts, @TrumpWorld_QQ, @America1st_org and Gateway Pundit (Sharia-mortgage video), reply swarms under Sen. Amy Klobuchar's posts; carried from earlier: Trump's Thanksgiving Truth Social post, @DisrespectedThe, @MichaelARothman, Rep. Tom Emmer's clip. On the other side: CAIR-Minnesota, @manonfilms, @faisalkutty, Somali-diaspora accounts and local news coverage of Yusuf's death.",
+      "spreaders": [
+        {
+          "personId": "trumpworld-qq",
+          "role": "amplifier",
+          "firstSeen": "2026-11-29T20:48:48Z",
+          "topPostUrl": "https://x.com/TrumpWorld_QQ/status/2127142757789843515",
+          "reach": 28754
+        },
+        {
+          "personId": "faisal-kutty",
+          "role": "debunker",
+          "firstSeen": "2026-11-28T21:01:30Z",
+          "topPostUrl": "https://x.com/faisalkutty/status/2126783566050906541",
+          "reach": 17264
+        },
+        {
+          "personId": "disrespected-trucker",
+          "role": "amplifier",
+          "firstSeen": "2026-11-28T23:29:25Z",
+          "topPostUrl": "https://x.com/DisrespectedThe/status/2126820789949476913",
+          "reach": 671412
+        },
+        {
+          "personId": "ma-rothman",
+          "role": "amplifier",
+          "firstSeen": "2026-11-29T10:48:26Z",
+          "topPostUrl": "https://x.com/MichaelARothman/status/2126991672588521620",
+          "reach": 94006
+        }
+      ],
       "whyItWorks": "It attaches a specific-sounding number to a real, heavily covered set of Minnesota fraud prosecutions, so it feels like data rather than a slur. The welfare-use figures are partly true — survey data show high benefit use — and that true part carries the false conclusion that the community doesn't work and can be 'thrown out.' Each new Somali-related headline, even a sympathetic one like Yusuf's death, pulls the same replies back into view.",
       "audience": "Immigration hawks and the Republican base; Minnesota conservatives following the fraud cases; voters angry about housing costs and welfare spending. The same news cycle mobilizes Somali Americans, Muslim advocacy groups and Minnesota Democrats who blame the rhetoric for real-world danger.",
       "counter": "Lead with the person and the facts: a father of five was killed at work, and prosecutors upgraded the charge to murder (MPR News; Star Tribune). Then citizenship: about 95% of Somalis in Minnesota are U.S. citizens, most born here (New York Post, citing the state demographer). Benefit use is high, but Medicaid and SNAP cover low-wage workers, and Somali Minnesotans' labor-force participation (about 72%) is above the state's 68% — receiving benefits doesn't mean not working (PolitiFact; Minnesota Reformer). Fraud cases are real and are being prosecuted; the '2%' figure has no source.",
@@ -7580,6 +7726,13 @@
         "The list came from an 'extremely trustworthy source within the organization.'"
       ],
       "amplifiers": "Right: @DeepLeaksHQ (the Nov. 29 post cited by Lead Stories) and copy-paste accounts reposting the image. Pushing back: Aaron Parnas, Brian Krassenstein and Harry Sisson (who has said before he was never paid by the DNC), plus Lead Stories and X News summaries.",
+      "spreaders": [
+        {
+          "personId": "deep-leaks",
+          "role": "originator",
+          "reach": 265937
+        }
+      ],
       "whyItWorks": "It looks like leaked evidence: a spreadsheet with names, follower counts and a blacked-out column reads as a document, and the 'inside source' line signals insider access nobody can check. It also sits on a real, documented fact — progressive dark-money groups have funded creator programs — so the false version borrows credibility from the true one.",
       "audience": "Republican-leaning users already suspicious of progressive creators; audiences primed by the 2025 dark-money creator stories; people who distrust political influencers on either side.",
       "counter": "Name the source: the identical image was posted March 22, 2025 by @akafaceUS, and the sheet looks like a talent roster, not a payroll (Lead Stories). FEC records show the DNC's services corporation paid Palette Media $210,000 in 2022 for paid media; nothing links that to the creators listed. What is documented is separate: Aaron Parnas told the Columbia Journalism Review he received $24,000 from the Sixteen Thirty Fund's Chorus program in early 2025 — funding from a nonprofit, not the DNC — and creators are not required to disclose such payments (CJR; CNN). Argue for disclosure rules on both parties' creators rather than defending a made-up list.",
@@ -7973,6 +8126,13 @@
         "He wants to fly in Iranians and give them free housing and jobs in Michigan."
       ],
       "amplifiers": "@jimmieX07's original and follow-up 'BREAKING' posts; @TrumpNews_Baby, @Ellaemairl and @CirclrCool77 reposts that added invented Trump and Musk reactions; and reply chains from accounts that have attacked El-Sayed since his office photos went viral.",
+      "spreaders": [
+        {
+          "personId": "jimmiex07",
+          "role": "originator",
+          "reach": 16365
+        }
+      ],
       "whyItWorks": "It looks like a news alert and borrows the language of liberal values — women's rights, religious freedom, separation of church and state — so it can recruit people who would never share an openly anti-Muslim post. It is pinned to something people already saw (photos of his hijab-wearing wife in his Senate office) and something true (he plans to swear in on a Quran). Adding fake Trump and Musk reactions supplies social proof. And it lands in the gap before he takes office, when there is no record of his Senate conduct to check against.",
       "audience": "Voters primed by months of attacks on El-Sayed's faith during the Michigan race; secular and Christian conservatives who see Islam as a threat to women's rights; and casual users who trust 'BREAKING' formatting and celebrity reactions.",
       "counter": "He hasn't taken office, has no staff rule, and no outlet, Senate record or statement shows any such order (MEAWW). The 'Trump attack' and 'Musk challenge' quotes are fabricated too; even the posts that spread them concede the claim is 'unverified.' Federal law bars a Senate office from imposing religious dress on employees, and El-Sayed has said nothing of the kind. Point people to the source: a viral account that writes 'BREAKING' over invented quotes.",

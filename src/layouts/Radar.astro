@@ -55,7 +55,8 @@ const ogImageAlt = imageAlt ?? `${SITE_NAME}: rising opposition narratives from 
 const onDisinfo = path === disinfoHref || path === "/disinfo";
 const onAbout = path === "/about";
 const onHistory = path === "/narratives" || path.startsWith("/narratives/");
-const onNarratives = !onDisinfo && !onAbout && !onHistory && path !== "/snapshots";
+const onPeople = path === "/people" || path.startsWith("/people/");
+const onNarratives = !onDisinfo && !onAbout && !onHistory && !onPeople && path !== "/snapshots";
 
 /** Same labels as the old switch; bare dates get AM/PM so morning and evening editions are distinct. */
 function pillLabel(index: number): string {
@@ -124,6 +125,7 @@ const pill =
           <a class={navLink} href={narrativesHref} aria-current={onNarratives ? "page" : undefined}>Narratives</a>
           <a class={navLink} href="/narratives" aria-current={onHistory ? "page" : undefined}>History</a>
           <a class={navLink} href={disinfoHref} aria-current={onDisinfo ? "page" : undefined}>Disinformation</a>
+          <a class={navLink} href="/people" aria-current={onPeople ? "page" : undefined}>People</a>
         </nav>
         <Image
           src={mascot}
@@ -134,10 +136,11 @@ const pill =
           class="ml-auto size-9 rounded-full border border-primary/40 bg-muted object-contain p-0.5 md:ml-2"
         />
       </div>
-      <nav class="mx-auto flex max-w-6xl gap-1 px-4 pb-2 md:hidden" aria-label="Primary mobile">
+      <nav class="scrollbar-none mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4 pb-2 md:hidden" aria-label="Primary mobile">
         <a class={navLink} href={narrativesHref} aria-current={onNarratives ? "page" : undefined}>Narratives</a>
         <a class={navLink} href="/narratives" aria-current={onHistory ? "page" : undefined}>History</a>
         <a class={navLink} href={disinfoHref} aria-current={onDisinfo ? "page" : undefined}>Disinfo</a>
+        <a class={navLink} href="/people" aria-current={onPeople ? "page" : undefined}>People</a>
       </nav>
       <div class="border-t">
         <nav class="scrollbar-none mx-auto flex max-w-6xl items-center gap-2 overflow-x-auto px-4 py-2 sm:px-6" aria-label="Snapshots">
@@ -172,6 +175,7 @@ const pill =
           <a class="text-muted-foreground hover:text-primary" href="/about">How momentum is scored</a>
           <a class="text-muted-foreground hover:text-primary" href={disinfoHref}>Fact-checked claims</a>
           <a class="text-muted-foreground hover:text-primary" href="/narratives">Narrative history</a>
+          <a class="text-muted-foreground hover:text-primary" href="/people">Who's pushing them</a>
           <a class="text-muted-foreground hover:text-primary" href="/snapshots">Archive</a>
         </div>
       </div>

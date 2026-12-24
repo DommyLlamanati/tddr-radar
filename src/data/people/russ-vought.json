@@ -1,0 +1,14 @@
+{
+  "id": "russ-vought",
+  "displayName": "Russ Vought",
+  "type": "politician",
+  "lean": "Right",
+  "shortBio": "Director of the White House Office of Management and Budget (OMB).",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@russvought",
+      "url": "https://x.com/russvought"
+    }
+  ]
+}

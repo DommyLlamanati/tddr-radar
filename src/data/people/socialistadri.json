@@ -1,0 +1,14 @@
+{
+  "id": "socialistadri",
+  "displayName": "@socialistadri",
+  "type": "influencer",
+  "lean": "Left",
+  "shortBio": "Clip account for a left-wing livestreamer's shows.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@socialistadri",
+      "url": "https://x.com/socialistadri"
+    }
+  ]
+}

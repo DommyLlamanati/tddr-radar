@@ -1,0 +1,14 @@
+{
+  "id": "wutangkids",
+  "displayName": "@WUTangKids",
+  "type": "influencer",
+  "lean": "Left",
+  "shortBio": "Large politics, sports and music commentary account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@WUTangKids",
+      "url": "https://x.com/WUTangKids"
+    }
+  ]
+}

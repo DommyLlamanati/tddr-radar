@@ -1,0 +1,14 @@
+{
+  "id": "wall-street-apes",
+  "displayName": "Wall Street Apes",
+  "type": "influencer",
+  "lean": "Right",
+  "shortBio": "Large right-wing news commentary account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@WallStreetApes",
+      "url": "https://x.com/WallStreetApes"
+    }
+  ]
+}

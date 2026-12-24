@@ -1,0 +1,14 @@
+{
+  "id": "mike-lee",
+  "displayName": "Sen. Mike Lee",
+  "type": "politician",
+  "lean": "Right",
+  "shortBio": "U.S. Senator (R-UT).",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@BasedMikeLee",
+      "url": "https://x.com/BasedMikeLee"
+    }
+  ]
+}

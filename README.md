@@ -33,6 +33,8 @@ npm run preview      # serve the production build
 | `/disinfo` | Fact-checks for the latest snapshot |
 | `/narratives/[id]` | A narrative from the latest snapshot |
 | `/about` | Methodology for the snapshot on the dashboard, plus how to add the next file |
+| `/people` | Narrative spreaders: tagged public figures, outlets and large accounts, sortable by reach, narratives touched, or how early they show up |
+| `/people/[id]` | One person: bio, accounts, narrative timeline, topic mix, interim hit rate, co-spreaders, corrections link |
 
 Filters and sorting are a React island. Side and sort are also written to the query string (`?side=right&sort=volume`). Everything else is static HTML. The default theme is dark; the header toggles light mode and remembers the choice.
 
@@ -165,3 +167,25 @@ New snapshot JSON files get their own images and meta automatically.
 - Matching (see `src/lib/history.ts`): same slug, then the hand-checked `SLUG_ALIASES` list for renamed slugs, then a strict title fallback (same side, 60%+ shared key words, older card seen in the last 2 snapshots). Each history uses its most recent slug; old slugs redirect.
 - Status: rising = +5 on its previous sighting or new in the latest snapshot; fading = 8+ below its own peak; at peak = otherwise on the board; gone = not in the latest snapshot.
 - What's new (homepage and each snapshot page) compares with the immediately previous snapshot. Big riser = +8 momentum points, or 24h X posts at least doubled to 1,000+.
+
+## People and spreaders
+
+The people registry lives in `src/data/people/`, one JSON file per person, outlet or large account. The filename must equal `id`.
+
+```json
+{
+  "id": "kari-lake",
+  "displayName": "Kari Lake",
+  "type": "politician",
+  "lean": "Right",
+  "shortBio": "Trump administration official leading the U.S. Agency for Global Media (USAGM).",
+  "accounts": [{ "platform": "x", "handle": "@KariLake", "url": "https://x.com/KariLake" }]
+}
+```
+
+- `type`: `politician` | `pundit` | `outlet` | `influencer` | `anonymous`. `lean`: `Right` | `Left` | `Nonpartisan` | `Unclear`.
+- Any narrative in a snapshot can carry an optional `spreaders` array: `{ personId, role, firstSeen?, topPostUrl?, reach? }` with `role` one of `originator`, `amplifier`, `debunker`. `firstSeen` is the timestamp of the person's earliest fetched post on the narrative, `topPostUrl` is their most-engaged fetched post, and `reach` is the account's follower count when tagged. Leave a field out when it is not known; never estimate it.
+- `npm run check:data` (and so every build) fails on an unknown `personId`, a person tagged twice on one narrative, or a `reach` under `PEOPLE_RULES.minFollowers` (15,000, in `src/data/schema.ts`).
+- Only public figures, outlets and large accounts are tracked, never private individuals. New people are added by hand after review; the snapshot routines only suggest them.
+- Stats on the person pages are computed at build time in `src/lib/people.ts` and never stored: narratives touched (originated / amplified / debunked), median hours after each narrative's first Radar sighting (via the matching in `src/lib/history.ts`), topic mix (keyword rules in `src/lib/topics.ts`), co-spreaders, and an interim hit rate: the share of their narratives checked by an established fact-checker (`FACT_CHECK_OUTLETS` in `src/lib/people.ts`) that were rated false or fabricated, shown once at least 3 have such a check. It moves to the fact-check ledger once that exists.
+- Every story page shows a "Who's pushing this" strip when the narrative has spreaders.

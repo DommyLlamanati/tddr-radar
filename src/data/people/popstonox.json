@@ -1,0 +1,14 @@
+{
+  "id": "popstonox",
+  "displayName": "Popstonox",
+  "type": "influencer",
+  "lean": "Unclear",
+  "shortBio": "Politics news aggregator account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@Popstonox",
+      "url": "https://x.com/Popstonox"
+    }
+  ]
+}

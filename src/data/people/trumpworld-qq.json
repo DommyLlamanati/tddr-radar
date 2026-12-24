@@ -1,0 +1,14 @@
+{
+  "id": "trumpworld-qq",
+  "displayName": "@TrumpWorld_QQ",
+  "type": "anonymous",
+  "lean": "Right",
+  "shortBio": "Pseudonymous pro-Trump commentary account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@TrumpWorld_QQ",
+      "url": "https://x.com/TrumpWorld_QQ"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dem-womens-caucus",
+  "displayName": "Democratic Women's Caucus",
+  "type": "politician",
+  "lean": "Left",
+  "shortBio": "Caucus of the Democratic women in the U.S. House.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@DemWomenCaucus",
+      "url": "https://x.com/DemWomenCaucus"
+    }
+  ]
+}

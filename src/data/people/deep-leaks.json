@@ -1,0 +1,14 @@
+{
+  "id": "deep-leaks",
+  "displayName": "Deep Leaks",
+  "type": "anonymous",
+  "lean": "Right",
+  "shortBio": "Pseudonymous 'leaks' account on X.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@DeepLeaksHQ",
+      "url": "https://x.com/DeepLeaksHQ"
+    }
+  ]
+}

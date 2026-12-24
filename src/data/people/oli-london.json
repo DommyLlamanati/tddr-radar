@@ -1,0 +1,14 @@
+{
+  "id": "oli-london",
+  "displayName": "Oli London",
+  "type": "pundit",
+  "lean": "Right",
+  "shortBio": "Conservative commentator, author and news contributor.",
+  "accounts": [
+    {
+      "platform": "x",
+      "handle": "@OliLondonTV",
+      "url": "https://x.com/OliLondonTV"
+    }
+  ]
+}
