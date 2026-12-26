@@ -1,0 +1,4733 @@
+{
+  "id": "2026-12-26",
+  "updatedAt": "2026-12-26T07:16:00-05:00",
+  "updatedLabel": "Dec 26, 2026 · 7:16 AM ET (Morning)",
+  "timezone": "America/New_York",
+  "title": "Cuba military-strike alarm explodes +165% to #1 on U.S. X as Epstein files & ICE locator fights surge",
+  "summary": "Boxing Day discourse is dominated by a massive +165% surge in Cuba military-strike alarm (60.8K posts, #1 U.S. trend at 349.6K) after WSJ and Fox News reported Trump is weighing strikes and Reuters verified a U.S. warship off Playa Covarrubias. Elsewhere, the DOJ/Vance Epstein files standoff jumped +38% (13.4K), ICE's Christmas Eve detainee-locator ruling climbed +36% (2.0K, 4.93x accel), and fresh fact-check storms hit Mike Johnson's false '90% Trump approval' claim (92.3x accel) and Trump's Christmas Day blue-state crime post (33.87x accel).",
+  "trends": {
+    "pulledAtLabel": "Dec 26, 2026 · 7:15 AM ET",
+    "names": [
+      "Cuba",
+      "Good Saturday",
+      "Boxing Day",
+      "Jaidyn",
+      "Karlissa",
+      "Rams",
+      "Snape",
+      "Blueface",
+      "Stafford",
+      "Seahawks",
+      "McVay",
+      "#FirstNewYearWithMyPlanet",
+      "Maldives",
+      "Ryan Clark",
+      "Happy Kwanzaa"
+    ],
+    "detail": "Pulled live from X U.S. trends (WOEID 23424977). 'Cuba' leads the entire U.S. trend board at 349.6K posts alongside 'Havana' (11.7K) amid WSJ, WaPo, and Reuters reporting on potential U.S. military strikes and naval movements."
+  },
+  "countsPulledLabel": "Dec 26, 2026 · 7:16 AM ET",
+  "hottestQueryDetail": "Cuba invasion & military-strike rhetoric leads all tracked queries at 60,787 posts in the last 24 hours (+165% vs. Dec 25 evening, 2.6x vs. 6-day average), followed by the Epstein Files Transparency Act II deadline clash at 13,447 posts (+38%).",
+  "factCheckOutletsDetail": "Cross-checked against Snopes, FactCheck.org, What the Fact, Morning Consult, Reuters, AP, and WSJ reporting across Dec 21–26, 2026.",
+  "oppositionNote": {
+    "lead": "Viral math gaffes and court orders break through the Christmas lull",
+    "body": "While holiday traffic cut raw volume by 35–65% on personality feuds like Rand Paul's Festivus report, Fort Bliss, and Tucker vs. Hegseth, concrete institutional clashes and self-debunking clips broke through on Christmas Day: Mullin's '110%' murder-rate claim, the Massachusetts federal judge's ICE detainee-locator order, DOJ's Dec 30 Texas voter-roll demand, and a +25% surge in the DOJ Epstein files deadline fight. On the Right, Trump's public rebuke of John McEntee's 'big, fat mistake' Iran speech reactivated the AmericaFest foreign-policy rift."
+  },
+  "methodology": [
+    "Every count in this evening snapshot was pulled from X's recent-search counts endpoint at hourly granularity for the 168-hour window ending 5:17 PM ET Friday, Dec 25, 2026, paired with the live U.S. X trends list pulled at 5:14 PM ET.",
+    "Score = 50% Volume Index (log10-scaled against the 22,907-post 24h ceiling) + 30% Acceleration Index (last 24h divided by prior 6-day daily average, capped at 3.0x) + 20% Coverage Index (up to 70 pts for independent outlets capped at 7, plus 30 pts if on live U.S. X trends).",
+    "Spreader tags map only verified accounts in the people registry (15,000+ followers) that are named in a narrative's amplifiers text or cited in its sources, with live follower counts pulled via X user lookup."
+  ],
+  "formula": {
+    "volumeWeight": 0.5,
+    "accelWeight": 0.3,
+    "coverageWeight": 0.2,
+    "volumeCeilingPosts": 60787,
+    "accelCap": 3,
+    "coverageOutletCap": 7,
+    "coverageOutletPoints": 70,
+    "trendBonus": 30,
+    "last24hWindow": "7:16 AM ET Dec 25, 2026 through 7:16 AM ET Dec 26, 2026 (exactly 24 hours)",
+    "sevenDayWindow": "a 168-hour window from 7:16 AM ET Dec 19, 2026 through 7:16 AM ET Dec 26, 2026"
+  },
+  "chartCaption": "Composite momentum (0–100) combining log-scaled 24h X volume (50%), 24h-vs-6d acceleration (30%), and news-outlet + U.S. trend coverage (20%) for the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+  "volumeChartCaption": "Raw English-language X post volume over the 24 hours ending 7:16 AM ET Dec 26, 2026. Cuba strike rhetoric (60.8K) accounts for more volume than the next four narratives combined.",
+  "dailyChartCaption": "Seven-day daily X post trajectories (Dec 19–26, 2026 ET; asterisks mark partial first and final days).",
+  "noFactCheckNote": "No standalone formal fact-check published on this narrative yet; claims are tracked against primary news reporting and official statements.",
+  "feedCaption": "All 20 tracked Right and Far Left opposition narratives ranked by live Christmas evening momentum.",
+  "disinfo": {
+    "caption": "Active false or misleading claims spreading over the Christmas holiday: Mike Johnson's false '90% Trump approval' CNN claim, Markwayne Mullin's mathematically impossible '110% murder drop' claim, viral '7-day Cuba ultimatum' rumors, and a fabricated Trump Christianity Truth Social quote debunked by Snopes.",
+    "caveatLead": "Verification note",
+    "caveatBody": "Disinformation items reflect live fact-checks and source-verification reporting published by independent outlets; viral clips and hoaxes often continue climbing on X for 24–48 hours after formal debunks.",
+    "links": [
+      {
+        "title": "Did Trump post that no one has sacrificed more for Christianity than him? (False / Fabricated)",
+        "site": "Snopes",
+        "date": "Dec 25, 2026",
+        "href": "https://mail.snopes.com/p/did-trump-post-that-no-one-has-sacrificed-more-for-christianity-than-him"
+      },
+      {
+        "title": "Fact check: Did Markwayne Mullin say murder rates are down 110 percent because of Trump's policies?",
+        "site": "What the Fact",
+        "date": "Dec 25, 2026",
+        "href": "https://whatthefact.app/fact-checks/2026-12-25-mullin-murder-rates-down-110-percent-trump"
+      },
+      {
+        "title": "Claim comparing Congress work hours to SNAP requirements lacks context",
+        "site": "Snopes",
+        "date": "Dec 24, 2026",
+        "href": "https://www.snopes.com/news/2026/12/24/congress-work-hours-snap/"
+      },
+      {
+        "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were 'On the Verge of Losing' SNAP",
+        "site": "FactCheck.org",
+        "date": "Dec 21, 2026",
+        "href": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/"
+      },
+      {
+        "title": "Morning Consult Political Intelligence Weekly Tracker (Trump Approval Polling)",
+        "site": "Morning Consult",
+        "date": "Dec 2026",
+        "href": "https://intel.morningconsult.com/mc-content/trackers/donald-trump-congress-policy-republicans-polling"
+      }
+    ]
+  },
+  "sourceListIntro": "Primary reporting, fact-checks, and top-engaged X posts verified for the Dec 26, 2026 morning snapshot.",
+  "sourceList": [
+    {
+      "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+      "site": "The Wall Street Journal",
+      "date": "Dec 25, 2026",
+      "href": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f"
+    },
+    {
+      "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
+      "site": "Reuters",
+      "date": "Dec 25, 2026",
+      "href": "https://www.reuters.com/world/americas/trump-says-rubio-speaking-cuba-describes-country-a-very-weakened-state-2026-12-25/"
+    },
+    {
+      "title": "Cuba on edge as rumors of potential US military action rattle island",
+      "site": "Reuters",
+      "date": "Dec 25, 2026",
+      "href": "https://www.reuters.com/world/americas/cuba-edge-rumors-potential-us-military-action-rattle-island-2026-12-25/"
+    },
+    {
+      "title": "Trump says Rubio talks to Cuba 'a lot', calls island a 'failed nation'",
+      "site": "Al Jazeera",
+      "date": "Dec 25, 2026",
+      "href": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+    },
+    {
+      "title": "Next News Network post on Trump's 'failed nation' remarks and Rubio talks",
+      "site": "X (@nextnews)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/nextnews/status/2136571435304845603"
+    },
+    {
+      "title": "Judge orders ICE to restore names of detainees to online locator",
+      "site": "X (@SkylineReport)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/SkylineReport/status/2136577945837695415"
+    },
+    {
+      "title": "Judge tosses two anti-ICE protest convictions and orders new trial",
+      "site": "X (@Newsweek)",
+      "date": "Dec 26, 2026",
+      "href": "https://x.com/Newsweek/status/2136798376666558754"
+    },
+    {
+      "title": "NYT report on new temporary ICE detention facility near Buffalo",
+      "site": "X (@GetTheDailyDirt)",
+      "date": "Dec 26, 2026",
+      "href": "https://x.com/GetTheDailyDirt/status/2136797210209620163"
+    },
+    {
+      "title": "Democrats trade barbs with DOJ as Epstein files fight spills into holiday season",
+      "site": "WKOW / AP",
+      "date": "Dec 25, 2026",
+      "href": "https://www.wkow.com/news/national/democrats-trade-barbs-with-doj-as-epstein-files-fight-spills-into-holiday-season/article_0b223b62-4414-5fc9-8657-c16819973621.html"
+    },
+    {
+      "title": "New Congressional Epstein Files Probe Roadmap Names JD Vance, Kash Patel and Karoline Leavitt",
+      "site": "IBTimes UK",
+      "date": "Dec 25, 2026",
+      "href": "https://www.ibtimes.co.uk/democrats-epstein-files-investigation-roadmap-officials-1838909"
+    },
+    {
+      "title": "Redacted post on the holiday Epstein Files Transparency Act fight",
+      "site": "X (@RedactedNews)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/RedactedNews/status/2136439330700657149"
+    },
+    {
+      "title": "Trump posts Christmas message focused on crime, immigration and midterm elections",
+      "site": "NBC News",
+      "date": "Dec 25, 2026",
+      "href": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410"
+    },
+    {
+      "title": "Trump says 'America is Great Again' while calling out blue state crime in Christmas post",
+      "site": "Fox News",
+      "date": "Dec 25, 2026",
+      "href": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post"
+    },
+    {
+      "title": "Trump takes aim at NYC subway crime in fiery Christmas message",
+      "site": "X (@nypost)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/nypost/status/2136496794804605158"
+    },
+    {
+      "title": "Trump shares Christmas message on crime, midterm losses",
+      "site": "X (@thehill)",
+      "date": "Dec 26, 2026",
+      "href": "https://x.com/thehill/status/2136735268178694156"
+    },
+    {
+      "title": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
+      "site": "The Hill",
+      "date": "Dec 25, 2026",
+      "href": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/"
+    },
+    {
+      "title": "Stephen A. Smith: Dems' lopsided midterms win, ICE's constant issues defined chaotic 2026",
+      "site": "NewsNation",
+      "date": "Dec 25, 2026",
+      "href": "https://www.newsnationnow.com/cuomo-show/stephen-a-smith-dems-lopsided-midterms-win-ices-constant-issues-defined-chaotic-2026/"
+    },
+    {
+      "title": "Mila Joy post amplifying Stephen A. Smith's midterm warning",
+      "site": "X (@Milajoy)",
+      "date": "Dec 26, 2026",
+      "href": "https://x.com/Milajoy/status/2136634280587756006"
+    },
+    {
+      "title": "Lucas Sanders post clipping Mike Johnson's 90% approval claim",
+      "site": "X (@LucasSa56947288)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/LucasSa56947288/status/2136556113029918900"
+    },
+    {
+      "title": "Damaan post quoting Mike Johnson's 90% approval remark",
+      "site": "X (@Damaan4u33)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/Damaan4u33/status/2136569261405450692"
+    },
+    {
+      "title": "Morning Consult Political Intelligence Weekly Tracker",
+      "site": "Morning Consult",
+      "date": "Dec 2026",
+      "href": "https://intel.morningconsult.com/mc-content/trackers/donald-trump-congress-policy-republicans-polling"
+    },
+    {
+      "title": "China's Commerce Ministry warns US AI chip export bill would cause supply-chain chaos",
+      "site": "X (@myequityempire)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/myequityempire/status/2136471219117678815"
+    },
+    {
+      "title": "House 331–0 vote on AI chip export controls surprises prediction markets",
+      "site": "X (@swap_ox)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/swap_ox/status/2136503733769195593"
+    },
+    {
+      "title": "Democrats Ready For War With White House Over Defense Spending",
+      "site": "FOX News Radio",
+      "date": "Dec 26, 2026",
+      "href": "https://radio.foxnews.com/2026/12/26/democrats-ready-for-war-with-white-house-over-defense-spending/"
+    },
+    {
+      "title": "Senate wraps up votes for the year, leaving defense bill behind",
+      "site": "POLITICO",
+      "date": "Dec 20, 2026",
+      "href": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122"
+    },
+    {
+      "title": "Chris Martenson post on NDAA stalling in the Senate",
+      "site": "X (@chrismartenson)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/chrismartenson/status/2136465912119128075"
+    },
+    {
+      "title": "Conservative reaction to Schumer's SCOTUS remarks ahead of Jan. 3 Senate takeover",
+      "site": "X (@JackLombardi_ii)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/JackLombardi_ii/status/2136552561545191561"
+    },
+    {
+      "title": "Commentary on progressive backlash over Schumer's 'advise and consent' stance",
+      "site": "X (@esqonfire)",
+      "date": "Dec 26, 2026",
+      "href": "https://x.com/esqonfire/status/2136617973985194191"
+    },
+    {
+      "title": "'People being unmurdered': Markwayne Mullin roasted over 'Christmas miracle' claim",
+      "site": "Raw Story",
+      "date": "Dec 25, 2026",
+      "href": "https://www.rawstory.com/markwayne-mullin-rate/"
+    },
+    {
+      "title": "Markwayne Mullin Touts Mathematical Impossibility When Crediting Trump For Lowering Crime Rate",
+      "site": "Mediaite",
+      "date": "Dec 25, 2026",
+      "href": "https://www.mediaite.com/media/news/markwayne-mullin-touts-mathematical-impossibility-when-crediting-trump-for-lowering-crime-rate/"
+    },
+    {
+      "title": "Viral X post mocking Mullin's 110% murder-rate claim",
+      "site": "X (@fire_starter457)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/fire_starter457/status/2136537903736189364"
+    },
+    {
+      "title": "Trump Hails SpaceX Shares Landing in Kids' Accounts",
+      "site": "Benzinga",
+      "date": "Dec 22, 2026",
+      "href": "https://www.benzinga.com/markets/tech/26/12/64364195/spacex-shares-trump-accounts-kids-trump-tremendous-advantage-worst-enemies"
+    },
+    {
+      "title": "Most parents have not claimed Trump accounts for their children",
+      "site": "The Washington Post",
+      "date": "Dec 21, 2026",
+      "href": "https://www.washingtonpost.com/politics/2026/12/21/most-parents-have-not-claimed-trump-accounts-their-children/"
+    },
+    {
+      "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+      "site": "NPR",
+      "date": "Dec 22, 2026",
+      "href": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+    },
+    {
+      "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+      "site": "Reuters",
+      "date": "Dec 21, 2026",
+      "href": "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/"
+    },
+    {
+      "title": "Trump Announces New Trump Account Donations From Uber, Fannie Mae And Freddie Mac",
+      "site": "Forbes",
+      "date": "Dec 21, 2026",
+      "href": "https://www.forbes.com/sites/saradorn/2026/12/21/trump-announces-new-trump-account-donations-from-uber-frannie-mae-and-freddie-mac/"
+    },
+    {
+      "title": "Trump boosts child investment accounts as parental sign-ups lag",
+      "site": "NBC News",
+      "date": "Dec 21, 2026",
+      "href": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796"
+    },
+    {
+      "title": "Are Trump Accounts real? Yes. Here is who could have a SpaceX share",
+      "site": "USA Today",
+      "date": "Dec 21, 2026",
+      "href": "https://www.usatoday.com/story/news/politics/2026/12/21/trump-accounts-announcement-eligibility-spacex-share/93329901007/"
+    },
+    {
+      "title": "SpaceX shares hit Trump Accounts today",
+      "site": "Axios",
+      "date": "Dec 21, 2026",
+      "href": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts"
+    },
+    {
+      "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children's Accounts TODAY!",
+      "site": "The White House",
+      "date": "Dec 21, 2026",
+      "href": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/?query-11-page=133"
+    },
+    {
+      "title": "Millions of Kids Receive SpaceX Stock in Trump Accounts",
+      "site": "X News",
+      "date": "Dec 21, 2026",
+      "href": "https://x.com/i/trending/2135037836680425828"
+    },
+    {
+      "title": "Ted Cruz Praises Trump at Trump Accounts Event for Kids' Future",
+      "site": "X News",
+      "date": "Dec 21, 2026",
+      "href": "https://x.com/i/trending/2135121400167833741"
+    },
+    {
+      "title": "The fine print on Musk's Trump Accounts gift",
+      "site": "POLITICO",
+      "date": "Dec 22, 2026",
+      "href": "https://www.politico.com/newsletters/morning-money/2026/12/22/the-fine-print-on-musks-trump-accounts-gift-01223745"
+    },
+    {
+      "title": "Trump Hosts Roundtable on Booming Trump Accounts Program",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135110719440040419"
+    },
+    {
+      "title": "Trump Appears to Doze Off at Mar-a-Lago Trump Accounts Event",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135142669793763653"
+    },
+    {
+      "title": "Ted Cruz Praises Trump's Impact on Kids, Draws Online Mockery",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135479967689650287"
+    },
+    {
+      "title": "@OwenGregorian sharing NY Post coverage of Hegseth calling Carlson's bribe claim a 'shameless smear'",
+      "site": "X",
+      "date": "Dec 24, 2026",
+      "href": "https://x.com/OwenGregorian/status/2136095456576913842"
+    },
+    {
+      "title": "Tucker Carlson Warns of Iran Energy Crisis, Questions Hegseth's Adelson Ties",
+      "site": "Benzinga",
+      "date": "Dec 23, 2026",
+      "href": "https://www.benzinga.com/news/politics/26/12/64397536/tucker-carlson-accuses-pete-hegseth-of-pushing-for-strikes-on-irans-civilian-energy-sites-warns-retaliation-could-worsen-conflict-in-gulf"
+    },
+    {
+      "title": "Tucker Carlson Says Hegseth Urged Strikes on Iran's Civilian Energy Sites; Defense Chief Calls Post a 'Shameless Smear'",
+      "site": "IBTimes UK",
+      "date": "Dec 23, 2026",
+      "href": "https://www.ibtimes.co.uk/carlson-hegseth-iran-energy-strikes-allegation-1840537"
+    },
+    {
+      "title": "Tucker Carlson Claims Hegseth Pushed 'Radical Escalation' on Iran, Cites 'Great Depression' Warning",
+      "site": "IBTimes UK",
+      "date": "Dec 23, 2026",
+      "href": "https://www.ibtimes.co.uk/tucker-carlson-claims-hegseth-pushed-radical-escalation-iran-cites-great-depression-warning-1840538"
+    },
+    {
+      "title": "Hegseth urged strikes on Iran energy sites before Jan. 3, Tucker Carlson claims",
+      "site": "Turkiye Today",
+      "date": "Dec 23, 2026",
+      "href": "https://www.turkiyetoday.com/world/hegseth-urged-strikes-on-iran-energy-sites-before-jan-3-tucker-carlson-claims-3235112"
+    },
+    {
+      "title": "Tucker Carlson and Pete Hegseth Trade Barbs Into the Night Over Alleged Iran War Push: 'Fake Garbage'",
+      "site": "Mediaite",
+      "date": "Dec 23, 2026",
+      "href": "https://www.mediaite.com/media/news/tucker-carlson-and-pete-hegseth-trade-barbs-into-the-night-over-alleged-iran-war-push-fake-garbage/"
+    },
+    {
+      "title": "Tucker Carlson Says Pete Hegseth Wants To Strike Iran's Civilian Energy Sites",
+      "site": "The Daily Caller",
+      "date": "Dec 23, 2026",
+      "href": "https://dailycaller.com/2026/12/23/tucker-carlson-pete-hegseth-strike-iran-energy-sites/"
+    },
+    {
+      "title": "Tucker Carlson Takes on Hegseth, Accuses Him Of Pushing For 'Radical Escalation' In Iran. He Denies It.",
+      "site": "IBTimes",
+      "date": "Dec 23, 2026",
+      "href": "https://www.ibtimes.com/carlson-accuses-hegseth-iran-escalation-plan-3811231"
+    },
+    {
+      "title": "MJTruthUltra (@MJTruthUltra) on Tucker Carlson vs. Pete Hegseth Iran Strike Feud",
+      "site": "X",
+      "date": "Dec 23, 2026",
+      "href": "https://x.com/MJTruthUltra/status/2135766555283574885"
+    },
+    {
+      "title": "John McEntee defends Trump's Epstein veto, refuses to disavow Nick Fuentes",
+      "site": "Newsweek",
+      "date": "Dec 24, 2026",
+      "href": "https://www.newsweek.com/john-mcentee-defends-trumps-epstein-veto-refuses-to-disavow-nick-fuentes-12866822"
+    },
+    {
+      "title": "John McEntee Tells CNN He Welcomes Support From Nick Fuentes",
+      "site": "Mediaite",
+      "date": "Dec 25, 2026",
+      "href": "https://www.mediaite.com/media/tv/viral-conservative-speaker-tells-cnn-hed-welcome-support-from-nick-fuentes-there-will-be-no-disavowals/"
+    },
+    {
+      "title": "McEntee says support from Fuentes is 'welcome'",
+      "site": "The Hill",
+      "date": "Dec 25, 2026",
+      "href": "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/"
+    },
+    {
+      "title": "Trump praises Eisenkot after talks on Syria withdrawal, Saudi normalization, Iran",
+      "site": "JTA / The Forward",
+      "date": "Dec 22, 2026",
+      "href": "https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago/"
+    },
+    {
+      "title": "Trump meets with Israeli Prime Minister Gadi Eisenkot: Live updates, reactions, more",
+      "site": "New York Post",
+      "date": "Dec 22, 2026",
+      "href": "https://nypost.com/2026/12/22/us-news/trump-meets-with-israeli-prime-minister-gadi-eisenkot-live-updates-reactions-more/"
+    },
+    {
+      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "site": "Reuters",
+      "date": "Dec 22, 2026",
+      "href": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+    },
+    {
+      "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents",
+      "site": "NPR",
+      "date": "Dec 22, 2026",
+      "href": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents"
+    },
+    {
+      "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+      "site": "Fox News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
+    },
+    {
+      "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in 'whirlwind' visit",
+      "site": "The Times of Israel",
+      "date": "Dec 22, 2026",
+      "href": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+    },
+    {
+      "title": "Netanyahu accuses Eisenkot and Liberman of nixing Iran strike",
+      "site": "JTA",
+      "date": "Dec 21, 2026",
+      "href": "https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike"
+    },
+    {
+      "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+      "site": "Euronews",
+      "date": "Dec 22, 2026",
+      "href": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+    },
+    {
+      "title": "Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says",
+      "site": "CBS News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+    },
+    {
+      "title": "Eisenkot Meets Trump Amid Netanyahu's Strike Accusations",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135157956949782876"
+    },
+    {
+      "title": "Eisenkot Gifts Trump Sculpture from Son's Gaza Death Site",
+      "site": "X News",
+      "date": "Dec 22, 2026",
+      "href": "https://x.com/i/trending/2135479971875586088"
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "site": "BBC News",
+      "date": "Dec 23, 2026",
+      "href": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+    },
+    {
+      "title": "'Hopefully, They'll Behave. Otherwise, We'll Just Finish It Off': Trump Warns Iran",
+      "site": "Benzinga",
+      "date": "Dec 23, 2026",
+      "href": "https://www.benzinga.com/news/politics/26/12/64426935/trump-strikes-iran-nuclear"
+    },
+    {
+      "title": "Wall Street Journal Walks Back Op-Ed's Claim That El-Sayed Supports the Slaughter of Jews",
+      "site": "Haaretz",
+      "date": "Dec 24, 2026",
+      "href": "https://www.haaretz.com/us-news/2026-12-24/ty-article/.premium/wsj-walks-back-op-eds-claim-that-el-sayed-supports-the-slaughter-of-jews"
+    },
+    {
+      "title": "Abdul El-Sayed Demands WSJ Retract 'Insane Statement'",
+      "site": "Mediaite",
+      "date": "Dec 24, 2026",
+      "href": "https://www.mediaite.com/politics/this-is-libel-el-sayed-demands-wall-street-journal-retract-insane-statement-and-issue-apology/"
+    },
+    {
+      "title": "Abdul El-Sayed Slams Wall Street Journal Over 'Libel' Op-Ed, Demands Retraction",
+      "site": "TheWrap",
+      "date": "Dec 24, 2026",
+      "href": "https://www.thewrap.com/culture-lifestyle/culture/abdul-el-sayed-slams-wall-street-journal-over-op-ed-demands-retraction/"
+    },
+    {
+      "title": "El-Sayed accuses WSJ of libel over 'slaughter of Jews' opinion piece",
+      "site": "UPI",
+      "date": "Dec 24, 2026",
+      "href": "https://www.upi.com/Top_News/US/2026/12/24/abdul-el-sayed-wall-street-journal-libel/8671798139624/"
+    },
+    {
+      "title": "@AlizaLicht criticizing El-Sayed's Holocaust and Israel remarks",
+      "site": "X",
+      "date": "Dec 24, 2026",
+      "href": "https://x.com/AlizaLicht/status/2136145087985750277"
+    },
+    {
+      "title": "Twitchy (@TwitchyTeam) on Abdul El-Sayed's WSJ Libel Demand and Correction",
+      "site": "X",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/TwitchyTeam/status/2136259378533499320"
+    },
+    {
+      "title": "Viral X post distinguishing Medicare for All from universal insurance subsidies",
+      "site": "X (@TWOTIMESABITCH)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/TWOTIMESABITCH/status/2136467158645322129"
+    },
+    {
+      "title": "Conservative pushback blaming Democrats for healthcare costs",
+      "site": "X (@ConstitustionX)",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/ConstitustionX/status/2136477071249723840"
+    },
+    {
+      "title": "@_Zeets viral defense of Pablo Torre on Adelson & Kraft (3.6K+ likes)",
+      "site": "X",
+      "date": "Dec 24, 2026",
+      "href": "https://x.com/_Zeets/status/2136088575091626058"
+    },
+    {
+      "title": "Pablo Torre faces antisemitism accusations for discussion on Jewish sports team owners",
+      "site": "OutKick / Fox News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.foxnews.com/outkick-sports/pablo-torre-faces-antisemitism-accusations-discussion-jewish-sports-team-owners"
+    },
+    {
+      "title": "Sports host Pablo Torre draws backlash over antisemitic attack on Miriam Adelson",
+      "site": "Israel National News",
+      "date": "Dec 22, 2026",
+      "href": "https://www.israelnationalnews.com/news/439342"
+    },
+    {
+      "title": "Politics in U.S. sports: Fines, career threats, and pro-Israel team owners",
+      "site": "The Jerusalem Post",
+      "date": "Dec 22, 2026",
+      "href": "https://www.jpost.com/sports/article-919099"
+    },
+    {
+      "title": "Pablo Torre On Sports, Israel, and Going to College with Vivek Ramaswamy and Mark Zuckerberg",
+      "site": "Zeteo",
+      "date": "Dec 21, 2026",
+      "href": "https://zeteo.com/p/pablo-torre"
+    },
+    {
+      "title": "Clay Travis (@ClayTravis) on Pablo Torre & Adelson Remarks",
+      "site": "X",
+      "date": "Dec 24, 2026",
+      "href": "https://x.com/ClayTravis/status/2135891957281145177"
+    },
+    {
+      "title": "Drop Site (@DropSiteNews) on Backlash to Pablo Torre's Zeteo Interview",
+      "site": "X",
+      "date": "Dec 23, 2026",
+      "href": "https://x.com/DropSiteNews/status/2135857229681365058"
+    },
+    {
+      "title": "@socialistadri Pushing Back on Attacks Against Mehdi Hasan & Pablo Torre",
+      "site": "X",
+      "date": "Dec 23, 2026",
+      "href": "https://x.com/socialistadri/status/2135837700817350858"
+    },
+    {
+      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+      "site": "Reuters",
+      "date": "Dec 19, 2026",
+      "href": "https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/"
+    },
+    {
+      "title": "Thomas Massie refuses to apologise to Melania Trump over Epstein files claim",
+      "site": "PinkNews",
+      "date": "Dec 20, 2026",
+      "href": "https://www.thepinknews.com/2026/12/20/massie-melania-epstein-files-2026/"
+    },
+    {
+      "title": "Melania Trump demands apology from Massie over Epstein allegations",
+      "site": "UPI",
+      "date": "Dec 19, 2026",
+      "href": "https://www.upi.com/Top_News/US/2026/12/19/melania-trump-apology-thomas-massie-jeffrey-epstein/8891797728555/"
+    },
+    {
+      "title": "Massie doesn't apologize for Melania Trump, Epstein files comments",
+      "site": "Cincinnati Enquirer",
+      "date": "Dec 20, 2026",
+      "href": "https://www.cincinnati.com/story/news/politics/2026/12/20/thomas-massie-melania-trump-epstein-files-meet-press/93321185007/"
+    },
+    {
+      "title": "Massie teases 2028 run, continues Melania Trump criticism",
+      "site": "USA Today",
+      "date": "Dec 20, 2026",
+      "href": "https://www.usatoday.com/story/news/politics/2026/12/20/thomas-massie-melania-trump-epstein-files-meet-press/93319855007/"
+    },
+    {
+      "title": "ThePatrioticBlonde (@ImBreckWorsham) on Melania Trump vs. Rep. Thomas Massie",
+      "site": "X",
+      "date": "Dec 23, 2026",
+      "href": "https://x.com/ImBreckWorsham/status/2135834857716486168"
+    },
+    {
+      "title": "jimmieX07 (@jimmieX07) on Melania Trump and Rep. Thomas Massie Epstein Feud",
+      "site": "X",
+      "date": "Dec 24, 2026",
+      "href": "https://x.com/jimmieX07/status/2136140299017609526"
+    },
+    {
+      "title": "ICE detainer placed on Michigan murder suspect released by Biden admin: sources",
+      "site": "Fox News",
+      "date": "Dec 24, 2026",
+      "href": "https://www.foxnews.com/us/suspect-charged-murder-michigan-teen-illegal-immigrant-released-biden-admin-sources"
+    },
+    {
+      "title": "Illegal immigrant teen denied bond in Michigan girl's stabbing death",
+      "site": "Fox News",
+      "date": "Dec 24, 2026",
+      "href": "https://www.foxnews.com/us/illegal-immigrant-15-accused-killing-girl-days-before-her-christmas-birthday-chief-vows-justice"
+    },
+    {
+      "title": "@Johnnypatriot64 blaming Biden and Harris over Shelby Township suspect release",
+      "site": "X",
+      "date": "Dec 24, 2026",
+      "href": "https://x.com/Johnnypatriot64/status/2136105504493445629"
+    },
+    {
+      "title": "@ConstitustionX viral Christmas Eve post on Michigan teen stabbing",
+      "site": "X",
+      "date": "Dec 24, 2026",
+      "href": "https://x.com/ConstitustionX/status/2136067866801942801"
+    },
+    {
+      "title": "DOJ wants Texas voters' personal information",
+      "site": "The Washington Post",
+      "date": "Dec 25, 2026",
+      "href": "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/"
+    },
+    {
+      "title": "Trump administration to investigate Texas voter registration issues from 2026 election",
+      "site": "Votebeat",
+      "date": "Dec 23, 2026",
+      "href": "https://www.votebeat.org/texas/2026/12/23/trump-department-justice-request-texas-voter-roll-2026-election/"
+    },
+    {
+      "title": "State officials haven't said if DOJ will get Texas' voters data",
+      "site": "The Dallas Morning News",
+      "date": "Dec 25, 2026",
+      "href": "https://www.dallasnews.com/news/politics/article/state-officials-haven-t-said-doj-get-texas-22596659.php"
+    },
+    {
+      "title": "@typocatCAv2 post on DOJ's Dec 30 Texas voter-roll request",
+      "site": "X",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/typocatCAv2/status/2136315366200766847"
+    },
+    {
+      "title": "@GOP_is_Gutless counter-post citing 500,000 voter application backlog",
+      "site": "X",
+      "date": "Dec 25, 2026",
+      "href": "https://x.com/GOP_is_Gutless/status/2136579141533389125"
+    },
+    {
+      "title": "Did Trump post that no one has sacrificed more for Christianity than him? (False / Fabricated)",
+      "site": "Snopes",
+      "date": "Dec 25, 2026",
+      "href": "https://mail.snopes.com/p/did-trump-post-that-no-one-has-sacrificed-more-for-christianity-than-him"
+    },
+    {
+      "title": "Fact check: Did Markwayne Mullin say murder rates are down 110 percent because of Trump's policies?",
+      "site": "What the Fact",
+      "date": "Dec 25, 2026",
+      "href": "https://whatthefact.app/fact-checks/2026-12-25-mullin-murder-rates-down-110-percent-trump"
+    },
+    {
+      "title": "Claim comparing Congress work hours to SNAP requirements lacks context",
+      "site": "Snopes",
+      "date": "Dec 24, 2026",
+      "href": "https://www.snopes.com/news/2026/12/24/congress-work-hours-snap/"
+    },
+    {
+      "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were 'On the Verge of Losing' SNAP",
+      "site": "FactCheck.org",
+      "date": "Dec 21, 2026",
+      "href": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/"
+    }
+  ],
+  "narratives": [
+    {
+      "id": "cuba-invasion-rhetoric",
+      "title": "Cuba military-strike alarm explodes +165% to 60.8K posts as Cuba trends #1 on U.S. X",
+      "side": "Far Left",
+      "momentum": 96,
+      "volumeIndex": 100,
+      "accelIndex": 87,
+      "coverageIndex": 100,
+      "posts24h": 60787,
+      "posts7d": 200974,
+      "priorDailyAvg": 23364.5,
+      "accel": 2.6,
+      "outlets": 10,
+      "trendingUS": true,
+      "query": "Cuba (invasion OR invade OR Trump OR Rubio OR military OR \"failed nation\") lang:en",
+      "sentiment": "Alarmed, anti-interventionist, polarized",
+      "sentimentNote": "Surging war-escalation anxiety after WSJ and Fox News report Trump is weighing military strikes against Cuba while Reuters verifies U.S. naval movements near Havana.",
+      "summary": "Cuba surged to the #1 U.S. X trend (349.6K posts) alongside 'Havana' (11.7K) after The Wall Street Journal and Fox News reported President Trump is weighing military strikes and expanded economic measures against Cuba over Christmas while top advisers urge caution. Reuters verified the USS Hershel 'Woody' Williams operating 7–12 km off Cuba amid Guantanamo drills, The Washington Post reported U.S. intel assessing Cuba acquired 300+ Russian and Iranian drones since 2023, and Rep. Ro Khanna called to end the U.S. fuel blockade amid island-wide blackouts.",
+      "talkingPoints": [
+        "Trump is flirting with an unauthorized military intervention in Cuba right after calling the island a 'failed nation' and tightening an energy blockade that has triggered blackouts.",
+        "Warships off Playa Covarrubias, air-raid drills in Havana, and WSJ reporting on strike options show regime-change hawks around Marco Rubio pushing another Latin American war.",
+        "Unverified viral posts claiming Trump issued a '7-day ultimatum' to Miguel Díaz-Canel are fueling panic even as no U.S. military operation has been launched."
+      ],
+      "amplifiers": "Progressive lawmakers like Rep. Ro Khanna, foreign-policy commentators like Ben Rhodes, anti-war X accounts, and pro-intervention MAGA accounts including @GuntherEagleman and Next News Network (@nextnews) amplifying WSJ, Reuters, Fox News, and Washington Post reports.",
+      "spreaders": [
+        {
+          "personId": "next-news-network",
+          "role": "amplifier",
+          "firstSeen": "2026-12-25T21:15:00.000Z",
+          "topPostUrl": "https://x.com/nextnews/status/2136571435304845603",
+          "reach": 157631
+        }
+      ],
+      "whyItWorks": "Combines verified naval movements and major-paper reporting (WSJ, WaPo, Reuters) with high-stakes war fears and viral rumors of an imminent ultimatum.",
+      "audience": "Anti-war progressives, Cuban-American voters on both sides, foreign-policy watchers, and general X users seeing Cuba at #1 on U.S. trends.",
+      "counter": "Separate confirmed diplomatic pressure, Guantanamo drills, and intelligence reporting from unverified viral claims of an imminent invasion or 7-day ultimatum, while demanding congressional oversight on any use of force.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 19544
+        },
+        {
+          "label": "Dec 20",
+          "value": 24802
+        },
+        {
+          "label": "Dec 21",
+          "value": 22959
+        },
+        {
+          "label": "Dec 22",
+          "value": 21388
+        },
+        {
+          "label": "Dec 23",
+          "value": 20257
+        },
+        {
+          "label": "Dec 24",
+          "value": 26238
+        },
+        {
+          "label": "Dec 25",
+          "value": 38245
+        },
+        {
+          "label": "Dec 26*",
+          "value": 27541
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 732
+        },
+        {
+          "label": "9 AM",
+          "value": 903
+        },
+        {
+          "label": "10 AM",
+          "value": 1089
+        },
+        {
+          "label": "11 AM",
+          "value": 1364
+        },
+        {
+          "label": "12 PM",
+          "value": 1388
+        },
+        {
+          "label": "1 PM",
+          "value": 1397
+        },
+        {
+          "label": "2 PM",
+          "value": 1344
+        },
+        {
+          "label": "3 PM",
+          "value": 1354
+        },
+        {
+          "label": "4 PM",
+          "value": 1210
+        },
+        {
+          "label": "5 PM",
+          "value": 1246
+        },
+        {
+          "label": "6 PM",
+          "value": 1316
+        },
+        {
+          "label": "7 PM",
+          "value": 1347
+        },
+        {
+          "label": "8 PM",
+          "value": 2080
+        },
+        {
+          "label": "9 PM",
+          "value": 3946
+        },
+        {
+          "label": "10 PM",
+          "value": 6371
+        },
+        {
+          "label": "11 PM",
+          "value": 6159
+        },
+        {
+          "label": "12 AM",
+          "value": 5147
+        },
+        {
+          "label": "1 AM",
+          "value": 4494
+        },
+        {
+          "label": "2 AM",
+          "value": 3495
+        },
+        {
+          "label": "3 AM",
+          "value": 3419
+        },
+        {
+          "label": "4 AM",
+          "value": 3181
+        },
+        {
+          "label": "5 AM",
+          "value": 3168
+        },
+        {
+          "label": "6 AM",
+          "value": 3572
+        },
+        {
+          "label": "7 AM",
+          "value": 1065
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+          "site": "The Wall Street Journal",
+          "date": "Dec 25, 2026",
+          "href": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f"
+        },
+        {
+          "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
+          "site": "Reuters",
+          "date": "Dec 25, 2026",
+          "href": "https://www.reuters.com/world/americas/trump-says-rubio-speaking-cuba-describes-country-a-very-weakened-state-2026-12-25/"
+        },
+        {
+          "title": "Cuba on edge as rumors of potential US military action rattle island",
+          "site": "Reuters",
+          "date": "Dec 25, 2026",
+          "href": "https://www.reuters.com/world/americas/cuba-edge-rumors-potential-us-military-action-rattle-island-2026-12-25/"
+        },
+        {
+          "title": "Trump says Rubio talks to Cuba 'a lot', calls island a 'failed nation'",
+          "site": "Al Jazeera",
+          "date": "Dec 25, 2026",
+          "href": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+        },
+        {
+          "title": "Next News Network post on Trump's 'failed nation' remarks and Rubio talks",
+          "site": "X (@nextnews)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/nextnews/status/2136571435304845603"
+        }
+      ],
+      "defaultOpen": true
+    },
+    {
+      "id": "ice-detentions-christmas-database",
+      "title": "Federal judge's Christmas Eve order to restore 'disappeared' ICE detainees climbs +36% (2.0K posts, 4.93x accel)",
+      "side": "Far Left",
+      "momentum": 79,
+      "volumeIndex": 69,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "posts24h": 2019,
+      "posts7d": 4475,
+      "priorDailyAvg": 409.3,
+      "accel": 4.93,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "(ICE OR \"Robert Reich\") (detainees OR detention OR immigrants OR \"ICE centers\" OR \"ICE detainee\") (Christmas OR database OR judge OR disappeared) lang:en",
+      "sentiment": "Outraged, due-process focused, urgent",
+      "sentimentNote": "Sustained 4.93x acceleration as a Boston federal judge halts DHS's September removal of detainees from ICE's public locator alongside new reporting on a Buffalo tent detention site.",
+      "summary": "Discussion of ICE detention transparency climbed +36% to 2,019 posts (4.93x acceleration) following a Boston federal judge's Christmas Eve order requiring ICE to restore thousands of detainees with final removal orders to its public online locator while litigation proceeds. The story compounded with New York Times reporting on a new 100-bed temporary ICE facility near Buffalo dubbed New York's 'Alligator Alcatraz' and a separate federal ruling tossing two anti-ICE protest convictions.",
+      "talkingPoints": [
+        "DHS quietly stripped thousands of detainees with final removal orders from ICE's public locator in September, leaving families and attorneys unable to find where people were being held.",
+        "A Boston federal judge intervened on Christmas Eve to restore public tracking, validating due-process warnings from immigration advocates.",
+        "Paired with the new tent-like detention site near Buffalo, critics argue ICE enforcement is operating outside normal transparency safeguards."
+      ],
+      "amplifiers": "Civil-liberties accounts including @SkylineReport, legal commentators, Newsweek, The New York Times, and conservative counter-accounts like The Post Millennial highlighting court rulings releasing detainees.",
+      "whyItWorks": "The phrase 'disappeared from the database' paired with a Christmas Eve court order creates an immediate, tangible human-rights story that resonates beyond immigration activists.",
+      "audience": "Civil-liberties advocates, progressive X users, legal journalists, and moderate voters concerned about basic due process.",
+      "counter": "Highlight that public detainee locators are a baseline rule-of-law safeguard that helps courts, attorneys, and families function without impeding lawful enforcement.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 668
+        },
+        {
+          "label": "Dec 20",
+          "value": 99
+        },
+        {
+          "label": "Dec 21",
+          "value": 227
+        },
+        {
+          "label": "Dec 22",
+          "value": 180
+        },
+        {
+          "label": "Dec 23",
+          "value": 208
+        },
+        {
+          "label": "Dec 24",
+          "value": 784
+        },
+        {
+          "label": "Dec 25",
+          "value": 1945
+        },
+        {
+          "label": "Dec 26*",
+          "value": 364
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 43
+        },
+        {
+          "label": "9 AM",
+          "value": 61
+        },
+        {
+          "label": "10 AM",
+          "value": 67
+        },
+        {
+          "label": "11 AM",
+          "value": 110
+        },
+        {
+          "label": "12 PM",
+          "value": 121
+        },
+        {
+          "label": "1 PM",
+          "value": 126
+        },
+        {
+          "label": "2 PM",
+          "value": 130
+        },
+        {
+          "label": "3 PM",
+          "value": 100
+        },
+        {
+          "label": "4 PM",
+          "value": 49
+        },
+        {
+          "label": "5 PM",
+          "value": 70
+        },
+        {
+          "label": "6 PM",
+          "value": 81
+        },
+        {
+          "label": "7 PM",
+          "value": 157
+        },
+        {
+          "label": "8 PM",
+          "value": 153
+        },
+        {
+          "label": "9 PM",
+          "value": 155
+        },
+        {
+          "label": "10 PM",
+          "value": 147
+        },
+        {
+          "label": "11 PM",
+          "value": 85
+        },
+        {
+          "label": "12 AM",
+          "value": 68
+        },
+        {
+          "label": "1 AM",
+          "value": 62
+        },
+        {
+          "label": "2 AM",
+          "value": 40
+        },
+        {
+          "label": "3 AM",
+          "value": 31
+        },
+        {
+          "label": "4 AM",
+          "value": 42
+        },
+        {
+          "label": "5 AM",
+          "value": 41
+        },
+        {
+          "label": "6 AM",
+          "value": 69
+        },
+        {
+          "label": "7 AM",
+          "value": 11
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Judge orders ICE to restore names of detainees to online locator",
+          "site": "X (@SkylineReport)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/SkylineReport/status/2136577945837695415"
+        },
+        {
+          "title": "Judge tosses two anti-ICE protest convictions and orders new trial",
+          "site": "X (@Newsweek)",
+          "date": "Dec 26, 2026",
+          "href": "https://x.com/Newsweek/status/2136798376666558754"
+        },
+        {
+          "title": "NYT report on new temporary ICE detention facility near Buffalo",
+          "site": "X (@GetTheDailyDirt)",
+          "date": "Dec 26, 2026",
+          "href": "https://x.com/GetTheDailyDirt/status/2136797210209620163"
+        }
+      ],
+      "defaultOpen": true
+    },
+    {
+      "id": "blanche-epstein-files-deadline",
+      "title": "DOJ & JD Vance clash with Democrats over Epstein Files Transparency Act II deadline (+38% to 13.4K posts)",
+      "side": "Far Left",
+      "momentum": 77,
+      "volumeIndex": 86,
+      "accelIndex": 68,
+      "coverageIndex": 70,
+      "posts24h": 13447,
+      "posts7d": 52891,
+      "priorDailyAvg": 6574,
+      "accel": 2.05,
+      "outlets": 8,
+      "trendingUS": false,
+      "query": "(Blanche OR DOJ) Epstein (deadline OR files OR records OR release OR redactions OR contempt) lang:en",
+      "sentiment": "Suspicious, combative, bipartisan-skeptical",
+      "sentimentNote": "Escalating cover-up accusations as JD Vance defends the administration on Fox News while Rep. Jamie Raskin and Democrats hammer AG Todd Blanche over withheld records.",
+      "summary": "Volume on the Epstein Files Transparency Act II standoff jumped +38% overnight to 13,447 posts (2.05x acceleration) as Vice President JD Vance appeared on Fox News calling for transparency while questioning past Democratic inaction, drawing sharp pushback from Rep. Jamie Raskin and House Democrats. Critics continue spotlighting AG Todd Blanche's prior role as Trump's personal defense lawyer and the DOJ's refusal to release remaining unredacted files beyond a congressional reading room.",
+      "talkingPoints": [
+        "Attorney General Todd Blanche — Trump's former personal defense attorney — is stonewalling the congressionally overridden Epstein Files Transparency Act II.",
+        "JD Vance's Fox News pivot to blame Democrats ignores that the current DOJ controls the unredacted files and faces active lawsuits from Epstein survivors.",
+        "Conservative defenders counter that unredacted files have been available in a DOJ reading room for months and accuse Democrats of political theater."
+      ],
+      "amplifiers": "Democratic lawmakers including Rep. Jamie Raskin, Fox News clips of Vice President JD Vance, independent media outlets including Redacted (@RedactedNews), and viral commentary accounts including @drhossamsamy65 and @MAGAWatchman.",
+      "spreaders": [
+        {
+          "personId": "fox-news",
+          "role": "amplifier",
+          "reach": 29438716
+        }
+      ],
+      "whyItWorks": "Epstein transparency cuts across partisan lines, giving critics a unified corruption frame while allowing MAGA defenders to counter-punch on reading-room access.",
+      "audience": "Anti-establishment voters across the spectrum, progressive oversight watchers, and populist conservatives demanding full disclosure.",
+      "counter": "Focus on the specific statutory deadlines in the overridden Epstein Files Transparency Act II and verifiable DOJ compliance rather than partisan blame-shifting.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 6707
+        },
+        {
+          "label": "Dec 20",
+          "value": 4148
+        },
+        {
+          "label": "Dec 21",
+          "value": 4235
+        },
+        {
+          "label": "Dec 22",
+          "value": 7768
+        },
+        {
+          "label": "Dec 23",
+          "value": 6762
+        },
+        {
+          "label": "Dec 24",
+          "value": 8059
+        },
+        {
+          "label": "Dec 25",
+          "value": 12484
+        },
+        {
+          "label": "Dec 26*",
+          "value": 2728
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 275
+        },
+        {
+          "label": "9 AM",
+          "value": 363
+        },
+        {
+          "label": "10 AM",
+          "value": 396
+        },
+        {
+          "label": "11 AM",
+          "value": 594
+        },
+        {
+          "label": "12 PM",
+          "value": 777
+        },
+        {
+          "label": "1 PM",
+          "value": 778
+        },
+        {
+          "label": "2 PM",
+          "value": 812
+        },
+        {
+          "label": "3 PM",
+          "value": 755
+        },
+        {
+          "label": "4 PM",
+          "value": 804
+        },
+        {
+          "label": "5 PM",
+          "value": 817
+        },
+        {
+          "label": "6 PM",
+          "value": 973
+        },
+        {
+          "label": "7 PM",
+          "value": 764
+        },
+        {
+          "label": "8 PM",
+          "value": 706
+        },
+        {
+          "label": "9 PM",
+          "value": 670
+        },
+        {
+          "label": "10 PM",
+          "value": 646
+        },
+        {
+          "label": "11 PM",
+          "value": 589
+        },
+        {
+          "label": "12 AM",
+          "value": 480
+        },
+        {
+          "label": "1 AM",
+          "value": 351
+        },
+        {
+          "label": "2 AM",
+          "value": 307
+        },
+        {
+          "label": "3 AM",
+          "value": 341
+        },
+        {
+          "label": "4 AM",
+          "value": 331
+        },
+        {
+          "label": "5 AM",
+          "value": 398
+        },
+        {
+          "label": "6 AM",
+          "value": 410
+        },
+        {
+          "label": "7 AM",
+          "value": 110
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Democrats trade barbs with DOJ as Epstein files fight spills into holiday season",
+          "site": "WKOW / AP",
+          "date": "Dec 25, 2026",
+          "href": "https://www.wkow.com/news/national/democrats-trade-barbs-with-doj-as-epstein-files-fight-spills-into-holiday-season/article_0b223b62-4414-5fc9-8657-c16819973621.html"
+        },
+        {
+          "title": "New Congressional Epstein Files Probe Roadmap Names JD Vance, Kash Patel and Karoline Leavitt",
+          "site": "IBTimes UK",
+          "date": "Dec 25, 2026",
+          "href": "https://www.ibtimes.co.uk/democrats-epstein-files-investigation-roadmap-officials-1838909"
+        },
+        {
+          "title": "Redacted post on the holiday Epstein Files Transparency Act fight",
+          "site": "X (@RedactedNews)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/RedactedNews/status/2136439330700657149"
+        }
+      ],
+      "defaultOpen": true
+    },
+    {
+      "id": "trump-christmas-crime-message",
+      "title": "Trump's Christmas Day Truth Social blast at 'crime-infested' blue states surges at 33.87x acceleration (989 posts)",
+      "side": "Right",
+      "momentum": 76,
+      "volumeIndex": 63,
+      "accelIndex": 100,
+      "coverageIndex": 70,
+      "posts24h": 989,
+      "posts7d": 1164,
+      "priorDailyAvg": 29.2,
+      "accel": 33.87,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "Trump (\"Merry Christmas\" OR \"Christmas message\" OR \"Christmas post\") (crime OR \"blue state\" OR \"blue states\" OR immigration OR midterms) lang:en",
+      "sentiment": "Combative, triumphalist, polarizing",
+      "sentimentNote": "Sharp post-Christmas spike as Trump declares 'America is Great Again' while targeting NYC subway crime, blue-state leaders, and illegal immigrants in his holiday message.",
+      "summary": "President Trump's December 25 Truth Social Christmas message drew 989 posts at 33.87x acceleration across NBC News, Fox News, the New York Post, The Hill, Newsweek, and Al Jazeera. Trump wished 'Merry Christmas to everyone, except for those who rob, murder, and kill,' attacking 'crime-infested' Democratic-run cities, NYC subway safety, and immigration policies while touting 2025–2026 enforcement figures and brushing off GOP midterm losses.",
+      "talkingPoints": [
+        "Trump used his Christmas message to frame blue-state cities and NYC subways as plagued by violent crime and failed Democratic leadership.",
+        "Conservative outlets amplified his claim that 'America is Great Again' alongside administration figures claiming major drops in murder and 2.2 million self-deportations.",
+        "Critics mocked the holiday post as a 'rambling Christmas Day tirade' disconnected from traditional presidential holiday messages."
+      ],
+      "amplifiers": "New York Post (@nypost), Fox News Politics (@foxnewspolitics), California Post, The Hill, NBC News, and MAGA accounts summarizing Trump's holiday crime and deportation claims.",
+      "whyItWorks": "Holiday presidential statements always draw outsized attention, and pairing 'Merry Christmas' with sharp attacks on urban crime and midterms guarantees wall-to-wall outrage and conservative sharing.",
+      "audience": "MAGA base voters, conservative news consumers, and mainstream political audiences reacting to holiday-day rhetoric.",
+      "counter": "Separate verifiable national crime and border data from partisan holiday framing, noting that violent crime declines span both red and blue jurisdictions.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 24
+        },
+        {
+          "label": "Dec 20",
+          "value": 7
+        },
+        {
+          "label": "Dec 21",
+          "value": 6
+        },
+        {
+          "label": "Dec 22",
+          "value": 28
+        },
+        {
+          "label": "Dec 23",
+          "value": 21
+        },
+        {
+          "label": "Dec 24",
+          "value": 76
+        },
+        {
+          "label": "Dec 25",
+          "value": 895
+        },
+        {
+          "label": "Dec 26*",
+          "value": 107
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 2
+        },
+        {
+          "label": "9 AM",
+          "value": 8
+        },
+        {
+          "label": "10 AM",
+          "value": 31
+        },
+        {
+          "label": "11 AM",
+          "value": 76
+        },
+        {
+          "label": "12 PM",
+          "value": 65
+        },
+        {
+          "label": "1 PM",
+          "value": 93
+        },
+        {
+          "label": "2 PM",
+          "value": 88
+        },
+        {
+          "label": "3 PM",
+          "value": 71
+        },
+        {
+          "label": "4 PM",
+          "value": 65
+        },
+        {
+          "label": "5 PM",
+          "value": 115
+        },
+        {
+          "label": "6 PM",
+          "value": 74
+        },
+        {
+          "label": "7 PM",
+          "value": 50
+        },
+        {
+          "label": "8 PM",
+          "value": 47
+        },
+        {
+          "label": "9 PM",
+          "value": 30
+        },
+        {
+          "label": "10 PM",
+          "value": 37
+        },
+        {
+          "label": "11 PM",
+          "value": 30
+        },
+        {
+          "label": "12 AM",
+          "value": 16
+        },
+        {
+          "label": "1 AM",
+          "value": 26
+        },
+        {
+          "label": "2 AM",
+          "value": 6
+        },
+        {
+          "label": "3 AM",
+          "value": 16
+        },
+        {
+          "label": "4 AM",
+          "value": 8
+        },
+        {
+          "label": "5 AM",
+          "value": 7
+        },
+        {
+          "label": "6 AM",
+          "value": 20
+        },
+        {
+          "label": "7 AM",
+          "value": 8
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Trump posts Christmas message focused on crime, immigration and midterm elections",
+          "site": "NBC News",
+          "date": "Dec 25, 2026",
+          "href": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410"
+        },
+        {
+          "title": "Trump says 'America is Great Again' while calling out blue state crime in Christmas post",
+          "site": "Fox News",
+          "date": "Dec 25, 2026",
+          "href": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post"
+        },
+        {
+          "title": "Trump takes aim at NYC subway crime in fiery Christmas message",
+          "site": "X (@nypost)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/nypost/status/2136496794804605158"
+        },
+        {
+          "title": "Trump shares Christmas message on crime, midterm losses",
+          "site": "X (@thehill)",
+          "date": "Dec 26, 2026",
+          "href": "https://x.com/thehill/status/2136735268178694156"
+        }
+      ]
+    },
+    {
+      "id": "stephen-a-smith-midterms",
+      "title": "Stephen A. Smith calls Democrats' lopsided midterm sweep 'one of the worst things that happened' (317 posts, 5.58x accel)",
+      "side": "Right",
+      "momentum": 66,
+      "volumeIndex": 52,
+      "accelIndex": 100,
+      "coverageIndex": 50,
+      "posts24h": 317,
+      "posts7d": 658,
+      "priorDailyAvg": 56.8,
+      "accel": 5.58,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "\"Stephen A\" (Democrats OR midterm OR midterms OR Cuomo OR \"worst things\") lang:en",
+      "sentiment": "Cautionary, conservative-amplified, contrarian",
+      "sentimentNote": "5.58x spike as conservative influencers seize on ESPN host Stephen A. Smith's warning on Chris Cuomo's show that a 260–175 House and 56–44 Senate sweep will breed Democratic arrogance.",
+      "summary": "Clips from ESPN commentator Stephen A. Smith's NewsNation interview with Chris Cuomo accelerated 5.58x to 317 posts after Smith called Democrats' lopsided 2026 midterm victory (260–175 House, 56–44 Senate) 'one of the worst things that happened.' Conservative influencers rapidly amplified his warning that a blowout win risks breeding 'hubris and arrogance' and blocking compromise, while liberals mocked Smith's political commentary.",
+      "talkingPoints": [
+        "Even a prominent non-Republican media figure is warning that Democrats' lopsided 2026 midterm sweep will fuel party hubris and overreach.",
+        "Smith argued a runaway majority reduces incentives for bipartisan compromise just as Democrats prepare to take both chambers in January.",
+        "Critics on the left dismissed the remark as contrarian punditry designed for cable-news clips."
+      ],
+      "amplifiers": "Conservative X influencers including Mila Joy (@Milajoy), NewsNation, The Hill, The Comeback, and X News clipping the Cuomo interview.",
+      "spreaders": [
+        {
+          "personId": "mila-joy",
+          "role": "amplifier",
+          "firstSeen": "2026-12-26T01:24:43.000Z",
+          "topPostUrl": "https://x.com/Milajoy/status/2136634280587756006",
+          "reach": 598730
+        }
+      ],
+      "whyItWorks": "Criticism of Democrats coming from a mainstream sports-media celebrity gives the Right a 'third-party validator' clip right before the new Congress convenes.",
+      "audience": "Conservative X users, sports-and-politics crossover audiences, and swing voters wary of one-party overreach.",
+      "counter": "Note that voters delivered a clear mandate in November; the real test for the incoming Congress is delivering measurable results on costs, healthcare, and oversight rather than chasing cable-news narratives.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 5
+        },
+        {
+          "label": "Dec 20",
+          "value": 2
+        },
+        {
+          "label": "Dec 21",
+          "value": 0
+        },
+        {
+          "label": "Dec 22",
+          "value": 8
+        },
+        {
+          "label": "Dec 23",
+          "value": 3
+        },
+        {
+          "label": "Dec 24",
+          "value": 243
+        },
+        {
+          "label": "Dec 25",
+          "value": 362
+        },
+        {
+          "label": "Dec 26*",
+          "value": 35
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 17
+        },
+        {
+          "label": "9 AM",
+          "value": 21
+        },
+        {
+          "label": "10 AM",
+          "value": 23
+        },
+        {
+          "label": "11 AM",
+          "value": 34
+        },
+        {
+          "label": "12 PM",
+          "value": 20
+        },
+        {
+          "label": "1 PM",
+          "value": 15
+        },
+        {
+          "label": "2 PM",
+          "value": 19
+        },
+        {
+          "label": "3 PM",
+          "value": 16
+        },
+        {
+          "label": "4 PM",
+          "value": 9
+        },
+        {
+          "label": "5 PM",
+          "value": 9
+        },
+        {
+          "label": "6 PM",
+          "value": 13
+        },
+        {
+          "label": "7 PM",
+          "value": 25
+        },
+        {
+          "label": "8 PM",
+          "value": 13
+        },
+        {
+          "label": "9 PM",
+          "value": 18
+        },
+        {
+          "label": "10 PM",
+          "value": 21
+        },
+        {
+          "label": "11 PM",
+          "value": 9
+        },
+        {
+          "label": "12 AM",
+          "value": 9
+        },
+        {
+          "label": "1 AM",
+          "value": 6
+        },
+        {
+          "label": "2 AM",
+          "value": 3
+        },
+        {
+          "label": "3 AM",
+          "value": 3
+        },
+        {
+          "label": "4 AM",
+          "value": 4
+        },
+        {
+          "label": "5 AM",
+          "value": 3
+        },
+        {
+          "label": "6 AM",
+          "value": 5
+        },
+        {
+          "label": "7 AM",
+          "value": 2
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
+          "site": "The Hill",
+          "date": "Dec 25, 2026",
+          "href": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/"
+        },
+        {
+          "title": "Stephen A. Smith: Dems' lopsided midterms win, ICE's constant issues defined chaotic 2026",
+          "site": "NewsNation",
+          "date": "Dec 25, 2026",
+          "href": "https://www.newsnationnow.com/cuomo-show/stephen-a-smith-dems-lopsided-midterms-win-ices-constant-issues-defined-chaotic-2026/"
+        },
+        {
+          "title": "Mila Joy post amplifying Stephen A. Smith's midterm warning",
+          "site": "X (@Milajoy)",
+          "date": "Dec 26, 2026",
+          "href": "https://x.com/Milajoy/status/2136634280587756006"
+        }
+      ]
+    },
+    {
+      "id": "mike-johnson-90-percent-approval",
+      "title": "Mike Johnson fact-checked over false claim that CNN put Trump at 90% approval (277 posts, 92.3x accel)",
+      "side": "Far Left",
+      "momentum": 66,
+      "volumeIndex": 51,
+      "accelIndex": 100,
+      "coverageIndex": 50,
+      "posts24h": 277,
+      "posts7d": 295,
+      "priorDailyAvg": 3,
+      "accel": 92.33,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "(\"Mike Johnson\" OR \"Speaker Johnson\") (\"90%\" OR \"90 percent\" OR \"approval\") lang:en",
+      "sentiment": "Incredulous, mocking, fact-check driven",
+      "sentimentNote": "Rapid 92.3x spike as viral clips show outgoing Speaker Mike Johnson claiming CNN reported Trump at 90% approval while actual CNN and YouGov polls sit in the mid-30s.",
+      "summary": "A viral clip of outgoing House Speaker Mike Johnson claiming 'CNN reported just days ago that [Trump] was at 90% [approval]. No president in US history has ever achieved numbers like that' surged to 277 posts at 92.33x acceleration on X and X News. Fact-checkers and X users quickly pointed out that CNN's actual poll put Trump's approval at 33% (66% disapproval), with Economist/YouGov and Morning Consult trackers similarly showing net approval deeply negative in the mid-30s.",
+      "talkingPoints": [
+        "Mike Johnson falsely cited CNN as reporting a 90% Trump approval rating, when CNN was showing a clip of Trump himself making the claim — while CNN's real poll had Trump at 33%.",
+        "No modern U.S. president has polled at 90% outside brief wartime rallies, and current national averages sit near 35–37% approve / 60% disapprove.",
+        "Critics frame the remark as emblematic of GOP leaders repeating demonstrably false talking points even after losing the House in the 2026 midterms."
+      ],
+      "amplifiers": "Progressive X influencers including @Damaan4u33 and @LucasSa56947288, @BBN_Press, X News, and polling trackers citing CNN, Economist/YouGov, and Morning Consult data.",
+      "spreaders": [
+        {
+          "personId": "damaan4u33",
+          "role": "debunker",
+          "firstSeen": "2026-12-25T21:06:22.000Z",
+          "topPostUrl": "https://x.com/Damaan4u33/status/2136569261405450692",
+          "reach": 93558
+        },
+        {
+          "personId": "lucassa56947288",
+          "role": "debunker",
+          "firstSeen": "2026-12-25T20:14:07.000Z",
+          "topPostUrl": "https://x.com/LucasSa56947288/status/2136556113029918900",
+          "reach": 94330
+        }
+      ],
+      "whyItWorks": "A blatant, easily disproved numerical claim from a top congressional leader invites instant clip-sharing and side-by-side poll screenshots.",
+      "audience": "Political news junkies, progressive X users, and persuadable voters who recognize a 90% approval claim as obviously detached from reality.",
+      "counter": "Pair the exact quote with current multi-pollster averages (CNN 33%, Economist/YouGov, Morning Consult) so the correction rests on transparent data rather than partisan snark.",
+      "factChecks": [
+        {
+          "claim": "Outgoing Speaker Mike Johnson claimed CNN reported President Trump's approval rating at 90%.",
+          "rating": "False",
+          "detail": "No national poll of the general public places Trump at 90% approval; CNN's poll showed 33% approval and 66% disapproval, in line with YouGov and Morning Consult averages in the mid-30s.",
+          "href": "https://intel.morningconsult.com/mc-content/trackers/donald-trump-congress-policy-republicans-polling",
+          "outlet": "Morning Consult / X News Fact-Check"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 1
+        },
+        {
+          "label": "Dec 20",
+          "value": 3
+        },
+        {
+          "label": "Dec 21",
+          "value": 3
+        },
+        {
+          "label": "Dec 22",
+          "value": 3
+        },
+        {
+          "label": "Dec 23",
+          "value": 3
+        },
+        {
+          "label": "Dec 24",
+          "value": 4
+        },
+        {
+          "label": "Dec 25",
+          "value": 223
+        },
+        {
+          "label": "Dec 26*",
+          "value": 55
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 0
+        },
+        {
+          "label": "9 AM",
+          "value": 1
+        },
+        {
+          "label": "10 AM",
+          "value": 1
+        },
+        {
+          "label": "11 AM",
+          "value": 0
+        },
+        {
+          "label": "12 PM",
+          "value": 1
+        },
+        {
+          "label": "1 PM",
+          "value": 9
+        },
+        {
+          "label": "2 PM",
+          "value": 10
+        },
+        {
+          "label": "3 PM",
+          "value": 24
+        },
+        {
+          "label": "4 PM",
+          "value": 29
+        },
+        {
+          "label": "5 PM",
+          "value": 27
+        },
+        {
+          "label": "6 PM",
+          "value": 32
+        },
+        {
+          "label": "7 PM",
+          "value": 27
+        },
+        {
+          "label": "8 PM",
+          "value": 24
+        },
+        {
+          "label": "9 PM",
+          "value": 17
+        },
+        {
+          "label": "10 PM",
+          "value": 11
+        },
+        {
+          "label": "11 PM",
+          "value": 9
+        },
+        {
+          "label": "12 AM",
+          "value": 12
+        },
+        {
+          "label": "1 AM",
+          "value": 2
+        },
+        {
+          "label": "2 AM",
+          "value": 5
+        },
+        {
+          "label": "3 AM",
+          "value": 5
+        },
+        {
+          "label": "4 AM",
+          "value": 11
+        },
+        {
+          "label": "5 AM",
+          "value": 13
+        },
+        {
+          "label": "6 AM",
+          "value": 4
+        },
+        {
+          "label": "7 AM",
+          "value": 3
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Lucas Sanders post clipping Mike Johnson's 90% approval claim",
+          "site": "X (@LucasSa56947288)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/LucasSa56947288/status/2136556113029918900"
+        },
+        {
+          "title": "Damaan post quoting Mike Johnson's 90% approval remark",
+          "site": "X (@Damaan4u33)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/Damaan4u33/status/2136569261405450692"
+        },
+        {
+          "title": "Morning Consult Political Intelligence Weekly Tracker",
+          "site": "Morning Consult",
+          "date": "Dec 2026",
+          "href": "https://intel.morningconsult.com/mc-content/trackers/donald-trump-congress-policy-republicans-polling"
+        }
+      ]
+    },
+    {
+      "id": "trump-ai-chip-control-bill",
+      "title": "China warns of 'chaos' as Trump pledges to sign Congress's 331–0 AI chip export-control bill (3.3K posts, 1.37x accel)",
+      "side": "Right",
+      "momentum": 65,
+      "volumeIndex": 74,
+      "accelIndex": 46,
+      "coverageIndex": 70,
+      "posts24h": 3302,
+      "posts7d": 17743,
+      "priorDailyAvg": 2406.8,
+      "accel": 1.37,
+      "outlets": 8,
+      "trendingUS": false,
+      "query": "Trump (\"AI chip\" OR \"chip export\" OR \"chip control\" OR \"chip curb\" OR \"Nvidia\") (sign OR veto OR China OR bill) lang:en",
+      "sentiment": "Hawkish, bipartisan-vindicated, market-watching",
+      "sentimentNote": "Steady 3.3K-post momentum as Beijing's Commerce Ministry blasts the bipartisan export-control bill that Trump vowed to sign despite earlier prediction-market bets on a veto.",
+      "summary": "Discussion of President Trump's pledge to sign Congress's 331–0 China AI chip export-control bill held strong at 3,302 posts (1.37x acceleration) after China's Commerce Ministry warned the legislation would cause 'chaos' in global supply chains. Hawks on both sides framed the near-unanimous House vote and Trump's commitment to sign as a decisive check on advanced semiconductor transfers to Beijing.",
+      "talkingPoints": [
+        "China's Commerce Ministry warning of supply-chain 'chaos' is treated by China hawks as confirmation the 331–0 export controls have real teeth.",
+        "Polymarket and tech-lobby expectations of a Trump veto collapsed after Trump confirmed he will sign the bill.",
+        "Supporters emphasize rare bipartisan unity on blocking advanced AI chips from reaching Chinese military and state labs."
+      ],
+      "amplifiers": "China-hawk lawmakers, semiconductor-policy analysts, financial X accounts (@myequityempire, @swap_ox), and national-security press.",
+      "whyItWorks": "Blends U.S.–China tech rivalry, a rare 331–0 congressional vote, and an immediate angry reaction from Beijing that validates the narrative.",
+      "audience": "Tech and finance watchers, national-security hawks, and bipartisan voters concerned about AI competition with China.",
+      "counter": "Highlight that durable bipartisan export controls require allied coordination and clear enforcement rules, not last-minute veto suspense.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 278
+        },
+        {
+          "label": "Dec 20",
+          "value": 749
+        },
+        {
+          "label": "Dec 21",
+          "value": 1286
+        },
+        {
+          "label": "Dec 22",
+          "value": 2433
+        },
+        {
+          "label": "Dec 23",
+          "value": 3709
+        },
+        {
+          "label": "Dec 24",
+          "value": 5076
+        },
+        {
+          "label": "Dec 25",
+          "value": 3937
+        },
+        {
+          "label": "Dec 26*",
+          "value": 275
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 399
+        },
+        {
+          "label": "9 AM",
+          "value": 482
+        },
+        {
+          "label": "10 AM",
+          "value": 467
+        },
+        {
+          "label": "11 AM",
+          "value": 227
+        },
+        {
+          "label": "12 PM",
+          "value": 119
+        },
+        {
+          "label": "1 PM",
+          "value": 183
+        },
+        {
+          "label": "2 PM",
+          "value": 151
+        },
+        {
+          "label": "3 PM",
+          "value": 147
+        },
+        {
+          "label": "4 PM",
+          "value": 85
+        },
+        {
+          "label": "5 PM",
+          "value": 187
+        },
+        {
+          "label": "6 PM",
+          "value": 130
+        },
+        {
+          "label": "7 PM",
+          "value": 149
+        },
+        {
+          "label": "8 PM",
+          "value": 104
+        },
+        {
+          "label": "9 PM",
+          "value": 105
+        },
+        {
+          "label": "10 PM",
+          "value": 53
+        },
+        {
+          "label": "11 PM",
+          "value": 39
+        },
+        {
+          "label": "12 AM",
+          "value": 34
+        },
+        {
+          "label": "1 AM",
+          "value": 33
+        },
+        {
+          "label": "2 AM",
+          "value": 36
+        },
+        {
+          "label": "3 AM",
+          "value": 65
+        },
+        {
+          "label": "4 AM",
+          "value": 40
+        },
+        {
+          "label": "5 AM",
+          "value": 24
+        },
+        {
+          "label": "6 AM",
+          "value": 31
+        },
+        {
+          "label": "7 AM",
+          "value": 12
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "China's Commerce Ministry warns US AI chip export bill would cause supply-chain chaos",
+          "site": "X (@myequityempire)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/myequityempire/status/2136471219117678815"
+        },
+        {
+          "title": "House 331–0 vote on AI chip export controls surprises prediction markets",
+          "site": "X (@swap_ox)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/swap_ox/status/2136503733769195593"
+        }
+      ]
+    },
+    {
+      "id": "iran-war-probe-ndaa",
+      "title": "65-year NDAA failure & Iran war-probe showdown climbs +24% to 8.6K posts ahead of new Congress",
+      "side": "Far Left",
+      "momentum": 63,
+      "volumeIndex": 82,
+      "accelIndex": 26,
+      "coverageIndex": 70,
+      "posts24h": 8639,
+      "posts7d": 75752,
+      "priorDailyAvg": 11185.5,
+      "accel": 0.77,
+      "outlets": 9,
+      "trendingUS": false,
+      "query": "Iran (\"war\" OR strikes OR NDAA OR \"defense bill\" OR funding OR probe OR Coons OR Kuwait OR \"Hope Certificate\") (Trump OR Senate OR Democrats OR Congress OR US) lang:en",
+      "sentiment": "Critical, accountability-focused, tense",
+      "sentimentNote": "Rebounding +24% on Boxing Day as Fox News Radio and Politico highlight Democrats preparing a defense-spending and Iran-war oversight clash with the White House.",
+      "summary": "Volume on the historic first NDAA failure since 1961 and the Iran war-probe standoff climbed +24% to 8,639 posts (0.78x acceleration) as new coverage previewed incoming Democratic majorities preparing a confrontation with the White House over defense spending and Iran war limits. Viral posts contrasted Trump's remark that the Iran conflict 'cost nothing' and was 'peanuts' with the Senate falling four votes short of passing the annual defense bill.",
+      "talkingPoints": [
+        "For the first time in 65 years, Congress failed to pass the annual NDAA because of a partisan standoff over war-powers limits and oversight of the Iran conflict.",
+        "Critics juxtaposed Trump calling Iran war costs 'peanuts' with the stalled defense authorization bill.",
+        "Conservative outlets warn incoming House and Senate Democrats are preparing a 'war with the White House over defense spending' in January."
+      ],
+      "amplifiers": "Fox News Radio, Politico, independent commentators including @chrismartenson, anti-war accounts, and congressional reporters previewing January oversight hearings.",
+      "whyItWorks": "Breaks a 65-year bipartisan streak on defense legislation and ties directly into tangible war-powers and spending fights starting next week.",
+      "audience": "Defense and foreign-policy watchers, progressive anti-war voters, and conservative fiscal/national-security audiences.",
+      "counter": "Emphasize restoring regular order on defense authorization with transparent congressional war-powers oversight rather than partisan brinkmanship.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 7547
+        },
+        {
+          "label": "Dec 20",
+          "value": 9801
+        },
+        {
+          "label": "Dec 21",
+          "value": 14785
+        },
+        {
+          "label": "Dec 22",
+          "value": 13344
+        },
+        {
+          "label": "Dec 23",
+          "value": 12885
+        },
+        {
+          "label": "Dec 24",
+          "value": 7144
+        },
+        {
+          "label": "Dec 25",
+          "value": 7775
+        },
+        {
+          "label": "Dec 26*",
+          "value": 2471
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 253
+        },
+        {
+          "label": "9 AM",
+          "value": 239
+        },
+        {
+          "label": "10 AM",
+          "value": 263
+        },
+        {
+          "label": "11 AM",
+          "value": 272
+        },
+        {
+          "label": "12 PM",
+          "value": 402
+        },
+        {
+          "label": "1 PM",
+          "value": 495
+        },
+        {
+          "label": "2 PM",
+          "value": 542
+        },
+        {
+          "label": "3 PM",
+          "value": 531
+        },
+        {
+          "label": "4 PM",
+          "value": 487
+        },
+        {
+          "label": "5 PM",
+          "value": 404
+        },
+        {
+          "label": "6 PM",
+          "value": 405
+        },
+        {
+          "label": "7 PM",
+          "value": 339
+        },
+        {
+          "label": "8 PM",
+          "value": 356
+        },
+        {
+          "label": "9 PM",
+          "value": 380
+        },
+        {
+          "label": "10 PM",
+          "value": 394
+        },
+        {
+          "label": "11 PM",
+          "value": 406
+        },
+        {
+          "label": "12 AM",
+          "value": 351
+        },
+        {
+          "label": "1 AM",
+          "value": 331
+        },
+        {
+          "label": "2 AM",
+          "value": 357
+        },
+        {
+          "label": "3 AM",
+          "value": 409
+        },
+        {
+          "label": "4 AM",
+          "value": 335
+        },
+        {
+          "label": "5 AM",
+          "value": 271
+        },
+        {
+          "label": "6 AM",
+          "value": 307
+        },
+        {
+          "label": "7 AM",
+          "value": 110
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Democrats Ready For War With White House Over Defense Spending",
+          "site": "FOX News Radio",
+          "date": "Dec 26, 2026",
+          "href": "https://radio.foxnews.com/2026/12/26/democrats-ready-for-war-with-white-house-over-defense-spending/"
+        },
+        {
+          "title": "Senate wraps up votes for the year, leaving defense bill behind",
+          "site": "POLITICO",
+          "date": "Dec 20, 2026",
+          "href": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122"
+        },
+        {
+          "title": "Chris Martenson post on NDAA stalling in the Senate",
+          "site": "X (@chrismartenson)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/chrismartenson/status/2136465912119128075"
+        }
+      ]
+    },
+    {
+      "id": "schumer-scotus-nominees",
+      "title": "Progressive backlash at Chuck Schumer over Trump SCOTUS nominees edges up +4% (957 posts, 2.15x accel)",
+      "side": "Far Left",
+      "momentum": 63,
+      "volumeIndex": 62,
+      "accelIndex": 72,
+      "coverageIndex": 50,
+      "posts24h": 957,
+      "posts7d": 3633,
+      "priorDailyAvg": 446,
+      "accel": 2.15,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Schumer (\"Supreme Court\" OR SCOTUS OR nominee OR nominees) lang:en",
+      "sentiment": "Frustrated, intra-party combative, skeptical",
+      "sentimentNote": "Sustained 2.15x acceleration as both progressives and conservatives pile on Schumer for refusing to categorically rule out confirming a Trump Supreme Court pick after Jan. 3.",
+      "summary": "Criticism of incoming Senate Majority Leader Chuck Schumer edged up to 957 posts (2.15x acceleration) as progressives continued attacking his refusal to rule out a Trump Supreme Court nominee on paper before Democrats take the Senate majority on January 3. Conservative accounts simultaneously mocked the left's meltdown, arguing Schumer is trying to hedge while vowing to block 'MAGA justices.'",
+      "talkingPoints": [
+        "Progressives argue Democrats just won a 56–44 Senate majority and should not signal openness to confirming any Trump Supreme Court nominee.",
+        "Schumer's hedge — declining a blanket ban while promising to block 'too conservative' picks — satisfies neither grassroots Democrats nor Senate Republicans.",
+        "Right-wing commentators seized on the split to argue the Democratic base rejects constitutional 'advise and consent.'"
+      ],
+      "amplifiers": "Progressive X commentators, Senate-watchers, and conservative accounts including @JackLombardi_ii and @esqonfire mocking the Democratic intra-party clash.",
+      "whyItWorks": "Supreme Court fights are the highest-voltage litmus test for the Democratic base, and leadership hedging right before taking the gavel triggers instant backlash.",
+      "audience": "Progressive activists, Democratic primary voters, and conservative media highlighting Democratic divisions.",
+      "counter": "Focus on clear, principled judicial standards — constitutional fidelity, ethics, and independence — rather than hypothetical confirmation pledges.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 99
+        },
+        {
+          "label": "Dec 20",
+          "value": 46
+        },
+        {
+          "label": "Dec 21",
+          "value": 162
+        },
+        {
+          "label": "Dec 22",
+          "value": 60
+        },
+        {
+          "label": "Dec 23",
+          "value": 1341
+        },
+        {
+          "label": "Dec 24",
+          "value": 807
+        },
+        {
+          "label": "Dec 25",
+          "value": 977
+        },
+        {
+          "label": "Dec 26*",
+          "value": 141
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 35
+        },
+        {
+          "label": "9 AM",
+          "value": 51
+        },
+        {
+          "label": "10 AM",
+          "value": 50
+        },
+        {
+          "label": "11 AM",
+          "value": 66
+        },
+        {
+          "label": "12 PM",
+          "value": 54
+        },
+        {
+          "label": "1 PM",
+          "value": 55
+        },
+        {
+          "label": "2 PM",
+          "value": 70
+        },
+        {
+          "label": "3 PM",
+          "value": 65
+        },
+        {
+          "label": "4 PM",
+          "value": 45
+        },
+        {
+          "label": "5 PM",
+          "value": 47
+        },
+        {
+          "label": "6 PM",
+          "value": 45
+        },
+        {
+          "label": "7 PM",
+          "value": 52
+        },
+        {
+          "label": "8 PM",
+          "value": 44
+        },
+        {
+          "label": "9 PM",
+          "value": 44
+        },
+        {
+          "label": "10 PM",
+          "value": 48
+        },
+        {
+          "label": "11 PM",
+          "value": 45
+        },
+        {
+          "label": "12 AM",
+          "value": 45
+        },
+        {
+          "label": "1 AM",
+          "value": 21
+        },
+        {
+          "label": "2 AM",
+          "value": 21
+        },
+        {
+          "label": "3 AM",
+          "value": 21
+        },
+        {
+          "label": "4 AM",
+          "value": 9
+        },
+        {
+          "label": "5 AM",
+          "value": 8
+        },
+        {
+          "label": "6 AM",
+          "value": 13
+        },
+        {
+          "label": "7 AM",
+          "value": 3
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Conservative reaction to Schumer's SCOTUS remarks ahead of Jan. 3 Senate takeover",
+          "site": "X (@JackLombardi_ii)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/JackLombardi_ii/status/2136552561545191561"
+        },
+        {
+          "title": "Commentary on progressive backlash over Schumer's 'advise and consent' stance",
+          "site": "X (@esqonfire)",
+          "date": "Dec 26, 2026",
+          "href": "https://x.com/esqonfire/status/2136617973985194191"
+        }
+      ]
+    },
+    {
+      "id": "mullin-110-percent-murder-claim",
+      "title": "DHS Sec. Markwayne Mullin's impossible '110% drop in murder rates' claim holds 1.62x acceleration (960 posts)",
+      "side": "Far Left",
+      "momentum": 57,
+      "volumeIndex": 62,
+      "accelIndex": 54,
+      "coverageIndex": 50,
+      "posts24h": 960,
+      "posts7d": 4517,
+      "priorDailyAvg": 592.8,
+      "accel": 1.62,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "Mullin (\"110%\" OR \"110 percent\" OR \"murder rate\" OR \"murder rates\" OR unmurdered) lang:en",
+      "sentiment": "Mocking, incredulous, fact-check driven",
+      "sentimentNote": "Second day of viral ridicule over Mullin's Fox News math error ('people being unmurdered') alongside FBI homicide-rate corrections.",
+      "summary": "Mockery of DHS Secretary Markwayne Mullin's Fox News claim that U.S. murder rates fell '110%' under President Trump's policies cooled from Christmas Day's peak but stayed elevated at 960 posts (1.62x acceleration). Fact-checks and viral posts continued pairing Mullin's impossible math with Trump's 'drug prices down 500%' rhetoric and FBI statistics showing a real but far smaller multi-year homicide decline of roughly 17%.",
+      "talkingPoints": [
+        "A 110% decline in murder rates is mathematically impossible — sparking viral jokes about 'people being resurrected.'",
+        "FBI data shows homicides fell roughly 17% as part of a multi-year post-pandemic trend, not a triple-digit overnight drop.",
+        "Critics link Mullin's slip to a broader pattern of administration officials repeating exaggerated campaign numbers unchallenged on Fox News."
+      ],
+      "amplifiers": "Viral X accounts including @fire_starter457 and @SteveMcEllis, Raw Story, Mediaite, The Daily Beast, and What the Fact clipping the original Fox News broadcast.",
+      "spreaders": [
+        {
+          "personId": "fox-news",
+          "role": "originator",
+          "reach": 29438716
+        }
+      ],
+      "whyItWorks": "Self-debunking math gaffes need zero policy background to laugh at and share, turning a serious crime debate into an easy credibility hit.",
+      "audience": "Mainstream news readers, progressive X users, and independent voters skeptical of administration statistics.",
+      "counter": "Cite verified FBI homicide declines directly while separating real public-safety progress from hyperbolic cable-news claims.",
+      "factChecks": [
+        {
+          "claim": "DHS Secretary Markwayne Mullin claimed U.S. murder rates fell 110% because of President Trump's policies.",
+          "rating": "False / Mathematically Impossible",
+          "detail": "A percentage decrease in a rate cannot exceed 100%; FBI data shows a substantial but far smaller decline in homicides (~17%) that began before Trump returned to office.",
+          "href": "https://whatthefact.app/fact-checks/2026-12-25-mullin-murder-rates-down-110-percent-trump",
+          "outlet": "What the Fact"
+        }
+      ],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 0
+        },
+        {
+          "label": "Dec 20",
+          "value": 0
+        },
+        {
+          "label": "Dec 21",
+          "value": 0
+        },
+        {
+          "label": "Dec 22",
+          "value": 0
+        },
+        {
+          "label": "Dec 23",
+          "value": 0
+        },
+        {
+          "label": "Dec 24",
+          "value": 2900
+        },
+        {
+          "label": "Dec 25",
+          "value": 1558
+        },
+        {
+          "label": "Dec 26*",
+          "value": 59
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 79
+        },
+        {
+          "label": "9 AM",
+          "value": 117
+        },
+        {
+          "label": "10 AM",
+          "value": 114
+        },
+        {
+          "label": "11 AM",
+          "value": 84
+        },
+        {
+          "label": "12 PM",
+          "value": 78
+        },
+        {
+          "label": "1 PM",
+          "value": 64
+        },
+        {
+          "label": "2 PM",
+          "value": 93
+        },
+        {
+          "label": "3 PM",
+          "value": 52
+        },
+        {
+          "label": "4 PM",
+          "value": 55
+        },
+        {
+          "label": "5 PM",
+          "value": 23
+        },
+        {
+          "label": "6 PM",
+          "value": 38
+        },
+        {
+          "label": "7 PM",
+          "value": 33
+        },
+        {
+          "label": "8 PM",
+          "value": 22
+        },
+        {
+          "label": "9 PM",
+          "value": 21
+        },
+        {
+          "label": "10 PM",
+          "value": 22
+        },
+        {
+          "label": "11 PM",
+          "value": 6
+        },
+        {
+          "label": "12 AM",
+          "value": 8
+        },
+        {
+          "label": "1 AM",
+          "value": 16
+        },
+        {
+          "label": "2 AM",
+          "value": 12
+        },
+        {
+          "label": "3 AM",
+          "value": 5
+        },
+        {
+          "label": "4 AM",
+          "value": 4
+        },
+        {
+          "label": "5 AM",
+          "value": 8
+        },
+        {
+          "label": "6 AM",
+          "value": 4
+        },
+        {
+          "label": "7 AM",
+          "value": 2
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "'People being unmurdered': Markwayne Mullin roasted over 'Christmas miracle' claim",
+          "site": "Raw Story",
+          "date": "Dec 25, 2026",
+          "href": "https://www.rawstory.com/markwayne-mullin-rate/"
+        },
+        {
+          "title": "Markwayne Mullin Touts Mathematical Impossibility When Crediting Trump For Lowering Crime Rate",
+          "site": "Mediaite",
+          "date": "Dec 25, 2026",
+          "href": "https://www.mediaite.com/media/news/markwayne-mullin-touts-mathematical-impossibility-when-crediting-trump-for-lowering-crime-rate/"
+        },
+        {
+          "title": "Viral X post mocking Mullin's 110% murder-rate claim",
+          "site": "X (@fire_starter457)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/fire_starter457/status/2136537903736189364"
+        }
+      ]
+    },
+    {
+      "id": "trump-accounts-spacex",
+      "title": "Trump Accounts & SpaceX IPO pitch holds 5.3K posts (0.26x accel) post-Christmas",
+      "side": "Right",
+      "momentum": 56,
+      "volumeIndex": 78,
+      "accelIndex": 9,
+      "coverageIndex": 70,
+      "posts24h": 5316,
+      "posts7d": 129757,
+      "priorDailyAvg": 20740.2,
+      "accel": 0.26,
+      "outlets": 10,
+      "trendingUS": false,
+      "query": "\"Trump Accounts\" (SpaceX OR Musk OR Uber OR Fannie OR Freddie OR kids OR shares OR Trump) lang:en",
+      "sentiment": "Enthusiastic on Right, skeptical on Left",
+      "sentimentNote": "Volume stabilizes at 5.3K posts (-6% vs Dec 25 PM) as retail investors and political commentators continue debating the proposed Trump Accounts and SpaceX IPO tie-in.",
+      "summary": "Conversation around 'Trump Accounts' and a potential SpaceX IPO pitch stabilized at 5,316 posts (0.26x acceleration) after cooling from last week's massive 129.8K seven-day wave. Supporters continue pitching the concept as an ownership-society breakthrough for ordinary families, while critics question conflicts of interest and market-access hype.",
+      "talkingPoints": [
+        "Supporters frame Trump Accounts linked to marquee IPOs like SpaceX as a way to let everyday Americans share in tech wealth creation.",
+        "Critics question how retail investors would be protected from valuation risk and point to blurred lines between federal policy and Elon Musk's companies.",
+        "Steady 5.3K-post daily volume shows retail-finance X keeping the story alive even through the holiday lull."
+      ],
+      "amplifiers": "Retail-finance X accounts, pro-Trump tech influencers, business outlets, and progressive conflict-of-interest watchdogs.",
+      "whyItWorks": "Blends personal-finance aspiration, Elon Musk's SpaceX brand, and populist economic messaging.",
+      "audience": "Retail investors, tech-right X users, and economic-policy commentators.",
+      "counter": "Separate broad, low-cost retirement-savings policy from single-company IPO hype and scrutinize any governance conflicts.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 1325
+        },
+        {
+          "label": "Dec 20",
+          "value": 1795
+        },
+        {
+          "label": "Dec 21",
+          "value": 51111
+        },
+        {
+          "label": "Dec 22",
+          "value": 41064
+        },
+        {
+          "label": "Dec 23",
+          "value": 18219
+        },
+        {
+          "label": "Dec 24",
+          "value": 9899
+        },
+        {
+          "label": "Dec 25",
+          "value": 5656
+        },
+        {
+          "label": "Dec 26*",
+          "value": 688
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 402
+        },
+        {
+          "label": "9 AM",
+          "value": 382
+        },
+        {
+          "label": "10 AM",
+          "value": 403
+        },
+        {
+          "label": "11 AM",
+          "value": 321
+        },
+        {
+          "label": "12 PM",
+          "value": 297
+        },
+        {
+          "label": "1 PM",
+          "value": 253
+        },
+        {
+          "label": "2 PM",
+          "value": 304
+        },
+        {
+          "label": "3 PM",
+          "value": 322
+        },
+        {
+          "label": "4 PM",
+          "value": 288
+        },
+        {
+          "label": "5 PM",
+          "value": 247
+        },
+        {
+          "label": "6 PM",
+          "value": 199
+        },
+        {
+          "label": "7 PM",
+          "value": 187
+        },
+        {
+          "label": "8 PM",
+          "value": 322
+        },
+        {
+          "label": "9 PM",
+          "value": 279
+        },
+        {
+          "label": "10 PM",
+          "value": 240
+        },
+        {
+          "label": "11 PM",
+          "value": 182
+        },
+        {
+          "label": "12 AM",
+          "value": 162
+        },
+        {
+          "label": "1 AM",
+          "value": 107
+        },
+        {
+          "label": "2 AM",
+          "value": 97
+        },
+        {
+          "label": "3 AM",
+          "value": 65
+        },
+        {
+          "label": "4 AM",
+          "value": 53
+        },
+        {
+          "label": "5 AM",
+          "value": 75
+        },
+        {
+          "label": "6 AM",
+          "value": 97
+        },
+        {
+          "label": "7 AM",
+          "value": 32
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Trump Hails SpaceX Shares Landing in Kids' Accounts",
+          "site": "Benzinga",
+          "date": "Dec 22, 2026",
+          "href": "https://www.benzinga.com/markets/tech/26/12/64364195/spacex-shares-trump-accounts-kids-trump-tremendous-advantage-worst-enemies"
+        },
+        {
+          "title": "Most parents have not claimed Trump accounts for their children",
+          "site": "The Washington Post",
+          "date": "Dec 21, 2026",
+          "href": "https://www.washingtonpost.com/politics/2026/12/21/most-parents-have-not-claimed-trump-accounts-their-children/"
+        },
+        {
+          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+          "site": "NPR",
+          "date": "Dec 22, 2026",
+          "href": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+        },
+        {
+          "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+          "site": "Reuters",
+          "date": "Dec 21, 2026",
+          "href": "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/"
+        },
+        {
+          "title": "Trump Announces New Trump Account Donations From Uber, Fannie Mae And Freddie Mac",
+          "site": "Forbes",
+          "date": "Dec 21, 2026",
+          "href": "https://www.forbes.com/sites/saradorn/2026/12/21/trump-announces-new-trump-account-donations-from-uber-frannie-mae-and-freddie-mac/"
+        },
+        {
+          "title": "Trump boosts child investment accounts as parental sign-ups lag",
+          "site": "NBC News",
+          "date": "Dec 21, 2026",
+          "href": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796"
+        },
+        {
+          "title": "Are Trump Accounts real? Yes. Here is who could have a SpaceX share",
+          "site": "USA Today",
+          "date": "Dec 21, 2026",
+          "href": "https://www.usatoday.com/story/news/politics/2026/12/21/trump-accounts-announcement-eligibility-spacex-share/93329901007/"
+        },
+        {
+          "title": "SpaceX shares hit Trump Accounts today",
+          "site": "Axios",
+          "date": "Dec 21, 2026",
+          "href": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts"
+        },
+        {
+          "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children's Accounts TODAY!",
+          "site": "The White House",
+          "date": "Dec 21, 2026",
+          "href": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/?query-11-page=133"
+        },
+        {
+          "title": "Millions of Kids Receive SpaceX Stock in Trump Accounts",
+          "site": "X News",
+          "date": "Dec 21, 2026",
+          "href": "https://x.com/i/trending/2135037836680425828"
+        },
+        {
+          "title": "Ted Cruz Praises Trump at Trump Accounts Event for Kids' Future",
+          "site": "X News",
+          "date": "Dec 21, 2026",
+          "href": "https://x.com/i/trending/2135121400167833741"
+        },
+        {
+          "title": "The fine print on Musk's Trump Accounts gift",
+          "site": "POLITICO",
+          "date": "Dec 22, 2026",
+          "href": "https://www.politico.com/newsletters/morning-money/2026/12/22/the-fine-print-on-musks-trump-accounts-gift-01223745"
+        },
+        {
+          "title": "Trump Hosts Roundtable on Booming Trump Accounts Program",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135110719440040419"
+        },
+        {
+          "title": "Trump Appears to Doze Off at Mar-a-Lago Trump Accounts Event",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135142669793763653"
+        },
+        {
+          "title": "Ted Cruz Praises Trump's Impact on Kids, Draws Online Mockery",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135479967689650287"
+        }
+      ]
+    },
+    {
+      "id": "tucker-hegseth-iran-adelson",
+      "title": "Tucker Carlson vs. Pete Hegseth Iran-escalation feud holds 2.5K posts (0.69x accel)",
+      "side": "Right",
+      "momentum": 56,
+      "volumeIndex": 71,
+      "accelIndex": 23,
+      "coverageIndex": 70,
+      "posts24h": 2525,
+      "posts7d": 24477,
+      "priorDailyAvg": 3658.7,
+      "accel": 0.69,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "(\"Tucker Carlson\" OR Tucker) (Hegseth OR Iran OR \"Miriam Adelson\" OR Adelson OR \"Mar-a-Lago\" OR escalation) lang:en",
+      "sentiment": "Fractured, populist-vs-hawk, combative",
+      "sentimentNote": "Persistent 2.5K-post baseline as anti-interventionist MAGA voices clash with pro-Israel hawks over Iran policy and Defense Secretary Pete Hegseth's posture.",
+      "summary": "The right-wing civil war between Tucker Carlson's anti-interventionist wing and Defense Secretary Pete Hegseth's hawkish allies held at 2,525 posts (0.69x acceleration). While easing slightly from midweek peaks, the dispute continues to divide America First influencers over Iran escalation, donor influence, and what a post-2026 GOP foreign policy should look like.",
+      "talkingPoints": [
+        "Anti-interventionist conservatives argue Carlson is defending the original 'no new wars' America First mandate against neoconservative escalation on Iran.",
+        "Hawks aligned with Hegseth counter that deterrence against Iran and support for Israel are core national-security priorities.",
+        "The rift mirrors broader post-midterm battles over who defines the post-Trump Republican coalition."
+      ],
+      "amplifiers": "Populist-Right podcasters, America First influencers, conservative foreign-policy hawks, and political media tracking the GOP split.",
+      "whyItWorks": "Intra-coalition celebrity feuds inside MAGA draw intense engagement from both conservative factions and Democratic onlookers.",
+      "audience": "MAGA base voters, conservative media consumers, and foreign-policy analysts.",
+      "counter": "Focus on clear strategic objectives, congressional authorization, and measurable U.S. interests rather than personality feuds.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 160
+        },
+        {
+          "label": "Dec 20",
+          "value": 198
+        },
+        {
+          "label": "Dec 21",
+          "value": 268
+        },
+        {
+          "label": "Dec 22",
+          "value": 299
+        },
+        {
+          "label": "Dec 23",
+          "value": 14445
+        },
+        {
+          "label": "Dec 24",
+          "value": 5894
+        },
+        {
+          "label": "Dec 25",
+          "value": 2624
+        },
+        {
+          "label": "Dec 26*",
+          "value": 589
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 118
+        },
+        {
+          "label": "9 AM",
+          "value": 122
+        },
+        {
+          "label": "10 AM",
+          "value": 118
+        },
+        {
+          "label": "11 AM",
+          "value": 150
+        },
+        {
+          "label": "12 PM",
+          "value": 121
+        },
+        {
+          "label": "1 PM",
+          "value": 142
+        },
+        {
+          "label": "2 PM",
+          "value": 209
+        },
+        {
+          "label": "3 PM",
+          "value": 155
+        },
+        {
+          "label": "4 PM",
+          "value": 166
+        },
+        {
+          "label": "5 PM",
+          "value": 140
+        },
+        {
+          "label": "6 PM",
+          "value": 88
+        },
+        {
+          "label": "7 PM",
+          "value": 72
+        },
+        {
+          "label": "8 PM",
+          "value": 54
+        },
+        {
+          "label": "9 PM",
+          "value": 88
+        },
+        {
+          "label": "10 PM",
+          "value": 97
+        },
+        {
+          "label": "11 PM",
+          "value": 96
+        },
+        {
+          "label": "12 AM",
+          "value": 82
+        },
+        {
+          "label": "1 AM",
+          "value": 77
+        },
+        {
+          "label": "2 AM",
+          "value": 96
+        },
+        {
+          "label": "3 AM",
+          "value": 107
+        },
+        {
+          "label": "4 AM",
+          "value": 88
+        },
+        {
+          "label": "5 AM",
+          "value": 55
+        },
+        {
+          "label": "6 AM",
+          "value": 66
+        },
+        {
+          "label": "7 AM",
+          "value": 18
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "@OwenGregorian sharing NY Post coverage of Hegseth calling Carlson's bribe claim a 'shameless smear'",
+          "site": "X",
+          "date": "Dec 24, 2026",
+          "href": "https://x.com/OwenGregorian/status/2136095456576913842"
+        },
+        {
+          "title": "Tucker Carlson Warns of Iran Energy Crisis, Questions Hegseth's Adelson Ties",
+          "site": "Benzinga",
+          "date": "Dec 23, 2026",
+          "href": "https://www.benzinga.com/news/politics/26/12/64397536/tucker-carlson-accuses-pete-hegseth-of-pushing-for-strikes-on-irans-civilian-energy-sites-warns-retaliation-could-worsen-conflict-in-gulf"
+        },
+        {
+          "title": "Tucker Carlson Says Hegseth Urged Strikes on Iran's Civilian Energy Sites; Defense Chief Calls Post a 'Shameless Smear'",
+          "site": "IBTimes UK",
+          "date": "Dec 23, 2026",
+          "href": "https://www.ibtimes.co.uk/carlson-hegseth-iran-energy-strikes-allegation-1840537"
+        },
+        {
+          "title": "Tucker Carlson Claims Hegseth Pushed 'Radical Escalation' on Iran, Cites 'Great Depression' Warning",
+          "site": "IBTimes UK",
+          "date": "Dec 23, 2026",
+          "href": "https://www.ibtimes.co.uk/tucker-carlson-claims-hegseth-pushed-radical-escalation-iran-cites-great-depression-warning-1840538"
+        },
+        {
+          "title": "Hegseth urged strikes on Iran energy sites before Jan. 3, Tucker Carlson claims",
+          "site": "Turkiye Today",
+          "date": "Dec 23, 2026",
+          "href": "https://www.turkiyetoday.com/world/hegseth-urged-strikes-on-iran-energy-sites-before-jan-3-tucker-carlson-claims-3235112"
+        },
+        {
+          "title": "Tucker Carlson and Pete Hegseth Trade Barbs Into the Night Over Alleged Iran War Push: 'Fake Garbage'",
+          "site": "Mediaite",
+          "date": "Dec 23, 2026",
+          "href": "https://www.mediaite.com/media/news/tucker-carlson-and-pete-hegseth-trade-barbs-into-the-night-over-alleged-iran-war-push-fake-garbage/"
+        },
+        {
+          "title": "Tucker Carlson Says Pete Hegseth Wants To Strike Iran's Civilian Energy Sites",
+          "site": "The Daily Caller",
+          "date": "Dec 23, 2026",
+          "href": "https://dailycaller.com/2026/12/23/tucker-carlson-pete-hegseth-strike-iran-energy-sites/"
+        },
+        {
+          "title": "Tucker Carlson Takes on Hegseth, Accuses Him Of Pushing For 'Radical Escalation' In Iran. He Denies It.",
+          "site": "IBTimes",
+          "date": "Dec 23, 2026",
+          "href": "https://www.ibtimes.com/carlson-accuses-hegseth-iran-escalation-plan-3811231"
+        },
+        {
+          "title": "MJTruthUltra (@MJTruthUltra) on Tucker Carlson vs. Pete Hegseth Iran Strike Feud",
+          "site": "X",
+          "date": "Dec 23, 2026",
+          "href": "https://x.com/MJTruthUltra/status/2135766555283574885"
+        }
+      ]
+    },
+    {
+      "id": "gaetz-mcentee-amfest",
+      "title": "John McEntee refuses to disavow Nick Fuentes on CNN, widening post-AmericaFest MAGA split (2.7K posts)",
+      "side": "Right",
+      "momentum": 54,
+      "volumeIndex": 72,
+      "accelIndex": 14,
+      "coverageIndex": 70,
+      "posts24h": 2712,
+      "posts7d": 42299,
+      "priorDailyAvg": 6597.8,
+      "accel": 0.41,
+      "outlets": 7,
+      "trendingUS": false,
+      "query": "McEntee (Iran OR Trump OR \"big, fat mistake\" OR mistake OR 2028) lang:en",
+      "sentiment": "Defiant, fractured, controversial",
+      "sentimentNote": "Renewed attention across Newsweek, Mediaite, The Hill, and X News after former Trump aide John McEntee told CNN 'there will be no disavowals' of Nick Fuentes.",
+      "summary": "The post-AmericaFest populist-Right split held at 2,712 posts (2,752 on McEntee–Fuentes–CNN queries) after former Trump White House aide John McEntee refused to disavow white nationalist streamer Nick Fuentes during a CNN interview, saying 'Your Jedi powers won't work here. There will be no disavowals' and calling Fuentes's support 'welcome.' Mainstream conservatives and Jewish advocacy groups condemned the remark while online nationalist accounts praised McEntee and other MAGA accounts attacked his past lobbying ties.",
+      "talkingPoints": [
+        "McEntee told CNN he would welcome Nick Fuentes's support and refused to disavow him, escalating the battle over extremism inside young America First circles.",
+        "Traditional conservatives and Jewish commentators warned that normalizing Fuentes risks alienating mainstream voters after GOP midterm losses.",
+        "Online populist and 'Groyper'-adjacent accounts hailed McEntee's refusal as rejecting 'media struggle-session traps,' even as rival MAGA accounts attacked his past Tencent lobbying."
+      ],
+      "amplifiers": "Newsweek, Mediaite, The Hill, IBTimes UK, JFeed, CNN clips, libertarian/populist X accounts (@BNicholsLiberty), and rival MAGA accounts (@intheMatrixxx).",
+      "whyItWorks": "Pits mainstream GOP gatekeepers directly against online youth-right influencers in a viral CNN clip with an instantly quotable catchphrase.",
+      "audience": "Conservative activists, GOP strategists debating the 2028 coalition, and political journalists covering the online Right.",
+      "counter": "Draw a clear, unambiguous line against white-nationalist extremism while distinguishing genuine economic populism from online radicalization.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 4371
+        },
+        {
+          "label": "Dec 20",
+          "value": 6377
+        },
+        {
+          "label": "Dec 21",
+          "value": 9293
+        },
+        {
+          "label": "Dec 22",
+          "value": 6973
+        },
+        {
+          "label": "Dec 23",
+          "value": 5237
+        },
+        {
+          "label": "Dec 24",
+          "value": 6350
+        },
+        {
+          "label": "Dec 25",
+          "value": 3323
+        },
+        {
+          "label": "Dec 26*",
+          "value": 375
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 167
+        },
+        {
+          "label": "9 AM",
+          "value": 175
+        },
+        {
+          "label": "10 AM",
+          "value": 201
+        },
+        {
+          "label": "11 AM",
+          "value": 197
+        },
+        {
+          "label": "12 PM",
+          "value": 202
+        },
+        {
+          "label": "1 PM",
+          "value": 160
+        },
+        {
+          "label": "2 PM",
+          "value": 153
+        },
+        {
+          "label": "3 PM",
+          "value": 163
+        },
+        {
+          "label": "4 PM",
+          "value": 129
+        },
+        {
+          "label": "5 PM",
+          "value": 127
+        },
+        {
+          "label": "6 PM",
+          "value": 127
+        },
+        {
+          "label": "7 PM",
+          "value": 117
+        },
+        {
+          "label": "8 PM",
+          "value": 113
+        },
+        {
+          "label": "9 PM",
+          "value": 98
+        },
+        {
+          "label": "10 PM",
+          "value": 108
+        },
+        {
+          "label": "11 PM",
+          "value": 100
+        },
+        {
+          "label": "12 AM",
+          "value": 79
+        },
+        {
+          "label": "1 AM",
+          "value": 54
+        },
+        {
+          "label": "2 AM",
+          "value": 39
+        },
+        {
+          "label": "3 AM",
+          "value": 43
+        },
+        {
+          "label": "4 AM",
+          "value": 55
+        },
+        {
+          "label": "5 AM",
+          "value": 39
+        },
+        {
+          "label": "6 AM",
+          "value": 52
+        },
+        {
+          "label": "7 AM",
+          "value": 14
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "John McEntee defends Trump's Epstein veto, refuses to disavow Nick Fuentes",
+          "site": "Newsweek",
+          "date": "Dec 24, 2026",
+          "href": "https://www.newsweek.com/john-mcentee-defends-trumps-epstein-veto-refuses-to-disavow-nick-fuentes-12866822"
+        },
+        {
+          "title": "John McEntee Tells CNN He Welcomes Support From Nick Fuentes",
+          "site": "Mediaite",
+          "date": "Dec 25, 2026",
+          "href": "https://www.mediaite.com/media/tv/viral-conservative-speaker-tells-cnn-hed-welcome-support-from-nick-fuentes-there-will-be-no-disavowals/"
+        },
+        {
+          "title": "McEntee says support from Fuentes is 'welcome'",
+          "site": "The Hill",
+          "date": "Dec 25, 2026",
+          "href": "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/"
+        }
+      ]
+    },
+    {
+      "id": "trump-eisenkot-iran-gaza",
+      "title": "Israeli PM Eisenkot's outreach to U.S. Democrats & Hamas deadline cools to 3.6K posts (0.21x accel)",
+      "side": "Far Left",
+      "momentum": 53,
+      "volumeIndex": 74,
+      "accelIndex": 7,
+      "coverageIndex": 70,
+      "posts24h": 3603,
+      "posts7d": 108371,
+      "priorDailyAvg": 17461.3,
+      "accel": 0.21,
+      "outlets": 9,
+      "trendingUS": false,
+      "query": "Eisenkot (Trump OR Iran OR Gaza OR Israel OR Netanyahu OR strike OR sculpture) lang:en",
+      "sentiment": "Skeptical, war-weary, diplomatically cautious",
+      "sentimentNote": "Cooling from 7.8K to 3.6K posts post-Christmas as attention shifts toward Cuba, while Middle East watchers track Eisenkot's Democratic outreach and Hamas deadline.",
+      "summary": "Volume on Israeli Prime Minister Gadi Eisenkot's outreach to U.S. Democrats and Hamas deadline following Mar-a-Lago talks with President Trump cooled to 3,603 posts (0.21x acceleration) as Cuba dominated foreign-policy bandwidth. Progressive anti-war voices remain skeptical of new deadlines and U.S. military commitments, while foreign-policy analysts watch how Eisenkot navigates a soon-to-be Democratic Congress.",
+      "talkingPoints": [
+        "Eisenkot's outreach to incoming Democratic leaders reflects recognition that Capitol Hill power shifts on January 3.",
+        "Progressive critics remain deeply skeptical of military ultimatums in Gaza and potential spillover into renewed Iran conflict.",
+        "Volume cooled -54% overnight as Cuba strike reporting absorbed U.S. foreign-policy attention."
+      ],
+      "amplifiers": "Foreign-policy reporters, progressive anti-war commentators, and Middle East news outlets.",
+      "whyItWorks": "Connects U.S. domestic power shifts in Congress directly to high-stakes Middle East diplomacy.",
+      "audience": "Foreign-policy watchers, progressive voters, and pro-Israel political audiences.",
+      "counter": "Focus on verifiable diplomatic milestones, humanitarian access, and congressional oversight of U.S. security commitments.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 8096
+        },
+        {
+          "label": "Dec 20",
+          "value": 11686
+        },
+        {
+          "label": "Dec 21",
+          "value": 17772
+        },
+        {
+          "label": "Dec 22",
+          "value": 28802
+        },
+        {
+          "label": "Dec 23",
+          "value": 23345
+        },
+        {
+          "label": "Dec 24",
+          "value": 12658
+        },
+        {
+          "label": "Dec 25",
+          "value": 5566
+        },
+        {
+          "label": "Dec 26*",
+          "value": 446
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 290
+        },
+        {
+          "label": "9 AM",
+          "value": 307
+        },
+        {
+          "label": "10 AM",
+          "value": 333
+        },
+        {
+          "label": "11 AM",
+          "value": 341
+        },
+        {
+          "label": "12 PM",
+          "value": 346
+        },
+        {
+          "label": "1 PM",
+          "value": 244
+        },
+        {
+          "label": "2 PM",
+          "value": 270
+        },
+        {
+          "label": "3 PM",
+          "value": 227
+        },
+        {
+          "label": "4 PM",
+          "value": 184
+        },
+        {
+          "label": "5 PM",
+          "value": 120
+        },
+        {
+          "label": "6 PM",
+          "value": 88
+        },
+        {
+          "label": "7 PM",
+          "value": 99
+        },
+        {
+          "label": "8 PM",
+          "value": 81
+        },
+        {
+          "label": "9 PM",
+          "value": 87
+        },
+        {
+          "label": "10 PM",
+          "value": 73
+        },
+        {
+          "label": "11 PM",
+          "value": 67
+        },
+        {
+          "label": "12 AM",
+          "value": 72
+        },
+        {
+          "label": "1 AM",
+          "value": 47
+        },
+        {
+          "label": "2 AM",
+          "value": 48
+        },
+        {
+          "label": "3 AM",
+          "value": 54
+        },
+        {
+          "label": "4 AM",
+          "value": 53
+        },
+        {
+          "label": "5 AM",
+          "value": 79
+        },
+        {
+          "label": "6 AM",
+          "value": 80
+        },
+        {
+          "label": "7 AM",
+          "value": 13
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Trump praises Eisenkot after talks on Syria withdrawal, Saudi normalization, Iran",
+          "site": "JTA / The Forward",
+          "date": "Dec 22, 2026",
+          "href": "https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago/"
+        },
+        {
+          "title": "Trump meets with Israeli Prime Minister Gadi Eisenkot: Live updates, reactions, more",
+          "site": "New York Post",
+          "date": "Dec 22, 2026",
+          "href": "https://nypost.com/2026/12/22/us-news/trump-meets-with-israeli-prime-minister-gadi-eisenkot-live-updates-reactions-more/"
+        },
+        {
+          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "site": "Reuters",
+          "date": "Dec 22, 2026",
+          "href": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+        },
+        {
+          "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents",
+          "site": "NPR",
+          "date": "Dec 22, 2026",
+          "href": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents"
+        },
+        {
+          "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+          "site": "Fox News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
+        },
+        {
+          "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in 'whirlwind' visit",
+          "site": "The Times of Israel",
+          "date": "Dec 22, 2026",
+          "href": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+        },
+        {
+          "title": "Netanyahu accuses Eisenkot and Liberman of nixing Iran strike",
+          "site": "JTA",
+          "date": "Dec 21, 2026",
+          "href": "https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike"
+        },
+        {
+          "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+          "site": "Euronews",
+          "date": "Dec 22, 2026",
+          "href": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+        },
+        {
+          "title": "Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says",
+          "site": "CBS News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+        },
+        {
+          "title": "Eisenkot Meets Trump Amid Netanyahu's Strike Accusations",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135157956949782876"
+        },
+        {
+          "title": "Eisenkot Gifts Trump Sculpture from Son's Gaza Death Site",
+          "site": "X News",
+          "date": "Dec 22, 2026",
+          "href": "https://x.com/i/trending/2135479971875586088"
+        },
+        {
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "site": "BBC News",
+          "date": "Dec 23, 2026",
+          "href": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+        },
+        {
+          "title": "'Hopefully, They'll Behave. Otherwise, We'll Just Finish It Off': Trump Warns Iran",
+          "site": "Benzinga",
+          "date": "Dec 23, 2026",
+          "href": "https://www.benzinga.com/news/politics/26/12/64426935/trump-strikes-iran-nuclear"
+        }
+      ]
+    },
+    {
+      "id": "el-sayed-wsj-gaza-libel",
+      "title": "Michigan Sen.-Elect Abdul El-Sayed's WSJ Gaza libel clash holds steady at 941 posts (0.99x accel)",
+      "side": "Far Left",
+      "momentum": 53,
+      "volumeIndex": 62,
+      "accelIndex": 33,
+      "coverageIndex": 60,
+      "posts24h": 941,
+      "posts7d": 6698,
+      "priorDailyAvg": 959.5,
+      "accel": 0.98,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "(\"El-Sayed\" OR \"Abdul El-Sayed\") (Gaza OR genocide OR WSJ OR Journal OR libel OR Holocaust) lang:en",
+      "sentiment": "Defiant, media-critical, polarized",
+      "sentimentNote": "Steady 0.99x pace as El-Sayed's Wall Street Journal libel dispute overlaps with his viral Christmas TikTok and Instagram videos pitching 'TrumpCare for All.'",
+      "summary": "Michigan Senator-elect Abdul El-Sayed's libel clash with The Wall Street Journal over Gaza coverage held steady at 941 posts (0.99x acceleration), keeping him in X News alongside his festive holiday videos promoting Medicare for All rebranded as 'TrumpCare for All.' Supporters frame the WSJ editorial attack as a smear against the first Muslim U.S. senator ahead of his January swearing-in, while conservative critics continue scrutinizing his past foreign-policy statements.",
+      "talkingPoints": [
+        "Supporters accuse The Wall Street Journal of smearing Michigan's incoming senator right before he takes office in January.",
+        "El-Sayed's dual media presence — fighting back on libel while pitching 'TrumpCare for All' on short-form video — keeps him at the center of progressive X discourse.",
+        "Critics on the Right continue defending scrutiny of his Gaza rhetoric and progressive policy platform."
+      ],
+      "amplifiers": "Progressive X accounts, Muslim-American advocacy voices, media critics, and conservative editorial commentators.",
+      "whyItWorks": "Combines a high-profile incoming senator, a legacy newspaper clash, and viral populist healthcare messaging.",
+      "audience": "Progressive voters, Michigan political watchers, and media-bias critics on both sides.",
+      "counter": "Separate fair scrutiny of an incoming senator's public record from unsupported smears, and keep focus on verifiable statements.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 34
+        },
+        {
+          "label": "Dec 20",
+          "value": 17
+        },
+        {
+          "label": "Dec 21",
+          "value": 84
+        },
+        {
+          "label": "Dec 22",
+          "value": 1333
+        },
+        {
+          "label": "Dec 23",
+          "value": 1191
+        },
+        {
+          "label": "Dec 24",
+          "value": 2690
+        },
+        {
+          "label": "Dec 25",
+          "value": 1241
+        },
+        {
+          "label": "Dec 26*",
+          "value": 108
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 59
+        },
+        {
+          "label": "9 AM",
+          "value": 105
+        },
+        {
+          "label": "10 AM",
+          "value": 105
+        },
+        {
+          "label": "11 AM",
+          "value": 110
+        },
+        {
+          "label": "12 PM",
+          "value": 78
+        },
+        {
+          "label": "1 PM",
+          "value": 47
+        },
+        {
+          "label": "2 PM",
+          "value": 47
+        },
+        {
+          "label": "3 PM",
+          "value": 51
+        },
+        {
+          "label": "4 PM",
+          "value": 34
+        },
+        {
+          "label": "5 PM",
+          "value": 31
+        },
+        {
+          "label": "6 PM",
+          "value": 25
+        },
+        {
+          "label": "7 PM",
+          "value": 36
+        },
+        {
+          "label": "8 PM",
+          "value": 31
+        },
+        {
+          "label": "9 PM",
+          "value": 20
+        },
+        {
+          "label": "10 PM",
+          "value": 27
+        },
+        {
+          "label": "11 PM",
+          "value": 27
+        },
+        {
+          "label": "12 AM",
+          "value": 18
+        },
+        {
+          "label": "1 AM",
+          "value": 17
+        },
+        {
+          "label": "2 AM",
+          "value": 12
+        },
+        {
+          "label": "3 AM",
+          "value": 16
+        },
+        {
+          "label": "4 AM",
+          "value": 15
+        },
+        {
+          "label": "5 AM",
+          "value": 8
+        },
+        {
+          "label": "6 AM",
+          "value": 14
+        },
+        {
+          "label": "7 AM",
+          "value": 8
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Wall Street Journal Walks Back Op-Ed's Claim That El-Sayed Supports the Slaughter of Jews",
+          "site": "Haaretz",
+          "date": "Dec 24, 2026",
+          "href": "https://www.haaretz.com/us-news/2026-12-24/ty-article/.premium/wsj-walks-back-op-eds-claim-that-el-sayed-supports-the-slaughter-of-jews"
+        },
+        {
+          "title": "Abdul El-Sayed Demands WSJ Retract 'Insane Statement'",
+          "site": "Mediaite",
+          "date": "Dec 24, 2026",
+          "href": "https://www.mediaite.com/politics/this-is-libel-el-sayed-demands-wall-street-journal-retract-insane-statement-and-issue-apology/"
+        },
+        {
+          "title": "Abdul El-Sayed Slams Wall Street Journal Over 'Libel' Op-Ed, Demands Retraction",
+          "site": "TheWrap",
+          "date": "Dec 24, 2026",
+          "href": "https://www.thewrap.com/culture-lifestyle/culture/abdul-el-sayed-slams-wall-street-journal-over-op-ed-demands-retraction/"
+        },
+        {
+          "title": "El-Sayed accuses WSJ of libel over 'slaughter of Jews' opinion piece",
+          "site": "UPI",
+          "date": "Dec 24, 2026",
+          "href": "https://www.upi.com/Top_News/US/2026/12/24/abdul-el-sayed-wall-street-journal-libel/8671798139624/"
+        },
+        {
+          "title": "@AlizaLicht criticizing El-Sayed's Holocaust and Israel remarks",
+          "site": "X",
+          "date": "Dec 24, 2026",
+          "href": "https://x.com/AlizaLicht/status/2136145087985750277"
+        },
+        {
+          "title": "Twitchy (@TwitchyTeam) on Abdul El-Sayed's WSJ Libel Demand and Correction",
+          "site": "X",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/TwitchyTeam/status/2136259378533499320"
+        }
+      ]
+    },
+    {
+      "id": "medicare-for-all-premiums",
+      "title": "Personal healthcare stories & $28.3K KFF family premiums fuel Medicare for All push (859 posts, 1.24x accel)",
+      "side": "Far Left",
+      "momentum": 53,
+      "volumeIndex": 61,
+      "accelIndex": 41,
+      "coverageIndex": 50,
+      "posts24h": 859,
+      "posts7d": 5057,
+      "priorDailyAvg": 699.7,
+      "accel": 1.23,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "(\"Medicare for All\" OR \"TrumpCare for All\") (premiums OR insurance OR KFF OR healthcare OR deductible) lang:en",
+      "sentiment": "Exasperated, populist, grassroots-driven",
+      "sentimentNote": "1.24x acceleration on Boxing Day as X News highlights personal accounts of unaffordable premiums alongside 2026 KFF survey data and Sen.-elect Abdul El-Sayed's 'TrumpCare for All' pitch.",
+      "summary": "Healthcare affordability surged to 859 posts (1.24x acceleration) on X News as users shared raw personal accounts of skyrocketing premiums and medical debt alongside 2026 KFF survey figures showing average family premiums hitting $28,303 ($7,471 employee share). Progressive accounts argued Medicare for All must replace private insurance entirely, while conservative accounts countered by blaming Democrats for failing to fix healthcare during their four years in power.",
+      "talkingPoints": [
+        "Families paying $7,471 a year toward $28,303 average employer premiums (2026 KFF survey) are fueling renewed grassroots demand for single-payer healthcare.",
+        "Progressive accounts draw a sharp line between 'universal coverage' subsidies and Medicare for All banning private insurers from taking public dollars.",
+        "Michigan Sen.-elect Abdul El-Sayed's viral Christmas videos rebranding single-payer as 'TrumpCare for All' are keeping the debate trending into the new Congress."
+      ],
+      "amplifiers": "Progressive X accounts including @TWOTIMESABITCH, healthcare workers, Rep. Ro Khanna supporters, X News, and conservative counter-accounts like @ConstitustionX.",
+      "whyItWorks": "Kitchen-table costs like $28K family health plans hit voters across every demographic, making personal stories far more persuasive than abstract policy white papers.",
+      "audience": "Working- and middle-class families, progressive healthcare advocates, and populist voters frustrated with insurance denials and premiums.",
+      "counter": "Ground the debate in real cost-control levers — drug-price negotiation, hospital billing transparency, and reducing administrative overhead — alongside honest financing math.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 281
+        },
+        {
+          "label": "Dec 20",
+          "value": 336
+        },
+        {
+          "label": "Dec 21",
+          "value": 650
+        },
+        {
+          "label": "Dec 22",
+          "value": 569
+        },
+        {
+          "label": "Dec 23",
+          "value": 604
+        },
+        {
+          "label": "Dec 24",
+          "value": 1620
+        },
+        {
+          "label": "Dec 25",
+          "value": 912
+        },
+        {
+          "label": "Dec 26*",
+          "value": 85
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 41
+        },
+        {
+          "label": "9 AM",
+          "value": 37
+        },
+        {
+          "label": "10 AM",
+          "value": 64
+        },
+        {
+          "label": "11 AM",
+          "value": 55
+        },
+        {
+          "label": "12 PM",
+          "value": 51
+        },
+        {
+          "label": "1 PM",
+          "value": 57
+        },
+        {
+          "label": "2 PM",
+          "value": 37
+        },
+        {
+          "label": "3 PM",
+          "value": 86
+        },
+        {
+          "label": "4 PM",
+          "value": 49
+        },
+        {
+          "label": "5 PM",
+          "value": 50
+        },
+        {
+          "label": "6 PM",
+          "value": 42
+        },
+        {
+          "label": "7 PM",
+          "value": 45
+        },
+        {
+          "label": "8 PM",
+          "value": 31
+        },
+        {
+          "label": "9 PM",
+          "value": 48
+        },
+        {
+          "label": "10 PM",
+          "value": 53
+        },
+        {
+          "label": "11 PM",
+          "value": 28
+        },
+        {
+          "label": "12 AM",
+          "value": 14
+        },
+        {
+          "label": "1 AM",
+          "value": 16
+        },
+        {
+          "label": "2 AM",
+          "value": 6
+        },
+        {
+          "label": "3 AM",
+          "value": 13
+        },
+        {
+          "label": "4 AM",
+          "value": 14
+        },
+        {
+          "label": "5 AM",
+          "value": 7
+        },
+        {
+          "label": "6 AM",
+          "value": 12
+        },
+        {
+          "label": "7 AM",
+          "value": 3
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Viral X post distinguishing Medicare for All from universal insurance subsidies",
+          "site": "X (@TWOTIMESABITCH)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/TWOTIMESABITCH/status/2136467158645322129"
+        },
+        {
+          "title": "Conservative pushback blaming Democrats for healthcare costs",
+          "site": "X (@ConstitustionX)",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/ConstitustionX/status/2136477071249723840"
+        }
+      ]
+    },
+    {
+      "id": "adelson-torre-sports-owners",
+      "title": "Pablo Torre backlash over Jewish sports owners & Israel policy holds 1.4K posts (0.65x accel)",
+      "side": "Right",
+      "momentum": 52,
+      "volumeIndex": 66,
+      "accelIndex": 22,
+      "coverageIndex": 60,
+      "posts24h": 1431,
+      "posts7d": 14648,
+      "priorDailyAvg": 2202.8,
+      "accel": 0.65,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "(\"Miriam Adelson\" OR \"Pablo Torre\") (Israel OR antisemitism OR Zeteo OR \"Mehdi Hasan\" OR Kraft OR Mavericks OR sports OR Adelson) lang:en",
+      "sentiment": "Indignant, culture-war charged",
+      "sentimentNote": "Ongoing 1.4K-post volume as X News highlights backlash against sports journalist Pablo Torre's Mehdi Hasan podcast remarks about Miriam Adelson and Robert Kraft.",
+      "summary": "Backlash over sports journalist Pablo Torre's December 21 appearance on Mehdi Hasan's podcast remained active at 1,431 posts (0.65x acceleration) and stayed featured in X News. Critics accused Torre of invoking antisemitic tropes by singling out Dallas Mavericks owner Miriam Adelson and New England Patriots owner Robert Kraft as examples of sports money shaping U.S. Israel policy, while defenders argued discussing major political donors is legitimate journalism.",
+      "talkingPoints": [
+        "Critics contend singling out Jewish sports owners for allegedly controlling U.S. foreign policy crosses into classic antisemitic tropes.",
+        "Defenders argue Miriam Adelson's publicly documented megadonor funding to Trump is fair game for political-economy commentary.",
+        "The crossover between NBA/NFL fandom and Middle East politics keeps the clip circulating well beyond political X."
+      ],
+      "amplifiers": "Sports-media critics, pro-Israel commentators, X News, and progressive defenders including @socialistadri.",
+      "spreaders": [
+        {
+          "personId": "socialistadri",
+          "role": "debunker",
+          "reach": 41194
+        }
+      ],
+      "whyItWorks": "Sports-meets-politics controversies reliably pull in massive non-political fandoms alongside ideological culture warriors.",
+      "audience": "Sports fans, media-criticism audiences, and both sides of the U.S.–Israel policy debate.",
+      "counter": "Keep campaign-finance scrutiny focused on documented public filings and policy impacts without generalizing about religious or ethnic identity.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 140
+        },
+        {
+          "label": "Dec 20",
+          "value": 151
+        },
+        {
+          "label": "Dec 21",
+          "value": 230
+        },
+        {
+          "label": "Dec 22",
+          "value": 684
+        },
+        {
+          "label": "Dec 23",
+          "value": 8087
+        },
+        {
+          "label": "Dec 24",
+          "value": 3717
+        },
+        {
+          "label": "Dec 25",
+          "value": 1334
+        },
+        {
+          "label": "Dec 26*",
+          "value": 305
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 46
+        },
+        {
+          "label": "9 AM",
+          "value": 51
+        },
+        {
+          "label": "10 AM",
+          "value": 69
+        },
+        {
+          "label": "11 AM",
+          "value": 57
+        },
+        {
+          "label": "12 PM",
+          "value": 84
+        },
+        {
+          "label": "1 PM",
+          "value": 81
+        },
+        {
+          "label": "2 PM",
+          "value": 57
+        },
+        {
+          "label": "3 PM",
+          "value": 53
+        },
+        {
+          "label": "4 PM",
+          "value": 44
+        },
+        {
+          "label": "5 PM",
+          "value": 55
+        },
+        {
+          "label": "6 PM",
+          "value": 67
+        },
+        {
+          "label": "7 PM",
+          "value": 72
+        },
+        {
+          "label": "8 PM",
+          "value": 138
+        },
+        {
+          "label": "9 PM",
+          "value": 108
+        },
+        {
+          "label": "10 PM",
+          "value": 89
+        },
+        {
+          "label": "11 PM",
+          "value": 55
+        },
+        {
+          "label": "12 AM",
+          "value": 57
+        },
+        {
+          "label": "1 AM",
+          "value": 51
+        },
+        {
+          "label": "2 AM",
+          "value": 36
+        },
+        {
+          "label": "3 AM",
+          "value": 34
+        },
+        {
+          "label": "4 AM",
+          "value": 45
+        },
+        {
+          "label": "5 AM",
+          "value": 33
+        },
+        {
+          "label": "6 AM",
+          "value": 40
+        },
+        {
+          "label": "7 AM",
+          "value": 9
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "@_Zeets viral defense of Pablo Torre on Adelson & Kraft (3.6K+ likes)",
+          "site": "X",
+          "date": "Dec 24, 2026",
+          "href": "https://x.com/_Zeets/status/2136088575091626058"
+        },
+        {
+          "title": "Pablo Torre faces antisemitism accusations for discussion on Jewish sports team owners",
+          "site": "OutKick / Fox News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.foxnews.com/outkick-sports/pablo-torre-faces-antisemitism-accusations-discussion-jewish-sports-team-owners"
+        },
+        {
+          "title": "Sports host Pablo Torre draws backlash over antisemitic attack on Miriam Adelson",
+          "site": "Israel National News",
+          "date": "Dec 22, 2026",
+          "href": "https://www.israelnationalnews.com/news/439342"
+        },
+        {
+          "title": "Politics in U.S. sports: Fines, career threats, and pro-Israel team owners",
+          "site": "The Jerusalem Post",
+          "date": "Dec 22, 2026",
+          "href": "https://www.jpost.com/sports/article-919099"
+        },
+        {
+          "title": "Pablo Torre On Sports, Israel, and Going to College with Vivek Ramaswamy and Mark Zuckerberg",
+          "site": "Zeteo",
+          "date": "Dec 21, 2026",
+          "href": "https://zeteo.com/p/pablo-torre"
+        },
+        {
+          "title": "Clay Travis (@ClayTravis) on Pablo Torre & Adelson Remarks",
+          "site": "X",
+          "date": "Dec 24, 2026",
+          "href": "https://x.com/ClayTravis/status/2135891957281145177"
+        },
+        {
+          "title": "Drop Site (@DropSiteNews) on Backlash to Pablo Torre's Zeteo Interview",
+          "site": "X",
+          "date": "Dec 23, 2026",
+          "href": "https://x.com/DropSiteNews/status/2135857229681365058"
+        },
+        {
+          "title": "@socialistadri Pushing Back on Attacks Against Mehdi Hasan & Pablo Torre",
+          "site": "X",
+          "date": "Dec 23, 2026",
+          "href": "https://x.com/socialistadri/status/2135837700817350858"
+        }
+      ]
+    },
+    {
+      "id": "melania-massie-epstein",
+      "title": "Rep. Thomas Massie vs. Melania Trump Epstein feud eases to 3.0K posts as Massie targets donor named in files",
+      "side": "Right",
+      "momentum": 51,
+      "volumeIndex": 73,
+      "accelIndex": 3,
+      "coverageIndex": 70,
+      "posts24h": 2980,
+      "posts7d": 236377,
+      "priorDailyAvg": 38899.5,
+      "accel": 0.08,
+      "outlets": 9,
+      "trendingUS": false,
+      "query": "(Melania OR FLOTUS) (Massie OR Epstein OR \"Theo Von\" OR lies OR apology) lang:en",
+      "sentiment": "Combative, anti-establishment, MAGA-divided",
+      "sentimentNote": "Cooling to 3.0K posts (0.08x accel vs 236K 7-day wave) while Rep. Thomas Massie keeps the story alive by claiming a millionaire donor funding his defeat is named in the Epstein files.",
+      "summary": "The viral clash between First Lady Melania Trump and Rep. Thomas Massie over Epstein files eased to 2,980 posts (0.08x acceleration against its massive 236.4K 7-day wave). Massie kept libertarian and anti-establishment conservatives engaged on Boxing Day with a viral clip asserting that one of the millionaire donors spending millions to unseat him is named in the Epstein files.",
+      "talkingPoints": [
+        "Rep. Thomas Massie escalated his anti-establishment pitch by claiming a millionaire donor funding efforts to defeat him appears in the Epstein files.",
+        "The ongoing clash with Melania Trump continues to fuel 2028 buzz and expose fissures between Trump loyalists and libertarian conservatives.",
+        "Even as raw daily volume cools from its midweek peak, the 236K seven-day footprint shows how sticky the Epstein-transparency rift remains on the Right."
+      ],
+      "amplifiers": "Rep. Thomas Massie (@RepThomasMassie), libertarian-Right X accounts, @jimmieX07, and political media covering GOP primary fights.",
+      "spreaders": [
+        {
+          "personId": "thomas-massie",
+          "role": "amplifier",
+          "reach": 1837880
+        },
+        {
+          "personId": "jimmiex07",
+          "role": "amplifier",
+          "reach": 20552
+        }
+      ],
+      "whyItWorks": "Combines a defiant incumbent congressman, the First Lady, dark-money primary spending, and Epstein transparency in one populist storyline.",
+      "audience": "Libertarian conservatives, MAGA loyalists, and political junkies tracking GOP fractures.",
+      "counter": "Keep the spotlight on full, lawful disclosure of Epstein records rather than personal feuds.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 67708
+        },
+        {
+          "label": "Dec 20",
+          "value": 64722
+        },
+        {
+          "label": "Dec 21",
+          "value": 33569
+        },
+        {
+          "label": "Dec 22",
+          "value": 34749
+        },
+        {
+          "label": "Dec 23",
+          "value": 19931
+        },
+        {
+          "label": "Dec 24",
+          "value": 11408
+        },
+        {
+          "label": "Dec 25",
+          "value": 3721
+        },
+        {
+          "label": "Dec 26*",
+          "value": 569
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 184
+        },
+        {
+          "label": "9 AM",
+          "value": 195
+        },
+        {
+          "label": "10 AM",
+          "value": 241
+        },
+        {
+          "label": "11 AM",
+          "value": 195
+        },
+        {
+          "label": "12 PM",
+          "value": 167
+        },
+        {
+          "label": "1 PM",
+          "value": 167
+        },
+        {
+          "label": "2 PM",
+          "value": 155
+        },
+        {
+          "label": "3 PM",
+          "value": 161
+        },
+        {
+          "label": "4 PM",
+          "value": 114
+        },
+        {
+          "label": "5 PM",
+          "value": 107
+        },
+        {
+          "label": "6 PM",
+          "value": 85
+        },
+        {
+          "label": "7 PM",
+          "value": 81
+        },
+        {
+          "label": "8 PM",
+          "value": 104
+        },
+        {
+          "label": "9 PM",
+          "value": 188
+        },
+        {
+          "label": "10 PM",
+          "value": 150
+        },
+        {
+          "label": "11 PM",
+          "value": 117
+        },
+        {
+          "label": "12 AM",
+          "value": 95
+        },
+        {
+          "label": "1 AM",
+          "value": 70
+        },
+        {
+          "label": "2 AM",
+          "value": 62
+        },
+        {
+          "label": "3 AM",
+          "value": 69
+        },
+        {
+          "label": "4 AM",
+          "value": 77
+        },
+        {
+          "label": "5 AM",
+          "value": 88
+        },
+        {
+          "label": "6 AM",
+          "value": 81
+        },
+        {
+          "label": "7 AM",
+          "value": 27
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+          "site": "Reuters",
+          "date": "Dec 19, 2026",
+          "href": "https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/"
+        },
+        {
+          "title": "Thomas Massie refuses to apologise to Melania Trump over Epstein files claim",
+          "site": "PinkNews",
+          "date": "Dec 20, 2026",
+          "href": "https://www.thepinknews.com/2026/12/20/massie-melania-epstein-files-2026/"
+        },
+        {
+          "title": "Melania Trump demands apology from Massie over Epstein allegations",
+          "site": "UPI",
+          "date": "Dec 19, 2026",
+          "href": "https://www.upi.com/Top_News/US/2026/12/19/melania-trump-apology-thomas-massie-jeffrey-epstein/8891797728555/"
+        },
+        {
+          "title": "Massie doesn't apologize for Melania Trump, Epstein files comments",
+          "site": "Cincinnati Enquirer",
+          "date": "Dec 20, 2026",
+          "href": "https://www.cincinnati.com/story/news/politics/2026/12/20/thomas-massie-melania-trump-epstein-files-meet-press/93321185007/"
+        },
+        {
+          "title": "Massie teases 2028 run, continues Melania Trump criticism",
+          "site": "USA Today",
+          "date": "Dec 20, 2026",
+          "href": "https://www.usatoday.com/story/news/politics/2026/12/20/thomas-massie-melania-trump-epstein-files-meet-press/93319855007/"
+        },
+        {
+          "title": "ThePatrioticBlonde (@ImBreckWorsham) on Melania Trump vs. Rep. Thomas Massie",
+          "site": "X",
+          "date": "Dec 23, 2026",
+          "href": "https://x.com/ImBreckWorsham/status/2135834857716486168"
+        },
+        {
+          "title": "jimmieX07 (@jimmieX07) on Melania Trump and Rep. Thomas Massie Epstein Feud",
+          "site": "X",
+          "date": "Dec 24, 2026",
+          "href": "https://x.com/jimmieX07/status/2136140299017609526"
+        }
+      ]
+    },
+    {
+      "id": "mullin-michigan-teen-killing",
+      "title": "DHS Sec. Markwayne Mullin's Michigan teen stabbing enforcement vow eases to 1.3K posts (0.55x accel)",
+      "side": "Right",
+      "momentum": 48,
+      "volumeIndex": 65,
+      "accelIndex": 18,
+      "coverageIndex": 50,
+      "posts24h": 1294,
+      "posts7d": 15550,
+      "priorDailyAvg": 2376,
+      "accel": 0.54,
+      "outlets": 5,
+      "trendingUS": false,
+      "query": "(Mullin OR \"Shelby Township\" OR \"Grecia Paola\" OR \"Sandoval-Najera\") (DHS OR ICE OR immigration OR Mexican OR stabbed OR border OR Michigan) lang:en",
+      "sentiment": "Outraged, law-and-order focused",
+      "sentimentNote": "1.3K posts with fresh X News coverage of the Dec. 14 Shelby Township, Michigan stabbing case that prompted Mullin's immigration-enforcement vow.",
+      "summary": "Discussion of DHS Secretary Markwayne Mullin's enforcement vow following the December 14 stabbing death of 17-year-old Grecia in Shelby Township, Michigan eased to 1,294 posts (0.55x acceleration) while remaining in X News on December 26. Conservative accounts continue citing the horrific local crime to demand tougher immigration and border enforcement, even as Mullin's separate '110% murder-rate drop' gaffe from the same Fox News interview drew viral pushback.",
+      "talkingPoints": [
+        "Conservative outlets and law-and-order accounts highlight the brutal Shelby Township stabbing to argue for strict immigration enforcement and detainer compliance.",
+        "DHS Sec. Mullin used the case to pledge aggressive federal enforcement action.",
+        "Critics note the administration's crime messaging is undermined when cabinet officials pair local tragedies with mathematically impossible national statistics."
+      ],
+      "amplifiers": "Conservative crime-watch accounts including @Johnnypatriot64, Fox News, X News, and Michigan local-news aggregators.",
+      "spreaders": [
+        {
+          "personId": "johnnypatriot64",
+          "role": "amplifier",
+          "reach": 30494
+        }
+      ],
+      "whyItWorks": "Visceral local crime stories put a human face on national immigration debates and sustain conservative engagement across holiday news cycles.",
+      "audience": "Law-and-order conservatives, suburban voters, and Michigan local-news audiences.",
+      "counter": "Treat individual violent crimes with seriousness and support swift prosecution while grounding national immigration policy in accurate, comprehensive crime data.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 1404
+        },
+        {
+          "label": "Dec 20",
+          "value": 1103
+        },
+        {
+          "label": "Dec 21",
+          "value": 468
+        },
+        {
+          "label": "Dec 22",
+          "value": 3500
+        },
+        {
+          "label": "Dec 23",
+          "value": 4139
+        },
+        {
+          "label": "Dec 24",
+          "value": 3235
+        },
+        {
+          "label": "Dec 25",
+          "value": 1541
+        },
+        {
+          "label": "Dec 26*",
+          "value": 160
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 109
+        },
+        {
+          "label": "9 AM",
+          "value": 129
+        },
+        {
+          "label": "10 AM",
+          "value": 118
+        },
+        {
+          "label": "11 AM",
+          "value": 96
+        },
+        {
+          "label": "12 PM",
+          "value": 80
+        },
+        {
+          "label": "1 PM",
+          "value": 77
+        },
+        {
+          "label": "2 PM",
+          "value": 77
+        },
+        {
+          "label": "3 PM",
+          "value": 66
+        },
+        {
+          "label": "4 PM",
+          "value": 57
+        },
+        {
+          "label": "5 PM",
+          "value": 91
+        },
+        {
+          "label": "6 PM",
+          "value": 57
+        },
+        {
+          "label": "7 PM",
+          "value": 41
+        },
+        {
+          "label": "8 PM",
+          "value": 36
+        },
+        {
+          "label": "9 PM",
+          "value": 48
+        },
+        {
+          "label": "10 PM",
+          "value": 27
+        },
+        {
+          "label": "11 PM",
+          "value": 25
+        },
+        {
+          "label": "12 AM",
+          "value": 32
+        },
+        {
+          "label": "1 AM",
+          "value": 20
+        },
+        {
+          "label": "2 AM",
+          "value": 18
+        },
+        {
+          "label": "3 AM",
+          "value": 14
+        },
+        {
+          "label": "4 AM",
+          "value": 15
+        },
+        {
+          "label": "5 AM",
+          "value": 22
+        },
+        {
+          "label": "6 AM",
+          "value": 25
+        },
+        {
+          "label": "7 AM",
+          "value": 14
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "ICE detainer placed on Michigan murder suspect released by Biden admin: sources",
+          "site": "Fox News",
+          "date": "Dec 24, 2026",
+          "href": "https://www.foxnews.com/us/suspect-charged-murder-michigan-teen-illegal-immigrant-released-biden-admin-sources"
+        },
+        {
+          "title": "Illegal immigrant teen denied bond in Michigan girl's stabbing death",
+          "site": "Fox News",
+          "date": "Dec 24, 2026",
+          "href": "https://www.foxnews.com/us/illegal-immigrant-15-accused-killing-girl-days-before-her-christmas-birthday-chief-vows-justice"
+        },
+        {
+          "title": "@Johnnypatriot64 blaming Biden and Harris over Shelby Township suspect release",
+          "site": "X",
+          "date": "Dec 24, 2026",
+          "href": "https://x.com/Johnnypatriot64/status/2136105504493445629"
+        },
+        {
+          "title": "@ConstitustionX viral Christmas Eve post on Michigan teen stabbing",
+          "site": "X",
+          "date": "Dec 24, 2026",
+          "href": "https://x.com/ConstitustionX/status/2136067866801942801"
+        }
+      ]
+    },
+    {
+      "id": "doj-texas-voter-data-hinojosa",
+      "title": "DOJ prepares Dec. 30 request for Texas midterm voter rolls before Dem Gov.-elect Gina Hinojosa takes office (384 posts)",
+      "side": "Far Left",
+      "momentum": 43,
+      "volumeIndex": 54,
+      "accelIndex": 13,
+      "coverageIndex": 60,
+      "posts24h": 384,
+      "posts7d": 6442,
+      "priorDailyAvg": 1009.7,
+      "accel": 0.38,
+      "outlets": 6,
+      "trendingUS": false,
+      "query": "(DOJ OR \"Justice Department\") Texas (\"voter data\" OR \"voter rolls\" OR \"voter records\" OR Hinojosa) lang:en",
+      "sentiment": "Alarmed, voting-rights focused, suspicious",
+      "sentimentNote": "Steady holiday monitoring (384 posts) ahead of the DOJ's Dec. 30 deadline to request Texas's unredacted 2026 midterm voter rolls and 500K backlogged registrations.",
+      "summary": "Attention on the Justice Department's upcoming December 30 request for Texas's unredacted 2026 midterm voter rolls and records for over 500,000 backlogged voter registrations eased over the holiday to 384 posts (0.38x acceleration) while remaining featured in X News. Voting-rights advocates question the timing right before Democratic Governor-elect Gina Hinojosa takes office, while the DOJ cites a software error that delayed applications and may have blocked eligible voters.",
+      "talkingPoints": [
+        "The DOJ is moving on December 30 — days before Democratic Gov.-elect Gina Hinojosa takes office — to obtain unredacted Texas midterm voter rolls.",
+        "Officials cite a software error affecting over 500,000 backlogged registrations, but voting-rights groups warn against politicized federal access to sensitive voter data.",
+        "Expected to re-accelerate next week when the Dec. 30 request is formally submitted."
+      ],
+      "amplifiers": "Texas political reporters, voting-rights organizations, X News, and Democratic state-house watchers.",
+      "whyItWorks": "Ties a concrete upcoming date (December 30) to a historic Texas governorship transition and sensitive voter-privacy concerns.",
+      "audience": "Texas voters, voting-rights advocates, and election-law watchers.",
+      "counter": "Demand strict privacy guardrails and transparent legal justification for any federal request for unredacted state voter files.",
+      "factChecks": [],
+      "daily": [
+        {
+          "label": "Dec 19*",
+          "value": 4
+        },
+        {
+          "label": "Dec 20",
+          "value": 2
+        },
+        {
+          "label": "Dec 21",
+          "value": 3
+        },
+        {
+          "label": "Dec 22",
+          "value": 0
+        },
+        {
+          "label": "Dec 23",
+          "value": 886
+        },
+        {
+          "label": "Dec 24",
+          "value": 4796
+        },
+        {
+          "label": "Dec 25",
+          "value": 712
+        },
+        {
+          "label": "Dec 26*",
+          "value": 39
+        }
+      ],
+      "hourly": [
+        {
+          "label": "8 AM",
+          "value": 44
+        },
+        {
+          "label": "9 AM",
+          "value": 37
+        },
+        {
+          "label": "10 AM",
+          "value": 49
+        },
+        {
+          "label": "11 AM",
+          "value": 41
+        },
+        {
+          "label": "12 PM",
+          "value": 34
+        },
+        {
+          "label": "1 PM",
+          "value": 25
+        },
+        {
+          "label": "2 PM",
+          "value": 23
+        },
+        {
+          "label": "3 PM",
+          "value": 15
+        },
+        {
+          "label": "4 PM",
+          "value": 7
+        },
+        {
+          "label": "5 PM",
+          "value": 13
+        },
+        {
+          "label": "6 PM",
+          "value": 11
+        },
+        {
+          "label": "7 PM",
+          "value": 8
+        },
+        {
+          "label": "8 PM",
+          "value": 10
+        },
+        {
+          "label": "9 PM",
+          "value": 12
+        },
+        {
+          "label": "10 PM",
+          "value": 7
+        },
+        {
+          "label": "11 PM",
+          "value": 9
+        },
+        {
+          "label": "12 AM",
+          "value": 18
+        },
+        {
+          "label": "1 AM",
+          "value": 7
+        },
+        {
+          "label": "2 AM",
+          "value": 8
+        },
+        {
+          "label": "3 AM",
+          "value": 1
+        },
+        {
+          "label": "4 AM",
+          "value": 0
+        },
+        {
+          "label": "5 AM",
+          "value": 4
+        },
+        {
+          "label": "6 AM",
+          "value": 1
+        },
+        {
+          "label": "7 AM",
+          "value": 0
+        }
+      ],
+      "hourlyNote": "Hourly X post counts across the 24 hours ending 7:16 AM ET Dec 26, 2026.",
+      "sources": [
+        {
+          "title": "DOJ wants Texas voters' personal information",
+          "site": "The Washington Post",
+          "date": "Dec 25, 2026",
+          "href": "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/"
+        },
+        {
+          "title": "Trump administration to investigate Texas voter registration issues from 2026 election",
+          "site": "Votebeat",
+          "date": "Dec 23, 2026",
+          "href": "https://www.votebeat.org/texas/2026/12/23/trump-department-justice-request-texas-voter-roll-2026-election/"
+        },
+        {
+          "title": "State officials haven't said if DOJ will get Texas' voters data",
+          "site": "The Dallas Morning News",
+          "date": "Dec 25, 2026",
+          "href": "https://www.dallasnews.com/news/politics/article/state-officials-haven-t-said-doj-get-texas-22596659.php"
+        },
+        {
+          "title": "@typocatCAv2 post on DOJ's Dec 30 Texas voter-roll request",
+          "site": "X",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/typocatCAv2/status/2136315366200766847"
+        },
+        {
+          "title": "@GOP_is_Gutless counter-post citing 500,000 voter application backlog",
+          "site": "X",
+          "date": "Dec 25, 2026",
+          "href": "https://x.com/GOP_is_Gutless/status/2136579141533389125"
+        }
+      ]
+    }
+  ]
+}
